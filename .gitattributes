@@ -1,0 +1,17 @@
+# Store and check out text files with LF line endings on every computer,
+# whatever core.autocrlf says.
+* text=auto eol=lf
+
+# Run by bash: must stay LF even if the rule above changes.
+scripts/wp      text eol=lf
+*.sh            text eol=lf
+*.env.example   text eol=lf
+
+# Binary assets: never normalize.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.svg   text

@@ -28,14 +28,27 @@ scripts/build-office-templates.php  phase 5: the six office Sitelet Pages, with 
 scripts/create-offices.php  phase 6: create office sites from the registry (one slug, several, or all)
 scripts/build-opening-soon.php  the Opening Soon page for coming-soon offices, built on site 1 and published to every office
 scripts/tools/build-zip-map.py  regenerate office-zips.json from the Census ZIP-to-county file
+scripts/wp              run WP-CLI against the LocalWP site outside Local's site shell (see below)
+local.env.example       per-computer settings for scripts/wp; copy to local.env (not committed)
 ```
 
 Scripts run with `wp eval-file` on site 1 and are re-runnable: each replaces what it made before.
 
+### Running WP-CLI outside Local's site shell
+
+Every `wp` command below assumes Local's site shell, which sets up PHP, the php.ini and the database port. From any other shell (Git Bash, or Claude), use `scripts/wp` from the repo root instead of `wp`, with the same arguments:
+
+```
+scripts/wp site list --fields=blog_id,url
+scripts/wp eval-file scripts/create-offices.php tampa
+```
+
+One-time setup on each computer: copy `local.env.example` to `local.env` and set `SITE_PATH` and `WP_CLI_PHAR`. The site ID, PHP version and database port are read from LocalWP's own site records (`%APPDATA%\Local\sites.json`), so they stay right after an import gives the site a new ID. `local.env` can override any of them. The site must be running in Local.
+
 
 ## Rebuild from a fresh LocalWP site
 
-Tested against: WordPress 7.1.5, PHP 8.5, Elementor 4.4.1, Elementor Pro 4.4.0, Hello Elementor 3.5.2, Sitelets 1.1.4.
+Current network (2026-11-28): WordPress 7.1.5, PHP 8.5, Elementor 4.4.2, Elementor Pro 4.4.0, Hello Elementor 3.5.2, Sitelets 1.1.10. The rebuild steps were last run end to end on Elementor 4.4.1 and Sitelets 1.1.4.
 
 1. **Create the site in Local.** Name `fortify-demo` (domain `fortify-demo.local`), custom environment, web server **Apache**, a current PHP and MySQL/MariaDB. Set an admin user of your own.
 2. **Convert to subdirectory multisite.** In Local's site shell:
@@ -47,7 +60,7 @@ Tested against: WordPress 7.1.5, PHP 8.5, Elementor 4.4.1, Elementor Pro 4.4.0, 
 4. **Install plugins and theme.**
    - Hello Elementor (from WordPress.org), then network-enable it.
    - Elementor and Elementor Pro, network-activated. Activate the Elementor Pro license.
-   - Sitelets: upload `sitelets-for-multisite.1.1.4.zip` (or later; 1.1.4 is required for corporate pages on office sites), network-activate.
+   - Sitelets: upload the current release, `sitelets-for-multisite.1.1.10.zip` as of 2026-11-28 (1.1.4 is the minimum: it is required for corporate pages on office sites), network-activate.
 5. **Copy this repo's code into the site** (copy, or symlink from `wp-content` for active development):
    - `themes/fortify-child` to `wp-content/themes/fortify-child`
    - `mu-plugins/fortify-noindex.php` to `wp-content/mu-plugins/fortify-noindex.php` (create the folder)

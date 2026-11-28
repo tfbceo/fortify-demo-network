@@ -18,7 +18,7 @@ sitelets** (one sitelet **per office**, *not* per listing). All three environmen
 - A LocalWP WordPress **Multisite** rebuilt by following this repo's **README** (content from the Fortify site repo, `tfbceo/Fortify-Listings-FE-Website`) — so it's reproducible and a clean
   reset is just a rebuild. This is where plugin code is developed and where Phase 3 / Phase 4 /
   merge-on-publish are validated before anything else sees them.
-- Install target: `sitelets-for-multisite.1.1.3.zip` (current release), then the phase builds as they land.
+- Install target: the current release, `sitelets-for-multisite.1.1.10.zip` as of 2026-11-28 (1.1.4 minimum), then the phase builds as they land.
 
 ### LocalWP web server: Apache, with a hand-added `.htaccess`
 - The LocalWP site (`fortify-demo.local`, subdirectory multisite) runs **Apache**, not nginx. URL rewriting

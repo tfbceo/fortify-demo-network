@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# Run WP-CLI against the LocalWP demo site from any bash shell (Git Bash),
+# outside Local's own site shell, the same way on every computer.
+#
+#   scripts/wp site list
+#   scripts/wp eval-file scripts/create-offices.php tampa
+#
+# Per-computer settings come from two places:
+#   - LocalWP's own site records ($APPDATA/Local/sites.json): the site ID,
+#     PHP version and database port, looked up by SITE_PATH. LocalWP gives a
+#     site a new ID when it is imported, so this is never hard-coded.
+#   - local.env in the repo root (not committed; copy local.env.example):
+#     SITE_PATH, WP_CLI_PHAR and optional overrides (LOCAL_SITE_ID, PHP_BIN,
+#     DB_PORT, LOCAL_DATA_DIR).
+# The site must be running in Local.
+set -euo pipefail
+
+die() { echo "scripts/wp: $*" >&2; exit 1; }
+
+repo="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+env_file="$repo/local.env"
+[ -f "$env_file" ] || die "$env_file is missing. Copy local.env.example to local.env and fill it in."
+# Strip CRs so a local.env saved with Windows line endings still works.
+# shellcheck source=/dev/null
+. <(tr -d '\r' < "$env_file")
+
+[ -n "${SITE_PATH:-}" ]   || die "set SITE_PATH in local.env"
+[ -n "${WP_CLI_PHAR:-}" ] || die "set WP_CLI_PHAR in local.env"
+[ -f "$WP_CLI_PHAR" ]     || die "WP_CLI_PHAR not found: $WP_CLI_PHAR"
+[ -d "$SITE_PATH/app/public" ] || die "no WordPress at $SITE_PATH/app/public"
+
+local_data="${LOCAL_DATA_DIR:-${APPDATA:?APPDATA is not set}/Local}"
+services="$local_data/lightning-services"
+
+# Any PHP that LocalWP ships can read sites.json.
+reader="${PHP_BIN:-}"
+if [ -z "$reader" ]; then
+	for p in "$services"/php-*/bin/win64/php.exe; do [ -f "$p" ] && reader="$p" && break; done
+fi
+[ -n "$reader" ] || die "no LocalWP PHP found under $services; set PHP_BIN in local.env"
+
+# Prints "<id> <php version> <mysql port>" for the site whose path is SITE_PATH
+# (or whose ID is LOCAL_SITE_ID), or nothing.
+record="$("$reader" -n -r '
+	$sites = json_decode( (string) @file_get_contents( $argv[1] ), true ) ?: array();
+	$norm  = function ( $p ) {
+		$p = str_replace( "\\", "/", (string) $p );
+		if ( strpos( $p, "~/" ) === 0 ) { $p = str_replace( "\\", "/", getenv( "USERPROFILE" ) ) . substr( $p, 1 ); }
+		return strtolower( rtrim( $p, "/" ) );
+	};
+	foreach ( $sites as $id => $s ) {
+		if ( ( $argv[3] !== "" && $id === $argv[3] ) || ( $argv[3] === "" && $norm( $s["path"] ?? "" ) === $norm( $argv[2] ) ) ) {
+			$port = $s["services"]["mariadb"]["ports"]["MYSQL"][0] ?? $s["services"]["mysql"]["ports"]["MYSQL"][0] ?? "";
+			echo $id, " ", $s["services"]["php"]["version"] ?? ( $s["phpVersion"] ?? "" ), " ", $port;
+			break;
+		}
+	}
+' -- "$local_data/sites.json" "$SITE_PATH" "${LOCAL_SITE_ID:-}")"
+read -r rec_id rec_php rec_port <<< "${record:-}" || true
+
+site_id="${LOCAL_SITE_ID:-${rec_id:-}}"
+db_port="${DB_PORT:-${rec_port:-}}"
+[ -n "$site_id" ] || die "no LocalWP site record for $SITE_PATH in $local_data/sites.json; set LOCAL_SITE_ID in local.env"
+[ -n "$db_port" ] || die "no database port in the LocalWP record for $site_id; set DB_PORT in local.env"
+
+php="${PHP_BIN:-}"
+if [ -z "$php" ]; then
+	[ -n "${rec_php:-}" ] || die "no PHP version in the LocalWP record for $site_id; set PHP_BIN in local.env"
+	for p in "$services"/php-"$rec_php"+*/bin/win64/php.exe; do [ -f "$p" ] && php="$p" && break; done
+	[ -n "$php" ] || die "PHP $rec_php is not installed under $services; set PHP_BIN in local.env"
+fi
+
+ini="$local_data/run/$site_id/conf/php/php.ini"
+[ -f "$ini" ] || die "$ini not found. Is the site started in Local?"
+
+# Local's php.ini loads imagick, whose DLLs sit next to PHP; Local's shell puts them on PATH.
+php_dir="$(dirname "$php")"
+[ -d "$php_dir/ImageMagick" ] && PATH="$(cygpath -u "$php_dir/ImageMagick" 2>/dev/null || echo "$php_dir/ImageMagick"):$PATH"
+
+# Hide PHP 8.5 deprecation notices from WP-CLI's bundled libraries; keep everything else.
+exec "$php" -c "$ini" \
+	-d "error_reporting=E_ALL & ~E_DEPRECATED" \
+	-d "mysqli.default_port=$db_port" \
+	"$WP_CLI_PHAR" --path="$SITE_PATH/app/public" "$@"
