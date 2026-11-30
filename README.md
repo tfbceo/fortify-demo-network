@@ -48,7 +48,7 @@ One-time setup on each computer: copy `local.env.example` to `local.env` and set
 
 ## Rebuild from a fresh LocalWP site
 
-Current network (2026-11-28): WordPress 7.1.5, PHP 8.5, Elementor 4.4.2, Elementor Pro 4.4.0, Hello Elementor 3.5.2, Sitelets 1.1.10. The rebuild steps were last run end to end on Elementor 4.4.1 and Sitelets 1.1.4.
+Current network (2026-11-30): WordPress 7.1.5, PHP 8.5, Elementor 4.4.2, Elementor Pro 4.4.0, Hello Elementor 3.5.2, Sitelets 1.1.11. The rebuild steps were last run end to end on Elementor 4.4.1 and Sitelets 1.1.4.
 
 1. **Create the site in Local.** Name `fortify-demo` (domain `fortify-demo.local`), custom environment, web server **Apache**, a current PHP and MySQL/MariaDB. Set an admin user of your own.
 2. **Convert to subdirectory multisite.** In Local's site shell:
@@ -60,7 +60,7 @@ Current network (2026-11-28): WordPress 7.1.5, PHP 8.5, Elementor 4.4.2, Element
 4. **Install plugins and theme.**
    - Hello Elementor (from WordPress.org), then network-enable it.
    - Elementor and Elementor Pro, network-activated. Activate the Elementor Pro license.
-   - Sitelets: upload the current release, `sitelets-for-multisite.1.1.10.zip` as of 2026-11-28 (1.1.4 is the minimum: it is required for corporate pages on office sites), network-activate.
+   - Sitelets: upload the current release, `sitelets-for-multisite.1.1.11.zip` as of 2026-11-30 (1.1.4 is the minimum: it is required for corporate pages on office sites), network-activate.
 5. **Copy this repo's code into the site** (copy, or symlink from `wp-content` for active development):
    - `themes/fortify-child` to `wp-content/themes/fortify-child`
    - `mu-plugins/fortify-noindex.php` to `wp-content/mu-plugins/fortify-noindex.php` (create the folder)

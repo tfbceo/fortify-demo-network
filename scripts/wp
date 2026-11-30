@@ -39,7 +39,7 @@ if [ -z "$reader" ]; then
 fi
 [ -n "$reader" ] || die "no LocalWP PHP found under $services; set PHP_BIN in local.env"
 
-# Prints "<id> <php version> <mysql port>" for the site whose path is SITE_PATH
+# Prints "<id> <php version> <db port> <db service-version>" for the site whose path is SITE_PATH
 # (or whose ID is LOCAL_SITE_ID), or nothing.
 record="$("$reader" -n -r '
 	$sites = json_decode( (string) @file_get_contents( $argv[1] ), true ) ?: array();
@@ -50,13 +50,14 @@ record="$("$reader" -n -r '
 	};
 	foreach ( $sites as $id => $s ) {
 		if ( ( $argv[3] !== "" && $id === $argv[3] ) || ( $argv[3] === "" && $norm( $s["path"] ?? "" ) === $norm( $argv[2] ) ) ) {
-			$port = $s["services"]["mariadb"]["ports"]["MYSQL"][0] ?? $s["services"]["mysql"]["ports"]["MYSQL"][0] ?? "";
-			echo $id, " ", $s["services"]["php"]["version"] ?? ( $s["phpVersion"] ?? "" ), " ", $port;
+			$db   = isset( $s["services"]["mariadb"] ) ? "mariadb" : "mysql";
+			$port = $s["services"][ $db ]["ports"]["MYSQL"][0] ?? "";
+			echo $id, " ", $s["services"]["php"]["version"] ?? ( $s["phpVersion"] ?? "" ), " ", $port, " ", $db, "-", $s["services"][ $db ]["version"] ?? "";
 			break;
 		}
 	}
 ' -- "$local_data/sites.json" "$SITE_PATH" "${LOCAL_SITE_ID:-}")"
-read -r rec_id rec_php rec_port <<< "${record:-}" || true
+read -r rec_id rec_php rec_port rec_db <<< "${record:-}" || true
 
 site_id="${LOCAL_SITE_ID:-${rec_id:-}}"
 db_port="${DB_PORT:-${rec_port:-}}"
@@ -76,6 +77,14 @@ ini="$local_data/run/$site_id/conf/php/php.ini"
 # Local's php.ini loads imagick, whose DLLs sit next to PHP; Local's shell puts them on PATH.
 php_dir="$(dirname "$php")"
 [ -d "$php_dir/ImageMagick" ] && PATH="$(cygpath -u "$php_dir/ImageMagick" 2>/dev/null || echo "$php_dir/ImageMagick"):$PATH"
+
+# wp db (query, export, ...) runs the mysql / mysqldump clients of the site's database service.
+if [ -n "${rec_db:-}" ]; then
+	for d in "$services/$rec_db"+*/bin/win64/bin "$services/$rec_db"+*/bin/win32/bin; do
+		[ -f "$d/mysql.exe" ] && PATH="$(cygpath -u "$d" 2>/dev/null || echo "$d"):$PATH" && break
+	done
+fi
+export MYSQL_TCP_PORT="$db_port"
 
 # Hide PHP 8.5 deprecation notices from WP-CLI's bundled libraries; keep everything else.
 exec "$php" -c "$ini" \
