@@ -1,0 +1,325 @@
+{
+    "post_title": "Default Kit",
+    "settings": {
+        "__globals__": {
+            "body_color": "globals/colors?id=text",
+            "body_background_color": "globals/colors?id=paper",
+            "link_normal_color": "globals/colors?id=primary",
+            "link_hover_color": "globals/colors?id=indigo700",
+            "h1_color": "globals/colors?id=secondary",
+            "h1_typography_typography": "globals/typography?id=primary",
+            "h2_color": "globals/colors?id=secondary",
+            "h2_typography_typography": "globals/typography?id=primary",
+            "h3_color": "globals/colors?id=secondary",
+            "h3_typography_typography": "globals/typography?id=primary",
+            "h4_color": "globals/colors?id=secondary",
+            "h4_typography_typography": "globals/typography?id=primary",
+            "h5_color": "globals/colors?id=secondary",
+            "h5_typography_typography": "globals/typography?id=primary",
+            "h6_color": "globals/colors?id=secondary",
+            "h6_typography_typography": "globals/typography?id=primary",
+            "button_text_color": "globals/colors?id=paper",
+            "button_background_color": "globals/colors?id=primary",
+            "button_hover_background_color": "globals/colors?id=indigo700"
+        },
+        "activeItemIndex": 1,
+        "active_breakpoints": [
+            "viewport_mobile",
+            "viewport_mobile_extra",
+            "viewport_tablet"
+        ],
+        "body_background_background": "classic",
+        "body_background_color": "#FFFFFF",
+        "body_color": "#56546E",
+        "body_typography_font_family": "Plus Jakarta Sans",
+        "body_typography_font_size": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+        },
+        "body_typography_font_weight": "400",
+        "body_typography_line_height": {
+            "unit": "em",
+            "size": 1.6000000000000001,
+            "sizes": []
+        },
+        "body_typography_typography": "custom",
+        "button_background_color": "#4F46E5",
+        "button_border_radius": {
+            "unit": "px",
+            "top": "999",
+            "right": "999",
+            "bottom": "999",
+            "left": "999",
+            "isLinked": true
+        },
+        "button_hover_background_color": "#4338CA",
+        "button_padding": {
+            "unit": "px",
+            "top": "15",
+            "right": "26",
+            "bottom": "15",
+            "left": "26",
+            "isLinked": false
+        },
+        "button_text_color": "#FFFFFF",
+        "button_typography_font_family": "Plus Jakarta Sans",
+        "button_typography_font_size": {
+            "unit": "px",
+            "size": 17,
+            "sizes": []
+        },
+        "button_typography_font_weight": "700",
+        "button_typography_typography": "custom",
+        "colors_enable_styleguide_preview": "yes",
+        "container_padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "24",
+            "bottom": "0",
+            "left": "24",
+            "isLinked": false
+        },
+        "container_width": {
+            "unit": "px",
+            "size": 1132,
+            "sizes": []
+        },
+        "custom_colors": [
+            {
+                "_id": "indigo700",
+                "title": "Indigo 700",
+                "color": "#4338CA"
+            },
+            {
+                "_id": "indigodeep",
+                "title": "Indigo Deep",
+                "color": "#2A2666"
+            },
+            {
+                "_id": "indigotint",
+                "title": "Indigo Tint",
+                "color": "#EEF0FE"
+            },
+            {
+                "_id": "indigoline",
+                "title": "Indigo Line",
+                "color": "#DDDBF7"
+            },
+            {
+                "_id": "ink2",
+                "title": "Ink 2",
+                "color": "#15132F"
+            },
+            {
+                "_id": "night",
+                "title": "Night",
+                "color": "#272350"
+            },
+            {
+                "_id": "paper",
+                "title": "Paper",
+                "color": "#FFFFFF"
+            },
+            {
+                "_id": "lav0",
+                "title": "Lavender 0",
+                "color": "#FAF9FF"
+            },
+            {
+                "_id": "lav1",
+                "title": "Lavender 1",
+                "color": "#F6F4FD"
+            },
+            {
+                "_id": "lav2",
+                "title": "Lavender 2",
+                "color": "#ECEAFB"
+            },
+            {
+                "_id": "muted",
+                "title": "Muted",
+                "color": "#8B8AA3"
+            },
+            {
+                "_id": "line",
+                "title": "Line",
+                "color": "#E9E7F4"
+            },
+            {
+                "_id": "ondark",
+                "title": "On Dark",
+                "color": "#CFCDEE"
+            },
+            {
+                "_id": "ondarkmuted",
+                "title": "On Dark Muted",
+                "color": "#9794AD"
+            },
+            {
+                "_id": "ondarkaccent",
+                "title": "On Dark Accent",
+                "color": "#B9B4F5"
+            },
+            {
+                "_id": "emeralddark",
+                "title": "Emerald Dark",
+                "color": "#0A7A54"
+            },
+            {
+                "_id": "emeraldbright",
+                "title": "Emerald Bright",
+                "color": "#34D399"
+            },
+            {
+                "_id": "emeraldtint",
+                "title": "Emerald Tint",
+                "color": "#E7F7F0"
+            },
+            {
+                "_id": "star",
+                "title": "Review Star",
+                "color": "#FBBC05"
+            },
+            {
+                "_id": "glass",
+                "title": "Glass",
+                "color": "#FFFFFFF0"
+            },
+            {
+                "_id": "ondarkline",
+                "title": "On Dark Line",
+                "color": "#FFFFFF1F"
+            },
+            {
+                "_id": "ondarkfill",
+                "title": "On Dark Fill",
+                "color": "#FFFFFF12"
+            },
+            {
+                "_id": "scrim",
+                "title": "Scrim",
+                "color": "#1A1838D1"
+            }
+        ],
+        "custom_css": "/* Fortify design tokens (phase 2). Colors are the kit's global colors:\n   var(--e-global-color-primary), var(--e-global-color-night) and so on. */\n:root {\n\t/* Spacing scale: the only values used for layout padding, margins and gaps. */\n\t--space-8: 8px;\n\t--space-12: 12px;\n\t--space-16: 16px;\n\t--space-24: 24px;\n\t--space-32: 32px;\n\t--space-48: 48px;\n\t--space-64: 64px;\n\t--space-88: 88px;\n\t/* Shapes. */\n\t--radius: 16px;\n\t--radius-lg: 24px;\n\t--radius-pill: 999px;\n\t--shadow-sm: 0 1px 2px rgba(30,27,75,.06), 0 4px 16px rgba(30,27,75,.05);\n\t--shadow-md: 0 12px 36px rgba(30,27,75,.10);\n\t--shadow-lg: 0 30px 70px -20px rgba(30,27,75,.28);\n}",
+        "custom_typography": [],
+        "default_generic_fonts": "system-ui, -apple-system, Segoe UI, Roboto, sans-serif",
+        "h1_color": "#1E1B4B",
+        "h1_typography_typography": "custom",
+        "h2_color": "#1E1B4B",
+        "h2_typography_typography": "custom",
+        "h3_color": "#1E1B4B",
+        "h3_typography_typography": "custom",
+        "h4_color": "#1E1B4B",
+        "h4_typography_typography": "custom",
+        "h5_color": "#1E1B4B",
+        "h5_typography_typography": "custom",
+        "h6_color": "#1E1B4B",
+        "h6_typography_typography": "custom",
+        "hello_footer_copyright_text": "All rights reserved",
+        "link_hover_color": "#4338CA",
+        "link_normal_color": "#4F46E5",
+        "page_title_selector": "h1.entry-title",
+        "site_description": "Sitelets Demo",
+        "site_favicon": {
+            "url": "http://fortify-demo.local/wp-content/uploads/2026/11/Fortify-Blue-Icon.jpg",
+            "id": 22,
+            "size": "",
+            "alt": "",
+            "source": "library"
+        },
+        "site_logo": {
+            "url": "http://fortify-demo.local/wp-content/uploads/2026/11/Fortify-Listings-Logo-jpg.jpg",
+            "id": 21,
+            "size": "",
+            "alt": "",
+            "source": "library"
+        },
+        "site_name": "Fortify Listings Sitelets Demo",
+        "space_between_widgets": {
+            "column": "16",
+            "row": "16",
+            "isLinked": true,
+            "unit": "px",
+            "size": 16
+        },
+        "system_colors": [
+            {
+                "_id": "primary",
+                "title": "Indigo",
+                "color": "#4F46E5"
+            },
+            {
+                "_id": "secondary",
+                "title": "Ink",
+                "color": "#1E1B4B"
+            },
+            {
+                "_id": "text",
+                "title": "Slate",
+                "color": "#56546E"
+            },
+            {
+                "_id": "accent",
+                "title": "Emerald",
+                "color": "#0E9F6E"
+            }
+        ],
+        "system_typography": [
+            {
+                "_id": "primary",
+                "title": "Headings",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.0800000000000001,
+                    "sizes": []
+                },
+                "typography_letter_spacing": {
+                    "unit": "em",
+                    "size": -0.02,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "secondary",
+                "title": "Subheadings",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_weight": "700"
+            },
+            {
+                "_id": "text",
+                "title": "Body",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 17,
+                    "sizes": []
+                },
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.6000000000000001,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "accent",
+                "title": "Buttons and eyebrows",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_weight": "700"
+            }
+        ],
+        "viewport_lg": 981,
+        "viewport_md": 561,
+        "viewport_mobile": 560,
+        "viewport_mobile_extra": 760,
+        "viewport_tablet": 980
+    }
+}

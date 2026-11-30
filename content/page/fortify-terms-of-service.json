@@ -1,0 +1,180 @@
+{
+    "build_key": "page-fortify-terms-of-service",
+    "post": {
+        "post_type": "page",
+        "post_name": "fortify-terms-of-service",
+        "post_title": "Terms of Service",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-fortify-terms-of-service",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "204d264",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "legal-terms-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "49cebac",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Legal",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "44b7194",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Terms of Service",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "faa5745",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>The terms that govern your use of fortifylistings.com and Fortify Listing Services.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "0f2bd0d",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Effective Date: April 1, 2026</p>",
+                        "_css_classes": "fx-page-updated"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "13de4b3",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Legal text",
+                "_element_id": "legal-terms-body",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "a295801",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p class=\"lead\">These Terms of Service (“Terms”) govern your use of the website and services provided by Fortify Listing Services LLC (“Fortify,” “we,” “our,” or “us”). By accessing or using our website or services, you agree to these Terms.</p><h2>1. Description of Services</h2><p>Fortify Listing Services provides brokerage-supported real estate listing services that allow property owners to submit properties for listing on participating Multiple Listing Services (MLS) and related marketing platforms. Fortify operates as a licensed real estate brokerage in the State of Florida.</p><h2>2. Eligibility</h2><p>Users must be at least 18 years of age and legally able to enter into contracts to use our services. By using the website, you represent that all information provided is accurate and complete.</p><h2>3. Listing Submissions</h2><p>Users submitting property listings agree that:</p><ul><li>The information provided is accurate and truthful</li><li>They have authority to list the property</li><li>Submitted content does not violate any laws or MLS rules</li></ul><p>Fortify reserves the right to reject or remove listings that violate applicable rules or policies.</p><h2>4. Brokerage Relationship</h2><p>Submitting information through the Fortify platform does not automatically create a brokerage relationship. A brokerage relationship is established only upon execution of a formal listing agreement between the property owner and Fortify Listing Services LLC.</p><h2>5. Fees and Payments</h2><p>Service fees and commission structures are disclosed through our pricing materials and listing agreements. Payments may be processed through third-party payment processors.</p><h2>6. User Conduct</h2><p>Users agree not to:</p><ul><li>Submit false or misleading information</li><li>Attempt unauthorized access to the platform</li><li>Interfere with system functionality</li><li>Use the platform for unlawful purposes</li></ul><h2>7. Intellectual Property</h2><p>All content on this website, including text, logos, graphics, and software, is owned by Fortify Listing Services LLC or its licensors and may not be reproduced without permission.</p><h2>8. Disclaimer of Warranties</h2><p>The website and services are provided “as is” and “as available” without warranties of any kind, express or implied.</p><h2>9. Limitation of Liability</h2><p>To the maximum extent permitted by law, Fortify Listing Services LLC shall not be liable for any indirect, incidental, or consequential damages arising from the use of our website or services.</p><h2>10. Governing Law</h2><p>These Terms are governed by the laws of the State of Florida.</p><h2>11. Modifications</h2><p>We reserve the right to update these Terms at any time. Continued use of the website constitutes acceptance of the updated Terms.</p><h2>12. Contact</h2><div class=\"callout\"><p><strong>Fortify Listing Services LLC</strong><br>Sarasota, FL<br><a href=\"mailto:support@fortifylistings.com\">support@fortifylistings.com</a></p></div>",
+                        "_css_classes": "fx-legal"
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

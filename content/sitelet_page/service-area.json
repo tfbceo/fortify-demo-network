@@ -1,0 +1,864 @@
+{
+    "build_key": "office-service-area",
+    "post": {
+        "post_type": "sitelet_page",
+        "post_name": "service-area",
+        "post_title": "Service Area",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "office-service-area",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "4d7e382",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "sa-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "daa2754",
+                    "elType": "widget",
+                    "widgetType": "fortify-office-info",
+                    "isInner": false,
+                    "settings": {
+                        "field": "name",
+                        "before": "Fortify ",
+                        "after": " office",
+                        "tag": "p",
+                        "fallback": "Fortify local office",
+                        "preview_office": "tampa",
+                        "_css_classes": "fx-office-eyebrow",
+                        "section_info_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "2935710",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Where we list homes",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "14",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "79a0adc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>The counties and ZIP codes this office covers, and what sellers here should know.</p>",
+                        "_css_classes": "fx-page-sub",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "1568cc8",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Coverage (registry)",
+                "_element_id": "sa-overview",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "2281c9a",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) minmax(0,1fr)"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "24",
+                            "column": "48",
+                            "isLinked": false,
+                            "size": 24
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Coverage grid",
+                        "grid_align_items": "start",
+                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                        "section_background_multisite_sitelet_permissions": "yes",
+                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                        "section_border_multisite_sitelet_permissions": "yes",
+                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                        "section_layout_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": [
+                        {
+                            "id": "7923ac0",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Coverage facts",
+                                "css_classes": "fx-office-facts",
+                                "flex_direction": "column",
+                                "section_layout_container_multisite_sitelet_permissions": "yes",
+                                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                                "section_background_multisite_sitelet_permissions": "yes",
+                                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                                "section_border_multisite_sitelet_permissions": "yes",
+                                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                                "section_layout_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": [
+                                {
+                                    "id": "c30ad0b",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Coverage",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow",
+                                        "section_title_multisite_sitelet_permissions": "yes",
+                                        "section_title_style_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "01b13ff",
+                                    "elType": "widget",
+                                    "widgetType": "fortify-office-info",
+                                    "isInner": false,
+                                    "settings": {
+                                        "field": "counties",
+                                        "before": "Counties: ",
+                                        "preview_office": "tampa",
+                                        "section_info_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "79171ea",
+                                    "elType": "widget",
+                                    "widgetType": "fortify-office-info",
+                                    "isInner": false,
+                                    "settings": {
+                                        "field": "mls",
+                                        "before": "Listings go on ",
+                                        "after": ", the MLS local agents search.",
+                                        "preview_office": "tampa",
+                                        "section_info_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "c839e17",
+                                    "elType": "widget",
+                                    "widgetType": "fortify-office-info",
+                                    "isInner": false,
+                                    "settings": {
+                                        "field": "state",
+                                        "before": "Licensed in ",
+                                        "preview_office": "tampa",
+                                        "section_info_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "48e4594",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "ZIP codes",
+                                "css_classes": "fx-office-facts",
+                                "flex_direction": "column",
+                                "section_layout_container_multisite_sitelet_permissions": "yes",
+                                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                                "section_background_multisite_sitelet_permissions": "yes",
+                                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                                "section_border_multisite_sitelet_permissions": "yes",
+                                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                                "section_layout_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": [
+                                {
+                                    "id": "cf2363c",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "ZIP codes served",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow",
+                                        "section_title_multisite_sitelet_permissions": "yes",
+                                        "section_title_style_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "9ba2ea7",
+                                    "elType": "widget",
+                                    "widgetType": "fortify-office-info",
+                                    "isInner": false,
+                                    "settings": {
+                                        "field": "zips",
+                                        "preview_office": "tampa",
+                                        "_css_classes": "fx-office-zips",
+                                        "section_info_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "a89bf74",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Not sure? <a href=\"/locations/\">Check any ZIP code →</a></p>",
+                                        "_css_classes": "fx-local-note",
+                                        "section_editor_multisite_sitelet_permissions": "yes",
+                                        "section_style_multisite_sitelet_permissions": "yes",
+                                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                                        "_section_style_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_background_multisite_sitelet_permissions": "yes",
+                                        "_section_border_multisite_sitelet_permissions": "yes",
+                                        "_section_masking_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "8f26278",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Neighborhoods (editable by the office)",
+                "_element_id": "sa-neighborhoods",
+                "css_classes": "fx-section fx-sec-lav",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "9e58b7c",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Neighborhoods",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column",
+                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                        "section_background_multisite_sitelet_permissions": "yes",
+                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                        "section_border_multisite_sitelet_permissions": "yes",
+                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                        "section_layout_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": [
+                        {
+                            "id": "ef93542",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Neighborhoods",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow",
+                                "section_title_multisite_sitelet_permissions": "yes",
+                                "section_title_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "2daf2c8",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Neighborhoods we know",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2m",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                },
+                                "section_title_multisite_sitelet_permissions": "yes",
+                                "section_title_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "75a1628",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Sample text. The office lists the neighborhoods and communities it sells in most, with a line on what makes each one distinct.</p>",
+                                "_css_classes": "fx-lead fx-local-text",
+                                "_title": "Neighborhoods text (editable)",
+                                "section_style_multisite_sitelet_permissions": "yes",
+                                "section_drop_cap_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes",
+                                "drop_cap_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "6a44483",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Market notes (editable by the office)",
+                "_element_id": "sa-market-notes",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "4593e09",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Market notes",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column",
+                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                        "section_background_multisite_sitelet_permissions": "yes",
+                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                        "section_border_multisite_sitelet_permissions": "yes",
+                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                        "section_layout_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": [
+                        {
+                            "id": "31f7afb",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Local market notes",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow",
+                                "section_title_multisite_sitelet_permissions": "yes",
+                                "section_title_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "12695af",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "What sellers here should know",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2m",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                },
+                                "section_title_multisite_sitelet_permissions": "yes",
+                                "section_title_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "57a2261",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Sample text. The office adds local notes: typical days on market, seasonal patterns, HOA or flood-zone questions buyers ask, and anything else that affects pricing here.</p>",
+                                "_css_classes": "fx-lead fx-local-text",
+                                "_title": "Market notes text (editable)",
+                                "section_style_multisite_sitelet_permissions": "yes",
+                                "section_drop_cap_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes",
+                                "drop_cap_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

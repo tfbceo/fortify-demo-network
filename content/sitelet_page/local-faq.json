@@ -1,0 +1,588 @@
+{
+    "build_key": "office-local-faq",
+    "post": {
+        "post_type": "sitelet_page",
+        "post_name": "local-faq",
+        "post_title": "Local FAQ",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "office-local-faq",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "372baf9",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "localfaq-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "b07ae78",
+                    "elType": "widget",
+                    "widgetType": "fortify-office-info",
+                    "isInner": false,
+                    "settings": {
+                        "field": "name",
+                        "before": "Fortify ",
+                        "after": " office",
+                        "tag": "p",
+                        "fallback": "Fortify local office",
+                        "preview_office": "tampa",
+                        "_css_classes": "fx-office-eyebrow",
+                        "section_info_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "150f6c0",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Questions sellers ask here",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "14",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "f1fda59",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Local answers from this office. For questions about plans and pricing, see the full FAQ.</p>",
+                        "_css_classes": "fx-page-sub",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "fff2424",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Local FAQ entries",
+                "_element_id": "localfaq-entries",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "5d2d7f0",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "FAQ list",
+                        "css_classes": "fx-faq-wrap",
+                        "flex_direction": "column",
+                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                        "section_background_multisite_sitelet_permissions": "yes",
+                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                        "section_border_multisite_sitelet_permissions": "yes",
+                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                        "section_layout_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": [
+                        {
+                            "id": "82313b0",
+                            "elType": "widget",
+                            "widgetType": "nested-accordion",
+                            "isInner": false,
+                            "settings": {
+                                "items": [
+                                    {
+                                        "_id": "9a8f772",
+                                        "item_title": "How long do homes take to sell here?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "49c1333",
+                                        "item_title": "Which MLS will my listing appear on?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "871f361",
+                                        "item_title": "Do you handle showings in my area?",
+                                        "element_css_id": ""
+                                    }
+                                ],
+                                "title_tag": "h3",
+                                "default_state": "expanded",
+                                "max_items_expended": "multiple",
+                                "accordion_item_title_icon": {
+                                    "value": "fas fa-plus",
+                                    "library": "fa-solid"
+                                },
+                                "accordion_item_title_icon_active": {
+                                    "value": "fas fa-plus",
+                                    "library": "fa-solid"
+                                },
+                                "_css_classes": "fx-faq-cards fx-local-text",
+                                "_title": "Local FAQ entries (editable by the office)",
+                                "section_interactions_multisite_sitelet_permissions": "yes",
+                                "section_accordion_style_multisite_sitelet_permissions": "yes",
+                                "section_header_style_multisite_sitelet_permissions": "yes",
+                                "section_content_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes",
+                                "heading_accordion_item_title_icon_multisite_sitelet_permissions": "yes",
+                                "accordion_item_title_icon_multisite_sitelet_permissions": "yes",
+                                "accordion_item_title_icon_active_multisite_sitelet_permissions": "yes",
+                                "title_tag_multisite_sitelet_permissions": "yes",
+                                "faq_schema_multisite_sitelet_permissions": "yes",
+                                "faq_schema_message_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": [
+                                {
+                                    "id": "05e3dd7",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column",
+                                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                                        "section_background_multisite_sitelet_permissions": "yes",
+                                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                                        "section_border_multisite_sitelet_permissions": "yes",
+                                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                                        "section_layout_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "b249234",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Sample answer. The office replaces this with local figures: typical days on market and how that changes through the year.</p>",
+                                                "_css_classes": "fx-local-text",
+                                                "section_style_multisite_sitelet_permissions": "yes",
+                                                "section_drop_cap_multisite_sitelet_permissions": "yes",
+                                                "_section_style_multisite_sitelet_permissions": "yes",
+                                                "section_effects_multisite_sitelet_permissions": "yes",
+                                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                                "_section_background_multisite_sitelet_permissions": "yes",
+                                                "_section_border_multisite_sitelet_permissions": "yes",
+                                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                                "section_custom_css_multisite_sitelet_permissions": "yes",
+                                                "drop_cap_multisite_sitelet_permissions": "yes"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "5ceea56",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column",
+                                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                                        "section_background_multisite_sitelet_permissions": "yes",
+                                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                                        "section_border_multisite_sitelet_permissions": "yes",
+                                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                                        "section_layout_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "f186f83",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Sample answer. The office names its MLS and explains that the listing also appears on Zillow, Realtor.com, Redfin and other sites.</p>",
+                                                "_css_classes": "fx-local-text",
+                                                "section_style_multisite_sitelet_permissions": "yes",
+                                                "section_drop_cap_multisite_sitelet_permissions": "yes",
+                                                "_section_style_multisite_sitelet_permissions": "yes",
+                                                "section_effects_multisite_sitelet_permissions": "yes",
+                                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                                "_section_background_multisite_sitelet_permissions": "yes",
+                                                "_section_border_multisite_sitelet_permissions": "yes",
+                                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                                "section_custom_css_multisite_sitelet_permissions": "yes",
+                                                "drop_cap_multisite_sitelet_permissions": "yes"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "2b5d8a9",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column",
+                                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                                        "section_background_multisite_sitelet_permissions": "yes",
+                                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                                        "section_border_multisite_sitelet_permissions": "yes",
+                                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                                        "section_layout_multisite_sitelet_permissions": "yes",
+                                        "section_effects_multisite_sitelet_permissions": "yes",
+                                        "_section_transform_multisite_sitelet_permissions": "yes",
+                                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "f963565",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Sample answer. The office explains how showings and lockbox access work locally on each plan.</p>",
+                                                "_css_classes": "fx-local-text",
+                                                "section_style_multisite_sitelet_permissions": "yes",
+                                                "section_drop_cap_multisite_sitelet_permissions": "yes",
+                                                "_section_style_multisite_sitelet_permissions": "yes",
+                                                "section_effects_multisite_sitelet_permissions": "yes",
+                                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                                "_section_background_multisite_sitelet_permissions": "yes",
+                                                "_section_border_multisite_sitelet_permissions": "yes",
+                                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                                "section_custom_css_multisite_sitelet_permissions": "yes",
+                                                "drop_cap_multisite_sitelet_permissions": "yes"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "505a54c",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Link to the full FAQ",
+                "_element_id": "localfaq-corporate-link",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "23b9723",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>More questions? <a href=\"/faqs/\">See the full FAQ →</a></p>",
+                        "_css_classes": "fx-more-line",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

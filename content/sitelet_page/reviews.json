@@ -1,0 +1,321 @@
+{
+    "build_key": "office-reviews",
+    "post": {
+        "post_type": "sitelet_page",
+        "post_name": "reviews",
+        "post_title": "Reviews",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "office-reviews",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "e1ec2e8",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "reviews-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "a3bb8e7",
+                    "elType": "widget",
+                    "widgetType": "fortify-office-info",
+                    "isInner": false,
+                    "settings": {
+                        "field": "name",
+                        "before": "Fortify ",
+                        "after": " office",
+                        "tag": "p",
+                        "fallback": "Fortify local office",
+                        "preview_office": "tampa",
+                        "_css_classes": "fx-office-eyebrow",
+                        "section_info_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "588739b",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "What local sellers say",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "14",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "dd71691",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Reviews from sellers this office has worked with.</p>",
+                        "_css_classes": "fx-page-sub",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "9c2ad4b",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Reviews (Office Profile)",
+                "_element_id": "reviews-list",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "9c7d22a",
+                    "elType": "widget",
+                    "widgetType": "fortify-local-reviews",
+                    "isInner": false,
+                    "settings": {
+                        "preview_office": "tampa",
+                        "columns": "3",
+                        "section_reviews_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "34874ac",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Review disclosure",
+                "_element_id": "reviews-disclosure",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "0c1dcd2",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Reviews on this page are provided by the local office from sellers it has worked with. Reviews marked as sample are demo content, not real customer reviews.</p>",
+                        "_css_classes": "fx-local-note",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

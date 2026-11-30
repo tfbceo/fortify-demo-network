@@ -1,0 +1,554 @@
+{
+    "build_key": "footer",
+    "post": {
+        "post_type": "elementor_library",
+        "post_name": "fortify-footer",
+        "post_title": "Fortify footer",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_conditions": [
+            "include/general"
+        ],
+        "_elementor_edit_mode": "builder",
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "footer",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "footer"
+    },
+    "elementor": [
+        {
+            "id": "1e828ce",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Site footer",
+                "_element_id": "site-footer",
+                "css_classes": "fx-footer",
+                "html_tag": "footer",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "90e5aa8",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "1.7fr 1fr 1fr 1.1fr"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "32",
+                            "column": "32",
+                            "isLinked": true,
+                            "size": 32
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Footer columns",
+                        "css_classes": "fx-foot-top",
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "1b538f2",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "12",
+                                    "column": "12",
+                                    "isLinked": true,
+                                    "size": 12
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Brand",
+                                "css_classes": "fx-foot-brand",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "c5ef17e",
+                                    "elType": "widget",
+                                    "widgetType": "image",
+                                    "isInner": false,
+                                    "settings": {
+                                        "_title": "Logo (light)",
+                                        "image": {
+                                            "url": "/wp-content/themes/fortify-child/assets/img/fortify-logo-wordmark-white.svg",
+                                            "id": "",
+                                            "alt": "Fortify Listing Services",
+                                            "source": "library"
+                                        },
+                                        "image_size": "full",
+                                        "link_to": "custom",
+                                        "link": {
+                                            "url": "/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "_css_classes": "fx-logo fx-logo--light"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "018ecfe",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Broker-supported flat fee MLS listing for capable Florida sellers.</p>",
+                                        "_css_classes": "fx-foot-blurb"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "34bd1f6",
+                                    "elType": "widget",
+                                    "widgetType": "fortify-office-info",
+                                    "isInner": false,
+                                    "settings": {
+                                        "field": "phone",
+                                        "fallback": "(407) 777-4-MLS",
+                                        "fallback_link": "tel:4077774657",
+                                        "_css_classes": "fx-foot-phone"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "d5b49cd",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "16",
+                                    "column": "16",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Learn links",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "44e662f",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Learn",
+                                        "header_size": "p",
+                                        "_css_classes": "fx-foot-head"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "50e37ea",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "383d5dc",
+                                                "text": "How it works",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/how-it-works/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "e39eff2",
+                                                "text": "Plans & pricing",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/plans/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "f6e599c",
+                                                "text": "FAQ",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/faqs/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "47d5b96",
+                                                "text": "About Fortify",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/about/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-foot-links"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "c16a28f",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "16",
+                                    "column": "16",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Support links",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "7f5735b",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Support",
+                                        "header_size": "p",
+                                        "_css_classes": "fx-foot-head"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "86f7c56",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "4b39a28",
+                                                "text": "Contact",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/contact/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "7a12c38",
+                                                "text": "Help center",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "https://help.fortifylistings.com",
+                                                    "is_external": "on",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "1629464",
+                                                "text": "Sign in",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "https://app.fortifylistings.com/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-foot-links"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "b8336ad",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "16",
+                                    "column": "16",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Legal links",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "56f05ba",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Legal",
+                                        "header_size": "p",
+                                        "_css_classes": "fx-foot-head"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "7121bf4",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "c06bccb",
+                                                "text": "Privacy policy",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/fortify-privacy-policy/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "767090a",
+                                                "text": "Terms of service",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/fortify-terms-of-service/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "bbd5a99",
+                                                "text": "Equal housing",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/fortify-equal-housing-statement/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "f116a1c",
+                                                "text": "Payment terms",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/fortify-payment-terms/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "1c66f83",
+                                                "text": "Sample agreement",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "/fortify-sample-listing-agreement/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-foot-links"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "8674c45",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "12",
+                            "column": "12",
+                            "isLinked": true,
+                            "size": 12
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Office directory",
+                        "_element_id": "footer-offices",
+                        "css_classes": "fx-foot-offices",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "f338ac1",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Our offices",
+                                "header_size": "p",
+                                "_css_classes": "fx-foot-head"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "4828ef6",
+                            "elType": "widget",
+                            "widgetType": "fortify-office-directory",
+                            "isInner": false,
+                            "settings": {
+                                "layout": "list",
+                                "_css_classes": "fx-foot-office-list"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "bec57ac",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Fortify Listing Services LLC · Licensed Florida Real Estate Brokerage · <a href=\"https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=2F584AC97289A0AF647A608799927DA4\" target=\"_blank\" rel=\"noopener noreferrer\">Florida Brokerage License CQ1074119</a> · Licensed in FL, AZ &amp; TN · Serving Stellar MLS markets statewide · (407) 777-4-MLS.</p><p>Buyer-agent compensation, if offered, is separate and set by the seller. Savings comparisons are estimates based on typical listing-side percentage commissions and do not include buyer-agent compensation, closing costs, concessions, or other seller expenses. Flat fee due at closing only if the home sells, subject to the listing agreement. © 2026 Fortify Listing Services LLC.</p>",
+                        "_css_classes": "fx-foot-fine"
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

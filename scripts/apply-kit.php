@@ -7,9 +7,14 @@
  * Re-runnable. Overwrites colors, typography, layout, breakpoints and the kit
  * custom CSS; leaves every other kit setting alone. The kit reaches a sitelet
  * only when the sitelet is created, so run this before phase 6.
+ *
+ * Since 2026-11-30 the kit as edited on site 1 is kept in content/kit.json and
+ * restored by import-content.php. This script stops if the kit was changed after
+ * its last run (FORTIFY_FORCE=1 overrides).
  */
 
 defined( 'ABSPATH' ) || exit;
+require_once __DIR__ . '/lib/content-io.php';
 
 if ( ! is_main_site() ) {
 	WP_CLI::error( 'Run on the main site (site 1).' );
@@ -20,6 +25,7 @@ $kit    = $plugin->kits_manager->get_active_kit();
 if ( ! $kit || ! $kit->get_id() ) {
 	WP_CLI::error( 'No active Elementor kit.' );
 }
+fx_guard_unedited( $kit->get_id(), 'The Elementor kit' );
 
 $settings = $kit->get_meta( '_elementor_page_settings' );
 $settings = is_array( $settings ) ? $settings : array();
@@ -187,6 +193,7 @@ CSS;
 // not registered, and save() drops every setting it cannot match to a control.
 update_post_meta( $kit->get_id(), '_elementor_page_settings', wp_slash( $settings ) );
 clean_post_cache( $kit->get_id() );
+fx_record_build( $kit->get_id() );
 $plugin->documents->get( $kit->get_id(), false ); // reload, bypassing the document cache
 $kit = $plugin->kits_manager->get_active_kit();
 

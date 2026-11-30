@@ -1,0 +1,216 @@
+{
+    "build_key": "header",
+    "post": {
+        "post_type": "elementor_library",
+        "post_name": "fortify-header",
+        "post_title": "Fortify header",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_conditions": [
+            "include/general"
+        ],
+        "_elementor_edit_mode": "builder",
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "header",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "header"
+    },
+    "elementor": [
+        {
+            "id": "ca000da",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Site header",
+                "_element_id": "site-header",
+                "css_classes": "fx-header",
+                "html_tag": "div",
+                "flex_direction": "row",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "center",
+                "flex_wrap": "nowrap",
+                "min_height": {
+                    "unit": "px",
+                    "size": 68
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "0",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "0536898",
+                    "elType": "widget",
+                    "widgetType": "image",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "Logo",
+                        "image": {
+                            "url": "/wp-content/themes/fortify-child/assets/img/fortify-logo-wordmark.svg",
+                            "id": "",
+                            "alt": "Fortify Listing Services",
+                            "source": "library"
+                        },
+                        "image_size": "full",
+                        "link_to": "custom",
+                        "link": {
+                            "url": "/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "_css_classes": "fx-logo"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "ca0cf52",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "16",
+                            "column": "16",
+                            "isLinked": true,
+                            "size": 16
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Navigation",
+                        "flex_direction": "row",
+                        "flex_justify_content": "flex-end",
+                        "flex_align_items": "center",
+                        "width": {
+                            "unit": "custom",
+                            "size": "auto"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "52ec25a",
+                            "elType": "widget",
+                            "widgetType": "icon-list",
+                            "isInner": false,
+                            "settings": {
+                                "icon_list": [
+                                    {
+                                        "_id": "1faf389",
+                                        "text": "How it works",
+                                        "selected_icon": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "link": {
+                                            "url": "/how-it-works/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        }
+                                    },
+                                    {
+                                        "_id": "93938fc",
+                                        "text": "Plans",
+                                        "selected_icon": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "link": {
+                                            "url": "/plans/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        }
+                                    },
+                                    {
+                                        "_id": "4082d51",
+                                        "text": "FAQ",
+                                        "selected_icon": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "link": {
+                                            "url": "/faqs/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        }
+                                    },
+                                    {
+                                        "_id": "bb190c7",
+                                        "text": "Find your market",
+                                        "selected_icon": {
+                                            "value": "",
+                                            "library": ""
+                                        },
+                                        "link": {
+                                            "url": "/locations/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        }
+                                    }
+                                ],
+                                "_css_classes": "fx-nav-links",
+                                "view": "inline",
+                                "hide_tablet": "hidden-tablet",
+                                "hide_mobile_extra": "hidden-mobile_extra",
+                                "hide_mobile": "hidden-mobile"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "6f506a7",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<a href=\"https://app.fortifylistings.com/\">Sign in</a>",
+                                "_css_classes": "fx-nav-signin",
+                                "hide_tablet": "hidden-tablet",
+                                "hide_mobile_extra": "hidden-mobile_extra",
+                                "hide_mobile": "hidden-mobile"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "b952819",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "See my preview",
+                                "link": {
+                                    "url": "/#start",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--primary fx-button--sm"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

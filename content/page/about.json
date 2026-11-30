@@ -1,0 +1,2295 @@
+{
+    "build_key": "page-about",
+    "post": {
+        "post_type": "page",
+        "post_name": "about",
+        "post_title": "About",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-about",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "df0ba3e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "about-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "3e38db8",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "About Fortify",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "a96d0e2",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Built to protect<br><span class=\"fx-accent\">seller equity</span> — not erode it",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "af2593c",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Fortify Listing Services LLC is a licensed real estate brokerage built on a simple premise: capable sellers deserve professional MLS exposure and licensed broker oversight without surrendering a percentage of their equity to get it.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "faca735",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Mission",
+                "_element_id": "about-mission",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "28be9fd",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "64",
+                            "column": "64",
+                            "isLinked": true,
+                            "size": 64
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Mission grid",
+                        "css_classes": "",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_align_items": "center",
+                        "grid_gaps_mobile_extra": {
+                            "unit": "px",
+                            "row": "40",
+                            "column": "40",
+                            "isLinked": true,
+                            "size": 40
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "2be1564",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Mission text",
+                                "css_classes": "fx-mission-text",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "823f278",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Why Fortify exists",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "91a1f49",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "The traditional commission model was designed for a different era",
+                                        "header_size": "h2",
+                                        "_css_classes": "fx-h2m",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d67f2f7",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>When percentage-based real estate commissions became standard, sellers had limited access to market data, limited ability to reach buyers, and limited tools to manage a transaction. The agent's commission reflected the value of that access.</p><p>That world no longer exists. Buyers search on Zillow. MLS data is widely available. Transaction tools are sophisticated. What sellers actually need hasn't changed — licensed broker oversight, professional listing quality, and reliable MLS entry — but the cost of delivering those things doesn't have to scale with the price of the home.</p><p>Fortify was built to close that gap. A flat fee that reflects the actual cost of the service, not a percentage of your equity.</p>",
+                                        "_css_classes": "fx-lead"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "c4dc2ac",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Stat block",
+                                "css_classes": "fx-stat-block",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "8f8fc55",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Stat",
+                                        "css_classes": "fx-stat",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "ee5c8c9",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "$<span>13,500</span>",
+                                                "header_size": "p",
+                                                "_css_classes": "fx-stat-num fx-num"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "bfc2757",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Typical 3% listing commission on a $450,000 home</p>",
+                                                "_css_classes": "fx-stat-label"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "b854314",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Stat",
+                                        "css_classes": "fx-stat",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5df71ee",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "$<span>2,495</span>",
+                                                "header_size": "p",
+                                                "_css_classes": "fx-stat-num fx-num"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "4837e85",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Fortify Pro flat fee — same MLS, same broker oversight, same exposure</p>",
+                                                "_css_classes": "fx-stat-label"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "417dec9",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Stat",
+                                        "css_classes": "fx-stat",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "b82ff1a",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "$11,005",
+                                                "header_size": "p",
+                                                "_css_classes": "fx-stat-num fx-num is-green"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "f051691",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Additional equity you keep — due only if your home sells</p>",
+                                                "_css_classes": "fx-stat-label"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "ad14fad",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Illustration based on a typical 3% listing-side commission on a $450,000 sale. Buyer-agent compensation, if offered, is separate and set by the seller. Fortify’s flat fee is due at closing only if your home sells.</p>",
+                                        "_css_classes": "fx-stat-disc"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "ef876c9",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "The middle path",
+                "_element_id": "about-problem",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "db406a7",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Middle path panel",
+                        "css_classes": "fx-panel-lav",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "f47adb1",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "The middle path most sellers never knew existed",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "799e383",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Not FSBO. Not full commission. Something built for how homes are actually sold today.",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2m",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "5512e37",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "container_type": "grid",
+                                "grid_columns_grid": {
+                                    "unit": "fr",
+                                    "size": 2
+                                },
+                                "grid_columns_grid_tablet": {
+                                    "unit": "fr",
+                                    "size": 2
+                                },
+                                "grid_rows_grid": {
+                                    "unit": "custom",
+                                    "size": "auto"
+                                },
+                                "grid_gaps": {
+                                    "unit": "px",
+                                    "row": "40",
+                                    "column": "40",
+                                    "isLinked": true,
+                                    "size": 40
+                                },
+                                "grid_auto_flow": "row",
+                                "_title": "Before and after",
+                                "css_classes": "fx-prob-cols",
+                                "grid_columns_grid_mobile_extra": {
+                                    "unit": "fr",
+                                    "size": 1
+                                },
+                                "grid_columns_grid_mobile": {
+                                    "unit": "fr",
+                                    "size": 1
+                                },
+                                "grid_gaps_mobile_extra": {
+                                    "unit": "px",
+                                    "row": "28",
+                                    "column": "28",
+                                    "isLinked": true,
+                                    "size": 28
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "750fabe",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Before",
+                                        "css_classes": "fx-prob-col is-before",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "b4bfb10",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "What sellers were stuck choosing between",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#8B8AA3",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=muted"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "03f1de1",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>A traditional full-service agent at 2.5–3% — with expertise and support but at a cost that scales with your home price regardless of how much work the transaction actually requires.</p><p>Or FSBO — no commission, but no MLS entry, no professional listing quality, limited buyer agent engagement, and no licensed oversight at any stage.</p><p>Neither option was designed for the seller who is capable and informed but wants professional infrastructure without the percentage-based price tag.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "50fbe6a",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "After",
+                                        "css_classes": "fx-prob-col is-after",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "0704283",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "What Fortify provides instead",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#0E9F6E",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=accent"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "4985eec",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Licensed broker oversight at every stage. Professional MLS entry and syndication. A flat fee that reflects the cost of the service, not the value of your home.</p><p>You control pricing, showings, and negotiation decisions. We provide the listing infrastructure, compliance review, and — on higher plans — active broker guidance at the moments where the stakes are highest.</p><p>The result is a seller who keeps significantly more of their equity while getting the professional listing quality and MLS exposure that actually drives buyer interest.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "9e8e259",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Built differently",
+                "_element_id": "about-built",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "60f5592",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "3221f11",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "How we operate",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "aced694",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Built differently from the start",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2s",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "7e3ccec",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>The flat fee MLS space has a reputation problem — hidden fees, poor support, no real broker involvement. Fortify was designed with those failure modes explicitly in mind.</p>",
+                                "_css_classes": "fx-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "ee5f8aa",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "22",
+                            "column": "22",
+                            "isLinked": true,
+                            "size": 22
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Operating principles",
+                        "css_classes": "fx-card-grid",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "8924a97",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-eye",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Preview before you commit",
+                                "description_text": "We prepare your listing before you choose a plan or sign anything. You evaluate the product before being asked for a commitment. Most flat fee services make you fill out long forms before showing you what you're getting. We don't.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard is-built is-indigo"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "880eba9",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-user-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Licensed broker at every step",
+                                "description_text": "Every listing is reviewed by a licensed broker before it goes to the MLS — not a virtual assistant, not an automated system. Broker oversight isn't an add-on at Fortify. It's built into every plan from the start.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard is-built is-green"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "76ca689",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-receipt",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Transparent pricing — no surprises",
+                                "description_text": "Your flat fee is disclosed in the listing agreement before you sign. Our listing agreement is available on the website before you enter your address. There are no fees revealed at checkout that weren't shown upfront. Transparency is a design choice, not a marketing claim.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard is-built is-ink"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "515c8c7",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-layer-group",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Scale without sacrificing quality",
+                                "description_text": "Fortify was built as a platform from day one — not a brokerage trying to bolt technology onto a traditional model. As we expand to new markets and grow our licensed team, the compliance and quality standards that every listing is built on stay consistent.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard is-built is-indigo"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "10e372d",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-headset",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Support that doesn't disappear",
+                                "description_text": "A common failure point in flat fee services is abandonment after listing — no one available when an offer arrives or a situation gets complicated. Fortify's tiered support model ensures you always have a path to reach someone, with Pro and Elite providing active broker availability throughout your sale.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard is-built is-green"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "795f317",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-users",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Built to grow with a team",
+                                "description_text": "Fortify is not a one-person operation. The platform, the process, and the licensed oversight model are built to scale — additional licensed team members, expanded state coverage, and deeper local market support as the business grows. The quality you experience today is the floor, not the ceiling.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard is-built is-ink"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "a889560",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Broker oversight",
+                "_element_id": "about-broker",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "6557e13",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) minmax(0,2fr)"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "56",
+                            "column": "56",
+                            "isLinked": true,
+                            "size": 56
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Broker panel",
+                        "css_classes": "fx-panel-wash",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_align_items": "start",
+                        "grid_gaps_tablet": {
+                            "unit": "px",
+                            "row": "32",
+                            "column": "32",
+                            "isLinked": true,
+                            "size": 32
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "d36df8d",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Broker",
+                                "css_classes": "",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "406596e",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Broker Oversight",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "285c27d",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Ralph Massetti<br>Licensed Real Estate Broker",
+                                        "header_size": "h2",
+                                        "_css_classes": "",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "6cbf2c9",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "983db54",
+                                                "text": "Licensed FL · AZ · TN",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "48581d4",
+                                                "text": "10+ Years Licensed",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "d493450",
+                                                "text": "Broker-Supervised Listings",
+                                                "selected_icon": {
+                                                    "value": "",
+                                                    "library": ""
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-pills",
+                                        "view": "inline"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d4498b2",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Verify credentials</p><p><a href=\"https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=2F584AC97289A0AF647A608799927DA4\" target=\"_blank\" rel=\"noopener noreferrer\">FL Brokerage License #CQ1074119 →</a></p>",
+                                        "_css_classes": "fx-verify"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "d58f25b",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Ralph Massetti serves as the licensed broker for Fortify Listing Services LLC, bringing more than 10 years of licensed real estate experience to the company's listing review, MLS submission standards, seller support, and transaction guidance.</p><p>Fortify was created for sellers who want professional MLS exposure and licensed broker oversight without paying a listing fee that increases simply because their home is worth more. Every Fortify listing is reviewed under licensed broker supervision before MLS submission, with pricing disclosed before commitment and support available through the listing process.</p><p>Fortify is not a FSBO listing site and it is not a traditional percentage-based listing model. It is a licensed flat-fee brokerage service built to give sellers a more transparent way to list their property while preserving access to broker review, compliance oversight, and transaction support.</p>",
+                                "_css_classes": "fx-bio"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "a1fb546",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Credentials",
+                "_element_id": "about-credentials",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "4fa465a",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Credentials panel",
+                        "css_classes": "fx-panel-dark",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "2b8d5e8",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Licensed &amp; verifiable",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "d355cbb",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Everything about Fortify is verifiable before you commit",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2m",
+                                "title_color": "#FFFFFF",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=paper"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "184441c",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>We're a licensed brokerage operating under active real estate law in every state we serve. Our license is public record. Our listing agreement is on our website. Our pricing is disclosed before you sign. There's nothing here that requires trust without verification.</p>",
+                                "_css_classes": "fx-lead"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "7e7022f",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "container_type": "grid",
+                                "grid_columns_grid": {
+                                    "unit": "fr",
+                                    "size": 4
+                                },
+                                "grid_columns_grid_tablet": {
+                                    "unit": "fr",
+                                    "size": 2
+                                },
+                                "grid_rows_grid": {
+                                    "unit": "custom",
+                                    "size": "auto"
+                                },
+                                "grid_gaps": {
+                                    "unit": "px",
+                                    "row": "16",
+                                    "column": "16",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "grid_auto_flow": "row",
+                                "_title": "Credential tiles",
+                                "css_classes": "fx-card-grid",
+                                "grid_columns_grid_mobile_extra": {
+                                    "unit": "fr",
+                                    "size": 2
+                                },
+                                "grid_columns_grid_mobile": {
+                                    "unit": "fr",
+                                    "size": 1
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "df91b80",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p class=\"label\">Brokerage</p><p class=\"value\">Fortify Listing Services LLC</p><p class=\"sub\">Licensed real estate brokerage</p>",
+                                        "_css_classes": "fx-tile"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "7eda2d8",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p class=\"label\">FL Brokerage License</p><p class=\"value\">#CQ1074119</p><p class=\"sub\"><a href=\"https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=2F584AC97289A0AF647A608799927DA4\" target=\"_blank\" rel=\"noopener noreferrer\">Verify license CQ1074119 →</a></p>",
+                                        "_css_classes": "fx-tile"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "231ecbd",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p class=\"label\">Active licenses</p><p class=\"value\">Florida · Arizona · Tennessee</p><p class=\"sub\">Serving FL markets today</p>",
+                                        "_css_classes": "fx-tile"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "b9f1cec",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p class=\"label\">Listing agreement</p><p class=\"value\">Available before you start</p><p class=\"sub\"><a href=\"/fortify-sample-listing-agreement/\">View sample agreement →</a></p>",
+                                        "_css_classes": "fx-tile"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "daafec9",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Where we operate",
+                "_element_id": "about-coverage",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "b2660bd",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro-wide",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "212fe93",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Where we operate",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "05f04f7",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Active today in Florida, expanding to Arizona and Tennessee",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2s",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "e996d26",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Fortify currently serves select Florida MLS markets. We hold active broker licenses in Arizona and Tennessee and are expanding to serve those markets.</p>",
+                                "_css_classes": "fx-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6a0650d",
+                    "elType": "widget",
+                    "widgetType": "fortify-state-coverage",
+                    "isInner": false,
+                    "settings": {
+                        "_css_classes": "fx-card-grid"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "e2dc8cd",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Values",
+                "_element_id": "about-values",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "e514af6",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "aa60d62",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "What we believe",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "6211d03",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "The principles Fortify is built on",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2s",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "aaec1e4",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "22",
+                            "column": "22",
+                            "isLinked": true,
+                            "size": 22
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Values",
+                        "css_classes": "fx-card-grid",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "5bd7419",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "18",
+                                    "column": "18",
+                                    "isLinked": true,
+                                    "size": 18
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Value 01",
+                                "css_classes": "fx-value",
+                                "flex_direction": "row",
+                                "flex_wrap": "nowrap",
+                                "flex_align_items": "flex-start"
+                            },
+                            "elements": [
+                                {
+                                    "id": "01448d4",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "01",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-value-num"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "a29c838",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Value body",
+                                        "css_classes": "fx-value-body",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "ffc7494",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Seller equity belongs to the seller",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "f49e8b7",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>A home sale is often the largest financial transaction in a person's life. The cost of professional listing services should reflect the work involved — not a percentage of the asset being sold. Every dollar saved on commissions is a dollar that stays with the seller.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "3bc5ac6",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "18",
+                                    "column": "18",
+                                    "isLinked": true,
+                                    "size": 18
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Value 02",
+                                "css_classes": "fx-value",
+                                "flex_direction": "row",
+                                "flex_wrap": "nowrap",
+                                "flex_align_items": "flex-start"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e754edf",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "02",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-value-num"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "198cc52",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Value body",
+                                        "css_classes": "fx-value-body",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "d7d9e85",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Broker oversight is not optional",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "6dd6ea9",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Every Fortify listing is submitted to the MLS under active licensed broker supervision. This isn't a marketing claim — it's a legal and ethical commitment. Sellers deserve the protection that broker oversight provides, regardless of which plan they choose.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "07f2290",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "18",
+                                    "column": "18",
+                                    "isLinked": true,
+                                    "size": 18
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Value 03",
+                                "css_classes": "fx-value",
+                                "flex_direction": "row",
+                                "flex_wrap": "nowrap",
+                                "flex_align_items": "flex-start"
+                            },
+                            "elements": [
+                                {
+                                    "id": "0784c3d",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "03",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-value-num"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "2a321d8",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Value body",
+                                        "css_classes": "fx-value-body",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "b19655a",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Transparency is a design requirement",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "ad0c8af",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Hidden fees, terms revealed at checkout, and fine print that changes the deal are endemic to the flat fee MLS space. Fortify's pricing, agreement terms, and cancellation policy are disclosed before you enter your address. No surprises is a design requirement, not a goal.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "2d12be6",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "18",
+                                    "column": "18",
+                                    "isLinked": true,
+                                    "size": 18
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Value 04",
+                                "css_classes": "fx-value",
+                                "flex_direction": "row",
+                                "flex_wrap": "nowrap",
+                                "flex_align_items": "flex-start"
+                            },
+                            "elements": [
+                                {
+                                    "id": "a38af0c",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "04",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-value-num"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "7354a4a",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Value body",
+                                        "css_classes": "fx-value-body",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "9aafdb4",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Support that meets the moment",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "039ba22",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>The moments that matter most in a home sale — receiving an offer, navigating an inspection, understanding a contract — are the moments sellers most need support. Fortify's plan structure puts broker guidance at those exact moments for sellers who want it, without requiring everyone to pay for it.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "1fb0d0b",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Call to action",
+                "_element_id": "about-cta",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "cb253d2",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "CTA banner",
+                        "css_classes": "fx-cta-banner",
+                        "flex_direction": "column",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "c998358",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "See what Fortify looks like for your home",
+                                "header_size": "h2",
+                                "_css_classes": "fx-cta-title",
+                                "title_color": "#FFFFFF",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=paper"
+                                },
+                                "align": "center"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "b543aeb",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Enter your address and receive a broker-reviewed listing preview — free, no commitment, no plan selection required. Then decide.</p>",
+                                "_css_classes": "fx-cta-text"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "cfb5ad6",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "14",
+                                    "column": "14",
+                                    "isLinked": true,
+                                    "size": 14
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Buttons",
+                                "css_classes": "fx-btn-row",
+                                "flex_direction": "row",
+                                "flex_wrap": "wrap",
+                                "flex_justify_content": "center",
+                                "flex_align_items": "center"
+                            },
+                            "elements": [
+                                {
+                                    "id": "cd522bd",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Get my free listing preview",
+                                        "link": {
+                                            "url": "/#start",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "_css_classes": "fx-button fx-button--equity"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "df5757b",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Call (407) 777-4-MLS",
+                                        "link": {
+                                            "url": "tel:4077774657",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "_css_classes": "fx-button fx-button--ghost-dark"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "df55b74",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>$0 today · Pay only if your home sells · Cancel before you accept an offer and owe nothing</p>",
+                                "_css_classes": "fx-cta-fine"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

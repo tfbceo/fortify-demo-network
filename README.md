@@ -4,7 +4,7 @@ The Sitelets demo network: a WordPress Multisite with one Fortify corporate site
 
 | Repo | Holds |
 |---|---|
-| this repo | Everything needed to rebuild the demo network: theme, must-use plugins, server config, build docs, and (as they are built) the `fortify-offices` plugin and seed scripts |
+| this repo | Everything needed to rebuild the demo network: theme, must-use plugins, server config, build docs, the `fortify-offices` plugin, seed scripts, and the exported site 1 content |
 | `tfbceo/WP-Sitelets-Plugin-Elementor` | The Sitelets plugin, its code review, merge spec and `docs/TESTING.md` |
 | `tfbceo/Fortify-Listings-FE-Website` | The static fortifylistings.com site: the content and design source |
 
@@ -19,6 +19,10 @@ mu-plugins/             fortify-noindex.php: keeps the whole network out of sear
 plugins/fortify-offices/ office registry (post type, ZIP routing, finder, registry widgets) and the per-office Office Profile
   data/                 offices.json (seed records) and office-zips.json (generated ZIP map)
 config/                 htaccess-multisite-subdirectory: rewrite rules for Apache
+content/                site 1's Elementor content, exported: pages, Sitelet Pages (with their locks), header, footer, kit, logo and favicon
+scripts/export-content.php  write site 1's current Elementor content to content/
+scripts/import-content.php  restore site 1's content from content/ (dry run unless given `apply`)
+scripts/capture/        before/after screenshots of page sections at desktop, tablet and phone widths (see its README)
 scripts/apply-kit.php   phase 2: design system on the site 1 Elementor kit
 scripts/build-home.php  phase 3: corporate homepage + Theme Builder header and footer
 scripts/build-pages.php phase 3: corporate inner pages, legal pages, /preview/ stub
@@ -32,7 +36,18 @@ scripts/wp              run WP-CLI against the LocalWP site outside Local's site
 local.env.example       per-computer settings for scripts/wp; copy to local.env (not committed)
 ```
 
-Scripts run with `wp eval-file` on site 1 and are re-runnable: each replaces what it made before.
+Scripts run with `wp eval-file` on site 1.
+
+### Where content lives
+
+**Site 1's Elementor editor is the source of page content and locks** (since 2026-11-30). After editing on site 1 (corporate pages, Sitelet Pages and their locks, header, footer, kit), export and commit:
+
+```
+wp eval-file <repo>/scripts/export-content.php
+git add content && git commit -m "Content: <what changed>"
+```
+
+`content/` is what a rebuild restores. The `build-*.php` scripts and `apply-kit.php` generated the first version of each page; they are kept for reference and for generating new sections, not as the source. They refuse to overwrite a page (or the kit) unless it still holds exactly what a build script last wrote to it, and stop with a message instead. To overwrite anyway, set `FORTIFY_FORCE=1` for that run (`FORTIFY_FORCE=1 scripts/wp eval-file scripts/build-home.php`); then re-check the page in the editor and export.
 
 ### Running WP-CLI outside Local's site shell
 
@@ -76,18 +91,20 @@ Current network (2026-11-30): WordPress 7.1.5, PHP 8.5, Elementor 4.4.2, Element
    - `http://fortify-demo.local/wp-json/` returns 200 JSON.
    - The home page source has `<meta name='robots' content='noindex, nofollow' />` and the response has an `X-Robots-Tag: noindex, nofollow` header.
    - The page loads `fortify-child/style.css`.
-9. **Seed the registry, apply the design system and build the pages** (from `app/public`, in Local's site shell, in this order):
+9. **Seed the registry** (from `app/public`, in Local's site shell):
    ```
    wp eval-file <repo>/scripts/seed-offices.php
-   wp eval-file <repo>/scripts/apply-kit.php
-   wp eval-file <repo>/scripts/build-home.php
-   wp eval-file <repo>/scripts/build-pages.php
-   wp eval-file <repo>/scripts/build-office-templates.php
    ```
-   The home page becomes the static front page, the header and footer apply to the entire site, the inner pages, legal pages, `/locations/` finder and `/preview/` stub are created at the live site's slugs.
-10. **Create the offices** (phase 6): `wp eval-file <repo>/scripts/create-offices.php all` (not `--all`: WP-CLI rejects it as an unknown flag), then set each `{slug}-editor` password in Network Admin → Users.
-11. **Opening Soon page**: `wp eval-file <repo>/scripts/build-opening-soon.php`. Coming-soon offices show it as their home; their six office pages redirect to it. Live offices redirect `/opening-soon/` to their home. Switch an office by changing its status in the registry.
+10. **Restore site 1's content** from `content/`. Look at the dry run first, then apply:
+    ```
+    wp eval-file <repo>/scripts/import-content.php
+    wp eval-file <repo>/scripts/import-content.php apply
+    ```
+    This creates the corporate pages, the seven Sitelet Pages (Office Home, Service Area, Team, Reviews, Local FAQ, Visit Us, Opening Soon) with their locks, the Theme Builder header and footer, the kit settings, the logo and favicon, the static front page and the Sitelets home page (Office Home). Running the dry run again afterwards should report 0 changes.
+11. **Create the offices** (phase 6): `wp eval-file <repo>/scripts/create-offices.php all` (not `--all`: WP-CLI rejects it as an unknown flag), then set each `{slug}-editor` password in Network Admin → Users. Sitelets' new-site sync gives each office the Sitelet Pages (Opening Soon included), the header, footer and kit. Coming-soon offices show Opening Soon as their home and their six office pages redirect to it; live offices redirect `/opening-soon/` to their home. Switch an office by changing its status in the registry.
 12. **Continue with the build phases** in `docs/BUILD-SPEC.md` section 10. Phase 1's gating checks have been passed on Sitelets 1.1.3 and do not need repeating on a rebuild.
+
+Before 2026-11-30, step 10 was `apply-kit.php`, `build-home.php`, `build-pages.php`, `build-office-templates.php` and, after the offices, `build-opening-soon.php`. That still produces the pages as first generated, but not later edits made on site 1.
 
 ## Working rules
 
@@ -95,3 +112,4 @@ Current network (2026-11-30): WordPress 7.1.5, PHP 8.5, Elementor 4.4.2, Element
 - The network is no-index in every environment. Remove `fortify-noindex.php` only for a real production launch.
 - Automatic updates are off: `define( 'AUTOMATIC_UPDATER_DISABLED', true );` in `wp-config.php`, and no plugin has auto-updates enabled (Network Admin → Plugins). Update Elementor, Elementor Pro, WordPress and Sitelets on purpose only, then re-run the plugin's TESTING.md §3a and §3b. If an update is interrupted, delete the leftover `.maintenance` file in the WordPress root; while it exists every user sees "An automated WordPress update has failed to complete".
 - No analytics (Tag Manager, Clarity, Meta Pixel) and no Google Maps or Places keys. See BUILD-SPEC.
+- Edit content on site 1 in Elementor, then run `export-content.php` and commit `content/` (see "Where content lives"). To push a changed Sitelet Page to existing offices, use Sitelets' Publish to Sitelets on site 1.

@@ -1,0 +1,3449 @@
+{
+    "build_key": "page-plans",
+    "post": {
+        "post_type": "page",
+        "post_name": "plans",
+        "post_title": "Plans & Pricing",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-plans",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "ffdd063",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "plans-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "52b4a62",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Plans &amp; Pricing",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "f3adce5",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "One flat fee at closing.<br><span class=\"fx-accent is-green\">Zero commission.</span> Zero upfront.",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "8b6188c",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Every Fortify plan gives you licensed broker oversight and full MLS exposure. The plan you choose determines how much support you want when showings, offers, and negotiations get real.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "e0efd38",
+                    "elType": "widget",
+                    "widgetType": "icon-list",
+                    "isInner": false,
+                    "settings": {
+                        "icon_list": [
+                            {
+                                "_id": "6f79de7",
+                                "text": "$0 today",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "link": {
+                                    "url": "",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            },
+                            {
+                                "_id": "574a89f",
+                                "text": "$0 if your home doesn't sell",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "link": {
+                                    "url": "",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            },
+                            {
+                                "_id": "b651af8",
+                                "text": "$0 if you cancel",
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "link": {
+                                    "url": "",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            }
+                        ],
+                        "_css_classes": "fx-hero-meta",
+                        "view": "inline"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "99697ac",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Every plan is due only at closing. See your broker price opinion and listing preview free, before you commit to anything.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "ec06163",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Plan anchor bar",
+                "_element_id": "plans-anchors",
+                "css_classes": "fx-section fx-anchors",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "0",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "0",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "d0ce5c1",
+                    "elType": "widget",
+                    "widgetType": "icon-list",
+                    "isInner": false,
+                    "settings": {
+                        "icon_list": [
+                            {
+                                "_id": "6588f7d",
+                                "text": "Essentials — $995",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "link": {
+                                    "url": "#plans-essentials",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            },
+                            {
+                                "_id": "f09db0a",
+                                "text": "Pro — $2,495",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "link": {
+                                    "url": "#plans-pro",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            },
+                            {
+                                "_id": "deda51d",
+                                "text": "Elite — from $3,995",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "link": {
+                                    "url": "#plans-elite",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            },
+                            {
+                                "_id": "921f3bd",
+                                "text": "Compare all →",
+                                "selected_icon": {
+                                    "value": "",
+                                    "library": ""
+                                },
+                                "link": {
+                                    "url": "#plans-compare",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                }
+                            }
+                        ],
+                        "_css_classes": "fx-anchor-links fx-spy"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "b7e84fc",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Every plan includes",
+                "_element_id": "plans-universal",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "e61cc45",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro-wide",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "aa074bf",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Every plan includes",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "cd6e42e",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "The foundation every seller needs — regardless of which plan you choose",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2s",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "8f93aac",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "14",
+                            "column": "14",
+                            "isLinked": true,
+                            "size": 14
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Included in every plan",
+                        "css_classes": "fx-card-grid",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "c284301",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Licensed broker listing review",
+                                "description_text": "Every submission reviewed before going to the MLS",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "2d91f32",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Broker Price Opinion, included",
+                                "description_text": "A written, broker-signed opinion of value with model-match/nearby comps before you go live (an opinion of value, not an appraisal)",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "770e2b6",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "MLS entry &amp; syndication",
+                                "description_text": "Zillow, Realtor.com, Redfin, Homes.com + 100+ sites",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "76a009e",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Free listing preview first",
+                                "description_text": "See your listing before you commit to anything",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "2dda208",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Buyer-agent compensation, handled correctly",
+                                "description_text": "You decide whether to offer it and how much; we show you the all-in math and communicate your terms through MLS-permitted channels — offers are no longer published on the MLS itself",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "ddc79e8",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Seller dashboard",
+                                "description_text": "Manage your listing, view status, upload updates",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "2a06e0e",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-check",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Upgrade anytime, free",
+                                "description_text": "Start lean, add support as your sale develops",
+                                "position": "left",
+                                "title_size": "p",
+                                "_css_classes": "fx-uni"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "62ecb4f",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Essentials",
+                "_element_id": "plans-essentials",
+                "css_classes": "fx-section fx-plan-sec",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "9c6c4f6",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) auto"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) auto"
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "24",
+                            "column": "24",
+                            "isLinked": true,
+                            "size": 24
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan header",
+                        "css_classes": "fx-plan-head",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_align_items": "start"
+                    },
+                    "elements": [
+                        {
+                            "id": "d67b352",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Plan name",
+                                "css_classes": "",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "686673b",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Essentials",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-plan-badge is-ess"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "595e632",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "For confident, self-directed sellers",
+                                        "header_size": "h2",
+                                        "_css_classes": "fx-plan-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "6d8cabd",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p class=\"today\">Today</p><p class=\"amount fx-num\">$0</p><p class=\"when\">$995 due at closing</p><p class=\"only\">Only if your home sells</p>",
+                                "_css_classes": "fx-price-block"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "99bf126",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Essentials gives you everything you need to get your home onto the MLS professionally and in front of every buyer agent in your market. You manage showings directly, coordinate with buyers and agents yourself, and handle negotiations independently. If you've sold a home before and know what you're doing, this is the lean option that saves the most money.</p>",
+                        "_css_classes": "fx-plan-desc"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "a206f42",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "22",
+                            "column": "22",
+                            "isLinked": true,
+                            "size": 22
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan details",
+                        "css_classes": "",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "da3ae02",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Card: What's included",
+                                "css_classes": "fx-detail is-included",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "5b60cd4",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "What's included",
+                                        "header_size": "h4",
+                                        "_css_classes": "fx-card-label",
+                                        "title_color": "#0E9F6E",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "986d892",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "8d41194",
+                                                "text": "Licensed broker listing review &amp; MLS submission",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "3fd04ca",
+                                                "text": "<strong>Broker Price Opinion</strong> — a written opinion of value with model-match/nearby comparables, prepared and signed by a licensed Florida broker before your listing goes live <em>(an opinion of value, not an appraisal)</em>",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "4f0a37f",
+                                                "text": "Full syndication to Zillow, Realtor.com, Redfin + 100 sites",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "b78205d",
+                                                "text": "Up to 25 seller-uploaded photos",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "415a2c6",
+                                                "text": "Buyer-agent compensation handled correctly — you decide whether to offer it and how much",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "d26c4c5",
+                                                "text": "Live on MLS within ~24 hours of your approval",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "9a50541",
+                                                "text": "Up to 3 post-live listing edits (price changes always free); unlimited edits on Pro and Elite",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "ae18467",
+                                                "text": "Email &amp; portal support",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "9ddd2db",
+                                                "text": "Seller dashboard for status and updates",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-role-list"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "2a2e1fb",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Card: Not included — available by upgrading",
+                                "css_classes": "fx-detail is-upgrade",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "286d99c",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Not included — available by upgrading",
+                                        "header_size": "h4",
+                                        "_css_classes": "fx-card-label",
+                                        "title_color": "#8B8AA3",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=muted"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "08547c1",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "1d48776",
+                                                "text": "Electronic lockbox — required for automated showing access",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "d635294",
+                                                "text": "ShowingTime / automated showing scheduling",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "1a0eb3c",
+                                                "text": "Unlimited listing edits and expanded photos",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "534a6a6",
+                                                "text": "Professional photography &amp; floor plan — $495 add-on (included with Elite)",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "d558839",
+                                                "text": "Priority support line",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "483ded6",
+                                                "text": "Pricing strategy, before and during your listing (Elite)",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "86a570b",
+                                                "text": "Closing guidance — we walk you through what happens, when, and what to sign",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-role-list"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "1a47393",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Upgrade to Pro or Elite anytime — no fees, no penalties.</p>",
+                                        "_css_classes": "fx-muted-note"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "8cab7c9",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "14",
+                            "column": "14",
+                            "isLinked": true,
+                            "size": 14
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Buttons",
+                        "css_classes": "fx-btn-row",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_justify_content": "flex-start",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "1f25e3d",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "Start with Essentials — $0 today",
+                                "link": {
+                                    "url": "/#start",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--primary"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "71eae81",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "See what Pro adds →",
+                                "link": {
+                                    "url": "#plans-pro",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--ghost"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "017193b",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p><strong>Best for:</strong> Sellers who have sold before, are comfortable coordinating showings and communicating directly with buyer agents, and want to minimize total selling costs.</p>",
+                        "_css_classes": "fx-bestfor"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "215b7c6",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Pro",
+                "_element_id": "plans-pro",
+                "css_classes": "fx-section fx-plan-sec",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#F9F9FE"
+            },
+            "elements": [
+                {
+                    "id": "e6ea00a",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) auto"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) auto"
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "24",
+                            "column": "24",
+                            "isLinked": true,
+                            "size": 24
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan header",
+                        "css_classes": "fx-plan-head",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_align_items": "start"
+                    },
+                    "elements": [
+                        {
+                            "id": "01477f0",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Plan name",
+                                "css_classes": "",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "ad53562",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Pro — Most sellers choose this",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-plan-badge is-pro"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "fe974b5",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Full listing tools. Broker support when it matters.",
+                                        "header_size": "h2",
+                                        "_css_classes": "fx-plan-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "cac7d59",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p class=\"today\">Today</p><p class=\"amount fx-num\">$0</p><p class=\"when\">$2,495 due at closing</p><p class=\"only\">Only if your home sells</p>",
+                                "_css_classes": "fx-price-block is-pro"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "2375e84",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Pro is the plan most sellers choose because it makes a seller-led listing operate like a traditionally-listed home. Buyer agents can request showings through ShowingTime exactly as they would on any listing. Your electronic lockbox handles access automatically. You get unlimited listing edits, expanded photo capacity, and priority support. It's the practical choice for anyone who wants professional tools without paying traditional commission.</p>",
+                        "_css_classes": "fx-plan-desc"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "c789564",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "22",
+                            "column": "22",
+                            "isLinked": true,
+                            "size": 22
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan details",
+                        "css_classes": "",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "a04aada",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Card: Everything in Essentials, plus",
+                                "css_classes": "fx-detail is-included is-pro",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "c9aedec",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Everything in Essentials, plus",
+                                        "header_size": "h4",
+                                        "_css_classes": "fx-card-label",
+                                        "title_color": "#0E9F6E",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "2351150",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "2496275",
+                                                "text": "<strong>Electronic lockbox</strong> — Supra eKey-compatible, agent-accessible for all showings",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "17b0f5c",
+                                                "text": "<strong>ShowingTime</strong> (or equivalent) — automated showing request and scheduling system",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "7914910",
+                                                "text": "<strong>Unlimited listing edits</strong> — price changes, description updates, photo swaps, subject to MLS rules",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "2c9aec7",
+                                                "text": "<strong>Expanded photo capacity</strong> — where permitted by your local MLS",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "f0de6b9",
+                                                "text": "<strong>Error &amp; rule check</strong> before you go live",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "860a77c",
+                                                "text": "<strong>Priority support</strong> — email &amp; portal with faster response times",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-role-list"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "9d9545a",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Card: Available by upgrading to Elite",
+                                "css_classes": "fx-detail is-upgrade",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "a568b46",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Available by upgrading to Elite",
+                                        "header_size": "h4",
+                                        "_css_classes": "fx-card-label",
+                                        "title_color": "#8B8AA3",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=muted"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "5469fa4",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "f0594bd",
+                                                "text": "Pricing Strategy &amp; Active Price Management — broker-led strategy session before you go live, plus re-pricing counsel for the life of your listing",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "d4923e6",
+                                                "text": "Offer review and response strategy guidance",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "78d26f6",
+                                                "text": "Contract and addenda guidance",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "c00f4f3",
+                                                "text": "Negotiation support as needed",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "f3d06df",
+                                                "text": "Inspection &amp; repairs guidance",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "6cc9850",
+                                                "text": "Closing guidance — we walk you through what happens, when, and what to sign",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "9a90cad",
+                                                "text": "Professional photography &amp; floor plan (included with Elite; $495 add-on on Pro)",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "8fb96a8",
+                                                "text": "Priority broker access line",
+                                                "selected_icon": {
+                                                    "value": "far fa-circle",
+                                                    "library": "fa-regular"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-role-list"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "f0f6ed0",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Upgrade to Elite anytime — even after you receive an offer.</p>",
+                                        "_css_classes": "fx-muted-note"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "c3497cb",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "14",
+                            "column": "14",
+                            "isLinked": true,
+                            "size": 14
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Buttons",
+                        "css_classes": "fx-btn-row",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_justify_content": "flex-start",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "13c2a7b",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "Start with Pro — $0 today",
+                                "link": {
+                                    "url": "/#start",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--indigo"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "a341f83",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "See what Elite adds →",
+                                "link": {
+                                    "url": "#plans-elite",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--ghost"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "ea16c08",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p><strong>Best for:</strong> Most sellers — especially those listing for the first time, selling a higher-value home, or wanting the showing automation and support tools that make their listing compete with traditionally-listed homes.</p>",
+                        "_css_classes": "fx-bestfor"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "99ec116",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Elite",
+                "_element_id": "plans-elite",
+                "css_classes": "fx-section fx-plan-sec",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#F8FCFA"
+            },
+            "elements": [
+                {
+                    "id": "0673345",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) auto"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) auto"
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "24",
+                            "column": "24",
+                            "isLinked": true,
+                            "size": 24
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan header",
+                        "css_classes": "fx-plan-head",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_align_items": "start"
+                    },
+                    "elements": [
+                        {
+                            "id": "8e22e5e",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Plan name",
+                                "css_classes": "",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "5a28cb5",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Elite",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-plan-badge is-eli"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "8b28d42",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Broker guidance for higher-stakes decisions",
+                                        "header_size": "h2",
+                                        "_css_classes": "fx-plan-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "62e7168",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p class=\"today\">Today</p><p class=\"amount fx-num\">$0</p><p class=\"when\">From $3,995 due at closing</p><p class=\"only\">Only if your home sells</p>",
+                                "_css_classes": "fx-price-block is-eli"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6489bd2",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Elite includes everything in Pro, plus active broker involvement at the moments that carry the most financial risk — pricing strategy before you go live, offer review and response guidance when offers arrive, negotiation support through the back-and-forth, inspection and appraisal guidance, and closing guidance. It's the plan for sellers who want the savings of a flat fee without giving up the strategic guidance a full-service agent would provide.</p>",
+                        "_css_classes": "fx-plan-desc"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "792a683",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "22",
+                            "column": "22",
+                            "isLinked": true,
+                            "size": 22
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan details",
+                        "css_classes": "",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "d198544",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Card: Everything in Pro, plus",
+                                "css_classes": "fx-detail is-included is-eli",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "ee8ce7f",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Everything in Pro, plus",
+                                        "header_size": "h4",
+                                        "_css_classes": "fx-card-label",
+                                        "title_color": "#0E9F6E",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "96e447c",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "44ef599",
+                                                "text": "<strong>Pricing Strategy &amp; Active Price Management</strong> — a broker-led strategy session before you go live (list-price positioning against your comps, your offer-price floor, pre-agreed price-reduction triggers), plus re-pricing counsel for the life of your listing as showings, feedback, and days-on-market data come in. The BPO tells you what your home is worth today; Elite manages your price until it closes.",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "36a724b",
+                                                "text": "<strong>Professional photography &amp; floor plan</strong> — a professional shoot (including exterior/outdoor-living coverage) and a floor plan, scheduled at listing launch <em>(aerial where community rules permit)</em>",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "11149f3",
+                                                "text": "<strong>Offer review &amp; response strategy</strong> — broker reviews terms, flags issues, advises on counter",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "981710b",
+                                                "text": "<strong>Contract &amp; addenda guidance</strong> — understand what you're signing",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "055bb6f",
+                                                "text": "<strong>Negotiation support</strong> — strategy and guidance through counteroffers and buyer requests",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "e85ca65",
+                                                "text": "<strong>Buyer inspection &amp; repair request guidance</strong>",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "3367967",
+                                                "text": "<strong>Transaction guidance through closing</strong> — timeline and deadline tracking, with reminders at every contractual milestone",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "0ac807a",
+                                                "text": "<strong>Closing guidance</strong> — we walk you through what happens, when, and what to sign",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "8a77698",
+                                                "text": "<strong>Priority broker access line</strong> — direct line when you need a fast answer",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-role-list"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "fa78431",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Card: Elite pricing caps",
+                                "css_classes": "fx-detail is-caps",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "1cd65bf",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Elite pricing caps by sale price",
+                                        "header_size": "h4",
+                                        "_css_classes": "fx-card-label",
+                                        "title_color": "#0E9F6E",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d6c52f1",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Elite fees are capped by final sale price so the cost stays predictable regardless of your home's value.</p>",
+                                        "_css_classes": "fx-caps-text"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "04d1cc8",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<div class=\"fx-cap-row is-base\"><span class=\"range\">Up to $600,000</span><span class=\"fee\">$3,995</span></div><div class=\"fx-cap-row\"><span class=\"range\">$600,001 – $1,000,000</span><span class=\"fee\">$5,495</span></div><div class=\"fx-cap-row\"><span class=\"range\">$1,000,001 – $2,000,000</span><span class=\"fee\">$6,995</span></div><div class=\"fx-cap-row\"><span class=\"range\">$2,000,001 – $3,000,000</span><span class=\"fee\">$8,995</span></div>",
+                                        "_css_classes": "fx-caps-rows"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "61742ff",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Elite eligibility is based on list price (homes listed up to $3,000,000). Your Elite fee is set by the final sale price band at closing — if your home sells into a lower band than it was listed in, you pay the lower band's fee.</p><p>Elite is currently available for homes listed up to $3,000,000. All fees due at closing only if your home sells.</p>",
+                                        "_css_classes": "fx-caps-notes"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "7067ded",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "What Elite is — and isn't",
+                        "css_classes": "fx-elite-is",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "7cc1fde",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "What Elite is — and isn't",
+                                "header_size": "h4",
+                                "_css_classes": "fx-card-label",
+                                "title_color": "#0E9F6E",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=accent"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "176c5e6",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p><strong>What Elite is:</strong> strategic guidance from a licensed Florida broker — by phone, video, and in writing, during business hours, with priority-line responses within 4 business hours. We guide; you decide.</p><p><strong>What no Fortify plan includes:</strong> hosting or attending showings or open houses; in-person attendance at inspections, appraisals, or closing; drafting custom legal provisions (we'll tell you when you need an attorney); vendor or repair management; staging or media production beyond included photography; representation of the buyer.</p>",
+                                "_css_classes": "fx-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "6ba9b72",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "14",
+                            "column": "14",
+                            "isLinked": true,
+                            "size": 14
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Buttons",
+                        "css_classes": "fx-btn-row",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_justify_content": "flex-start",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "a402bcf",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "Start with Elite — $0 today",
+                                "link": {
+                                    "url": "/#start",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--green"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "fd0979b",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p><strong>Best for:</strong> Sellers with higher-value homes, unusual properties, first-time sellers, multiple-offer situations, relocation pressure, appraisal or inspection risk, or anyone who wants broker-level strategic guidance without paying a percentage-based commission.</p>",
+                        "_css_classes": "fx-bestfor"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "f821d33",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Comparison table",
+                "_element_id": "plans-compare",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "68581cf",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "39716fc",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Side by side",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "d8a50f2",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Everything, compared",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2m",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "88c8737",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Every feature across every tier — so you know exactly what you're getting before you commit to anything.</p>",
+                                "_css_classes": "fx-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "addf95a",
+                    "elType": "widget",
+                    "widgetType": "html",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "Feature comparison table",
+                        "html": "<div class=\"fx-ctable-wrap\">\n<table class=\"fx-ctable\">\n\t<thead><tr><th>Feature</th><th>Essentials<small>$995 at closing</small></th><th class=\"col-pro\">Pro ★<small>$2,495 at closing</small></th><th class=\"col-eli\">Elite<small>from $3,995 at closing</small></th></tr></thead>\n\t<tbody><tr class=\"section-row\"><td colspan=\"4\">Foundation</td></tr><tr><td>Licensed broker listing review<small>Reviewed before every MLS submission</small></td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>MLS entry + full syndication<small>Zillow, Realtor.com, Redfin, Homes.com + 100+ sites</small></td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Free listing preview before commitment</td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Buyer’s agent fee — optional, and handled for you<small>Paying the buyer’s agent is now optional. You decide if and how much — we handle the paperwork either way.</small></td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Seller dashboard</td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr class=\"section-row\"><td colspan=\"4\">Listing Tools</td></tr><tr><td>Photos</td><td>25 photos</td><td class=\"col-pro\">Expanded</td><td class=\"col-eli\">Expanded</td></tr><tr><td>Professional photography &amp; floor plan<small>Professional shoot + floor plan, scheduled at launch (aerial where community rules permit)</small></td><td><span class=\"partial\">$495 add-on</span></td><td class=\"col-pro\"><span class=\"partial\">$495 add-on</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Listing edits after going live<small>Price changes always free on every plan</small></td><td><span class=\"partial\">Up to 3</span></td><td class=\"col-pro\">Unlimited</td><td class=\"col-eli\">Unlimited</td></tr><tr><td>Electronic lockbox<small>Supra eKey-compatible, agent-accessible</small></td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Automated showing scheduling<small>ShowingTime or equivalent</small></td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr class=\"section-row\"><td colspan=\"4\">Pricing &amp; strategy</td></tr><tr><td>What your home is worth — in writing, signed by the broker<small>A formal Broker Price Opinion with nearby comparable sales — from a licensed broker, not an algorithm.</small></td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Pricing strategy session before you list<small>Where to price, the lowest offer you’d take, and when you’d adjust — decided with your broker before day one.</small></td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Ongoing pricing guidance while you’re on the market<small>If showings slow down, we tell you why and what to change — before your listing goes stale.</small></td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr class=\"section-row\"><td colspan=\"4\">Support</td></tr><tr><td>Support channel</td><td>Email &amp; portal</td><td class=\"col-pro\">Priority email &amp; portal</td><td class=\"col-eli\">Priority + broker line</td></tr><tr><td>Offer review &amp; response strategy</td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Contract &amp; addenda guidance</td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Negotiation support</td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Inspection &amp; repair guidance</td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr><td>Closing guidance<small>We walk you through what happens, when, and what to sign</small></td><td><span class=\"dash\">—</span></td><td class=\"col-pro\"><span class=\"dash\">—</span></td><td class=\"col-eli\"><span class=\"yes\">✓</span></td></tr><tr class=\"section-row\"><td colspan=\"4\">Terms</td></tr><tr><td>Due today</td><td>$0</td><td class=\"col-pro\">$0</td><td class=\"col-eli\">$0</td></tr><tr><td>Due at closing</td><td>$995</td><td class=\"col-pro\">$2,495</td><td class=\"col-eli\">From $3,995</td></tr><tr><td>Cancel before you accept an offer<small>If your listing term ends without a sale, you owe nothing either</small></td><td>$0</td><td class=\"col-pro\">$0</td><td class=\"col-eli\">$0</td></tr><tr><td>Upgrade anytime</td><td><span class=\"yes\">✓</span></td><td class=\"col-pro\"><span class=\"yes\">✓</span></td><td class=\"col-eli\">—</td></tr></tbody>\n\t<tfoot><tr><td colspan=\"4\">All plans: $0 today · No signup required to preview · Flat fee due only on a successful sale · No upgrade fees · Cancel before you accept an offer and owe nothing</td></tr></tfoot>\n</table>\n</div>",
+                        "_css_classes": ""
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "07b9a12",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Built-in protections",
+                "_element_id": "plans-protections",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "679c48f",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "78f60eb",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Built-in protections",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "76dcc39",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "No surprises — by design",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2s",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "efcfed9",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 4
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 2
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "20",
+                            "column": "20",
+                            "isLinked": true,
+                            "size": 20
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Protections",
+                        "css_classes": "fx-card-grid",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "da7abf6",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-wallet",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "$0 upfront",
+                                "description_text": "One flat fee, disclosed in full before you sign, due only when your home successfully closes. No listing deposit, no retainer.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "4e562ec",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-door-open",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "You can walk away",
+                                "description_text": "Cancel your listing before you accept an offer and you owe nothing. If your listing term ends without a sale, you owe nothing. The only charges that can ever apply are (1) a lockbox replacement fee if Pro/Elite hardware isn't returned within 14 days of cancellation or expiration, and (2) your plan fee if your home sells shortly after cancellation to a buyer who was introduced to it during your listing — the same protection-period standard used across Florida brokerage agreements. Both are spelled out in plain language in the <a href=\"/fortify-sample-listing-agreement/\">sample agreement</a>.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "92bc426",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-arrow-up",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Upgrade anytime, free",
+                                "description_text": "Start on Essentials and upgrade to Pro or Elite at any point — even after you receive an offer. No upgrade fees, no lock-in period.",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "feefc21",
+                            "elType": "widget",
+                            "widgetType": "icon-box",
+                            "isInner": false,
+                            "settings": {
+                                "selected_icon": {
+                                    "value": "fas fa-shield-alt",
+                                    "library": "fa-solid"
+                                },
+                                "title_text": "Read the agreement first",
+                                "description_text": "Our listing agreement is available before you enter your address. No fine print revealed at checkout. <a href=\"/fortify-sample-listing-agreement/\">View sample agreement →</a>",
+                                "position": "top",
+                                "text_align": "left",
+                                "title_size": "h3",
+                                "_css_classes": "fx-icard"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "10ef1a7",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Pricing questions",
+                "_element_id": "plans-faq",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "d5f102a",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section intro",
+                        "css_classes": "fx-intro",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "27e1ab9",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Pricing questions",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "3e01386",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "What sellers ask before choosing a plan",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2s",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "a7ef08e",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "FAQ list",
+                        "css_classes": "fx-faq-wrap",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "d525aad",
+                            "elType": "widget",
+                            "widgetType": "nested-accordion",
+                            "isInner": false,
+                            "settings": {
+                                "items": [
+                                    {
+                                        "_id": "a2b5638",
+                                        "item_title": "Do I have to choose a plan before I see my listing preview?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "2344ba4",
+                                        "item_title": "When exactly is the flat fee due?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "5e39226",
+                                        "item_title": "What if I start on Essentials and realize I need more support?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "89cad33",
+                                        "item_title": "What's the difference between Pro and Elite in practice?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "00e9cfd",
+                                        "item_title": "I got a free price opinion before signing up — what's different about Elite's pricing help?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "9312618",
+                                        "item_title": "Can I upgrade to Elite after an offer arrives?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "d7bf85b",
+                                        "item_title": "Does the Elite price cap mean the fee goes up on more expensive homes?",
+                                        "element_css_id": ""
+                                    },
+                                    {
+                                        "_id": "7a7c622",
+                                        "item_title": "Is there a buyer-agent commission I also have to pay?",
+                                        "element_css_id": ""
+                                    }
+                                ],
+                                "title_tag": "h3",
+                                "default_state": "all_collapsed",
+                                "max_items_expended": "multiple",
+                                "accordion_item_title_icon": {
+                                    "value": "fas fa-plus",
+                                    "library": "fa-solid"
+                                },
+                                "accordion_item_title_icon_active": {
+                                    "value": "fas fa-plus",
+                                    "library": "fa-solid"
+                                },
+                                "_css_classes": "fx-faq-cards"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e7a35f7",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "cbf9402",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>No. You enter your address and receive a broker-reviewed listing preview before you select a plan or sign anything. The preview shows you exactly what your listing would look like on the MLS and major sites. You choose a plan only when you're ready to move forward.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "5b497ea",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "7d3052d",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Your Fortify flat fee is settled at closing as part of the transaction — the same way a buyer-agent commission is handled. It appears on your closing disclosure and is paid from your sale proceeds. You pay nothing before closing, and nothing at all if your home doesn't sell.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "a796627",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "a010acd",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Upgrade anytime — there are no penalties and no additional fees beyond the difference between your original plan and the new one. Many sellers start on Essentials and upgrade to Pro once showings begin and they want the ShowingTime automation, or upgrade to Elite when an offer arrives and they want broker guidance reviewing it. You're never locked in.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "7183909",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "33d8ca0",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Pro gives you all the listing tools — lockbox, automated showings, unlimited edits, priority support — and makes your listing operate like a traditionally-listed home from a buyer-agent perspective. You still make all the strategic decisions yourself.</p><p>Elite adds active broker involvement at the moments where those decisions carry the most financial risk: pricing before you go live, reviewing offers when they arrive, advising on counteroffers, flagging contract issues, and staying alongside you through inspection and closing. If you'd normally rely on an agent for guidance at those moments, Elite provides it.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "6289c4e",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3c8c1a4",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>The free preview and the plan-included BPO are a snapshot: what your home is worth today, and how it would be presented. Elite adds the process: a strategy session on where to list against your comps, what offer price to hold, when a reduction is warranted — and a broker revisiting those calls with you for as long as your home is on the market.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "ff6823f",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "9ac2582",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>You can upgrade to Elite at any time — even after an offer arrives — for the difference in fee. Elite guidance applies from the date of upgrade forward; it does not include review of, or responsibility for, pricing decisions, offers, or contract terms executed before the upgrade.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "5ee9f34",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "95f4824",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Yes — but it caps at each tier rather than scaling as a percentage. A $900,000 home pays $5,495 with Elite. A traditional 3% listing commission on that same home would be $27,000. Even the highest Elite tier ($8,995 for homes up to $3M) is a fraction of what a percentage-based commission would cost at that price point.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "b9d4b1e",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Answer",
+                                        "css_classes": "fx-faq-ans",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "2ff8cad",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>That's your decision, not ours. You decide whether to offer buyer-agent compensation and how much — many sellers do, typically 2–3%, because it incentivizes buyer agents to show the home and widens your buyer pool. Some choose not to, particularly when listing for a buyer they've already identified. Under current MLS rules, compensation offers can no longer be published on the MLS itself; we communicate your terms through permitted channels, use the MLS seller-concessions field where available, and handle compensation accurately in offers and negotiations. Whatever you decide, it's negotiable at offer time — nothing is locked until you sign a contract. The Fortify flat fee is separate from and in addition to any buyer-agent compensation you choose to offer.</p>",
+                                                "_css_classes": ""
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "e3643bc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>More questions? <a href=\"/faqs/\">See the full FAQ →</a></p>",
+                        "_css_classes": "fx-more-line"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "c24135c",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Call to action",
+                "_element_id": "plans-cta",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "02c019c",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "CTA banner",
+                        "css_classes": "fx-cta-banner",
+                        "flex_direction": "column",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "9ff23fb",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "See your listing before you choose a plan",
+                                "header_size": "h2",
+                                "_css_classes": "fx-cta-title",
+                                "title_color": "#FFFFFF",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=paper"
+                                },
+                                "align": "center"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "39b2dc6",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Free broker price opinion + broker-reviewed listing preview, delivered in writing within 3 business days — prepared by a licensed Florida broker. No signup, no commitment, $0 today.</p>",
+                                "_css_classes": "fx-cta-text"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "95423d8",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "14",
+                                    "column": "14",
+                                    "isLinked": true,
+                                    "size": 14
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Buttons",
+                                "css_classes": "fx-btn-row",
+                                "flex_direction": "row",
+                                "flex_wrap": "wrap",
+                                "flex_justify_content": "center",
+                                "flex_align_items": "center"
+                            },
+                            "elements": [
+                                {
+                                    "id": "14d996e",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Get my free listing preview",
+                                        "link": {
+                                            "url": "/#start",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "_css_classes": "fx-button fx-button--equity"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "2d26dbe",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Call (407) 777-4-MLS",
+                                        "link": {
+                                            "url": "tel:4077774657",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "left",
+                                        "_css_classes": "fx-button fx-button--ghost-dark"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "2f5a17c",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>$0 today · No signup required to preview · Upgrade anytime · Pay only if your home sells</p><p>An opinion of value, not an appraisal · Derived from public-record and MLS data · Not intended to solicit property currently listed with another broker.</p>",
+                                "_css_classes": "fx-cta-fine"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

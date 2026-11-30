@@ -1,0 +1,245 @@
+{
+    "build_key": "page-preview",
+    "post": {
+        "post_type": "page",
+        "post_name": "preview",
+        "post_title": "Preview",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-preview",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "2f69c99",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "preview-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "31e4271",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Free listing preview",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "5374941",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Your preview request",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "52947a3",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Thanks. This is where a broker-reviewed preview of your home begins.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "b9349ad",
+                    "elType": "widget",
+                    "widgetType": "shortcode",
+                    "isInner": false,
+                    "settings": {
+                        "shortcode": "[fortify_preview_address]",
+                        "_css_classes": "fx-preview-got"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "b2c4397",
+                    "elType": "widget",
+                    "widgetType": "fortify-address-match",
+                    "isInner": false,
+                    "settings": [],
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "25b47e9",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Demo stub",
+                "_element_id": "preview-body",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "7f75706",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Demo note",
+                        "css_classes": "fx-stub",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "3d2f54d",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "This demo stops here",
+                                "header_size": "h2",
+                                "_css_classes": "",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "a0e76db",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>On fortifylistings.com this step hands your address to the Fortify app, which prepares the broker-reviewed preview and emails it to you. That flow is not part of this demo site, and nothing you enter here is stored.</p><p>Try another address:</p>",
+                                "_css_classes": "fx-lead"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "492495e",
+                            "elType": "widget",
+                            "widgetType": "fortify-address-field",
+                            "isInner": false,
+                            "settings": {
+                                "placeholder": "Enter your address or ZIP",
+                                "button_text": "Get my free preview",
+                                "action": "/preview/",
+                                "variant": "light"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

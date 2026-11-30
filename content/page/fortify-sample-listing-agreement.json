@@ -1,0 +1,678 @@
+{
+    "build_key": "page-fortify-sample-listing-agreement",
+    "post": {
+        "post_type": "page",
+        "post_name": "fortify-sample-listing-agreement",
+        "post_title": "Sample Listing Agreement",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-fortify-sample-listing-agreement",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "7006d33",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "sla-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "8c52511",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "No surprises",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "22a47d0",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Read the agreement before you commit to anything",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "b03f35c",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Most flat-fee MLS services hide the listing agreement until after checkout. We publish ours here — every term, every condition, before you enter your address. This is the actual Florida listing agreement Fortify uses.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "f941246",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "14",
+                            "column": "14",
+                            "isLinked": true,
+                            "size": 14
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Buttons",
+                        "css_classes": "fx-sla-actions",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_justify_content": "flex-start",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "7ed3feb",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "See my free listing preview",
+                                "link": {
+                                    "url": "/#start",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--ghost"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "0475841",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>FL Brokerage License #CQ1074119</p>",
+                                "_css_classes": "fx-trust-note"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "eab2c0e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Agreement document",
+                "_element_id": "sla-document",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "17e00d5",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Document",
+                        "css_classes": "fx-pdf",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "fe81eb0",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Fortify Listings — Sample Listing Agreement</p>",
+                                "_css_classes": "fx-pdf-bar"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "ad40963",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "PDF placeholder",
+                                "css_classes": "fx-pdf-empty",
+                                "flex_direction": "column",
+                                "flex_align_items": "center"
+                            },
+                            "elements": [
+                                {
+                                    "id": "4fc799e",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Sample agreement PDF not added yet",
+                                        "header_size": "h3",
+                                        "_css_classes": "",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "4494beb",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>This demo does not have the agreement file. Once the PDF is in the media library, set its address in the build script and the page shows it here with a download button.</p>",
+                                        "_css_classes": "fx-lead"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "bb118eb",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "About the agreement",
+                "_element_id": "sla-context",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "979224b",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "22",
+                            "column": "22",
+                            "isLinked": true,
+                            "size": 22
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Context cards",
+                        "css_classes": "",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "61799b8",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Context: What this agreement covers",
+                                "css_classes": "fx-context",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e9c40d1",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "What this agreement covers",
+                                        "header_size": "h3",
+                                        "_css_classes": "",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "c67b788",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>This is the Florida standard listing agreement Fortify uses for all MLS listings. It covers listing period, flat fee, cancellation terms, seller responsibilities, buyer-agent compensation, and broker authority. Read it front to back before you commit.</p>",
+                                        "_css_classes": "fx-lead"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "4635449",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Context: When do I sign?",
+                                "css_classes": "fx-context",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "d954108",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "When do I sign?",
+                                        "header_size": "h3",
+                                        "_css_classes": "",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "18050bc",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>You sign a personalized version of this agreement — pre-filled with your property address, list price, and selected plan — after you review your listing preview and choose to move forward. You sign digitally; nothing is due until then.</p>",
+                                        "_css_classes": "fx-lead"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "524cb31",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Context: Questions about specific terms?",
+                                "css_classes": "fx-context",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "98f2354",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Questions about specific terms?",
+                                        "header_size": "h3",
+                                        "_css_classes": "",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "a6d310e",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Read our <a href=\"/faqs/\">FAQ</a> for plain-language answers on the flat fee, cancellation, buyer-agent compensation, and what happens if your home doesn’t sell. Or <a href=\"/contact/\">contact us</a> directly — we’ll explain any clause.</p>",
+                                        "_css_classes": "fx-lead"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "be18b42",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "30",
+                            "column": "30",
+                            "isLinked": true,
+                            "size": 30
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "CTA strip",
+                        "css_classes": "fx-cta-strip",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "flex_justify_content": "space-between",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "4a40e82",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "CTA copy",
+                                "css_classes": "",
+                                "flex_direction": "column",
+                                "width": {
+                                    "unit": "custom",
+                                    "size": "auto"
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "02ef930",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Ready to see your listing preview?",
+                                        "header_size": "h2",
+                                        "_css_classes": "",
+                                        "title_color": "#FFFFFF",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=paper"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "ea2b168",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>$0 today. No signup required. Your broker-prepared listing preview is ready in a few hours.</p>",
+                                        "_css_classes": "fx-lead"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "76da250",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "See my free listing preview",
+                                "link": {
+                                    "url": "/#start",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--indigo fx-button--lg"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -6,6 +6,7 @@
  */
 
 defined( 'ABSPATH' ) || exit;
+require_once __DIR__ . '/content-io.php';
 
 /* ====================================================================
  * Element helpers
@@ -193,7 +194,10 @@ function fx_faq( array $items, $classes = 'fx-faq-cards', $open_first = false ) 
 	return $w;
 }
 
-/** Find or create the post this script owns under $key. */
+/**
+ * Find or create the post this script owns under $key. An existing post is
+ * overwritten only while it is unedited since the last build (fx_guard_unedited()).
+ */
 function fx_owned_post( $key, array $postarr ) {
 	$found = get_posts( array(
 		'post_type'      => $postarr['post_type'],
@@ -204,6 +208,7 @@ function fx_owned_post( $key, array $postarr ) {
 		'fields'         => 'ids',
 	) );
 	if ( $found ) {
+		fx_guard_unedited( $found[0], ( $postarr['post_title'] ?? $key ) . " [$key]" );
 		$postarr['ID'] = $found[0];
 		wp_update_post( wp_slash( $postarr ) );
 		return $found[0];
@@ -227,4 +232,5 @@ function fx_save_elementor( $post_id, array $elements, $template_type, array $pa
 	}
 	delete_post_meta( $post_id, '_elementor_css' );
 	delete_post_meta( $post_id, '_elementor_element_cache' );
+	fx_record_build( $post_id );
 }

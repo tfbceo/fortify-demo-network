@@ -1,0 +1,10 @@
+# The five spots from the 2026-11-30 spacing fixes, plus the Office Home copies on Tampa.
+# <name> <url> <css selector> [padding px]
+1-hero http://fortify-demo.local/ #home-hero
+2-compare http://fortify-demo.local/ #home-compare
+3-plans http://fortify-demo.local/ #home-plans
+4-form http://fortify-demo.local/nashville/ #start
+5-wait http://fortify-demo.local/nashville/ #opening-more 24
+tampa-hero http://fortify-demo.local/tampa/ #office-hero
+tampa-compare http://fortify-demo.local/tampa/ #office-comparison
+tampa-plans http://fortify-demo.local/tampa/ #office-plans

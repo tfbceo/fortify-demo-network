@@ -1,0 +1,2940 @@
+{
+    "build_key": "home",
+    "post": {
+        "post_type": "page",
+        "post_name": "home",
+        "post_title": "Home",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "home",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "ab1febd",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Hero",
+                "_element_id": "home-hero",
+                "css_classes": "fx-section fx-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "24",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "16",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "1f2d520",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1fr) minmax(0,1.04fr)"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "48",
+                            "column": "48",
+                            "isLinked": true,
+                            "size": 48
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Hero grid",
+                        "css_classes": "fx-hero-grid",
+                        "flex_align_items": "center",
+                        "grid_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "afc0b65",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Hero copy",
+                                "css_classes": "fx-hero-copy",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "c6d2b4e",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Licensed Florida brokerage · FL · AZ · TN",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow fx-hero-eyebrow"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "38a79d9",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Sell with licensed support.<br><span class=\"fx-accent\">Skip the full commission.</span>",
+                                        "header_size": "h1",
+                                        "_css_classes": "fx-hero-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "460c1e2",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Enter your address for a free broker-reviewed price opinion and listing preview — before you choose a plan.</p>",
+                                        "_css_classes": "fx-hero-sub"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "efe089f",
+                                    "elType": "widget",
+                                    "widgetType": "fortify-address-field",
+                                    "isInner": false,
+                                    "settings": {
+                                        "_element_id": "start",
+                                        "placeholder": "Enter your address or ZIP",
+                                        "button_text": "Get my free preview",
+                                        "action": "/preview/",
+                                        "variant": "light",
+                                        "_css_classes": "fx-hero-addr"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "a89c127",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p class=\"fx-payline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg> $0 today · $0 if your home doesn't sell · $0 if you cancel — every plan due only at closing.</p>",
+                                        "_css_classes": "fx-hero-payline"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "582d9ec",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p class=\"fx-trust\"><span><span class=\"fx-dot\"></span> Licensed FL broker</span><span><span class=\"fx-dot\"></span> On the MLS ~24 hrs after approval</span><span><span class=\"fx-dot\"></span> No signup to preview</span></p>",
+                                        "_css_classes": "fx-hero-trust"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "0172acc",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Hero visual",
+                                "css_classes": "fx-hero-visual",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "503e1f3",
+                                    "elType": "widget",
+                                    "widgetType": "html",
+                                    "isInner": false,
+                                    "settings": {
+                                        "_title": "Sample listing preview card",
+                                        "html": "<div class=\"fx-pc-wrap\">\n\t<div class=\"fx-stamp\"><span class=\"chk\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"><path d=\"M20 6 9 17l-5-5\"/></svg></span><div><b>Broker review complete</b><small>Fortify Listing Services · Licensed FL Broker</small></div></div>\n\t<div class=\"fx-pc fx-pc--tilt\">\n\t\t<div class=\"fx-pc-top\"><span class=\"fx-pc-brand\">Fortify</span><span class=\"fx-pc-tag\">Example listing preview</span></div>\n\t\t<div class=\"fx-pc-photos\">\n\t\t\t<div class=\"ph main\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-front-v1.webp)\"><span class=\"ph-badge\">COMING TO MLS</span><span class=\"ph-count\">5 of 32 photos</span><span class=\"ph-wm\">SAMPLE LISTING</span></div>\n\t\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-detail-v1.webp)\"></div>\n\t\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-living-v1.webp)\"><span class=\"ph-actions\"><i>↗ Share</i><i>♡ Save</i></span></div>\n\t\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-kitchen-v1.webp)\"></div>\n\t\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-interior-v1.webp)\"></div>\n\t\t</div>\n\t\t<div class=\"fx-pc-body\">\n\t\t\t<div class=\"fx-pc-price\"><div><span class=\"p fx-num\">$1,100,000</span><div class=\"meta\">3 bd · 2 ba · 1,900 sqft · den</div></div><span class=\"fx-pc-live\"><span class=\"fx-dot\"></span> Live in ~24 hrs</span></div>\n\t\t\t<div class=\"fx-pc-addr\">6913 Saona Court, Naples FL 34113</div>\n\t\t\t<div class=\"fx-pc-by\">Listed by Fortify Listing Services LLC</div>\n\t\t</div>\n\t\t<div class=\"fx-pc-foot\"><span class=\"fx-pc-ava\"></span><div><b>Broker-prepared &amp; reviewed</b><small>Every Fortify listing — not a form, not an algorithm</small></div></div>\n\t</div>\n</div>",
+                                        "_css_classes": ""
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "1754646",
+                    "elType": "widget",
+                    "widgetType": "html",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "How it works rail",
+                        "html": "<div class=\"fx-rail-cap\">How it works</div>\n<div class=\"fx-rail\">\n\t<div class=\"fx-rail-step\"><span class=\"n\">1</span><div><b>Enter address</b><small>No signup to preview</small></div></div>\n\t<div class=\"fx-rail-step\"><span class=\"n\">2</span><div><b>Get your preview</b><small>Broker-reviewed</small></div></div>\n\t<div class=\"fx-rail-step\"><span class=\"n\">3</span><div><b>Choose your plan</b><small>Only after you see it</small></div></div>\n\t<div class=\"fx-rail-step\"><span class=\"n\">4</span><div><b>List &amp; sell</b><small>Pay at closing</small></div></div>\n</div>",
+                        "_css_classes": "fx-hero-rail"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "47a75e8",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Listing sites strip",
+                "_element_id": "home-sources",
+                "css_classes": "fx-section fx-sources",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "24",
+                    "right": "24",
+                    "bottom": "24",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "24",
+                    "right": "24",
+                    "bottom": "24",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "be95ea3",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p><span class=\"lab\">Your listing appears on</span><span class=\"src\">Zillow</span><span class=\"src\">Realtor.com</span><span class=\"src\">Redfin</span><span class=\"src\">Homes.com</span><span class=\"more\">+ 100 more sites</span></p>",
+                        "_css_classes": "fx-sources-row"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "5d55d6e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Savings calculator",
+                "_element_id": "home-savings",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "e833991",
+                    "elType": "widget",
+                    "widgetType": "fortify-savings-calculator",
+                    "isInner": false,
+                    "settings": {
+                        "eyebrow": "Your equity, protected",
+                        "heading": "See what you keep at your price",
+                        "min": 200000,
+                        "max": 2000000,
+                        "step": 10000,
+                        "start": 450000,
+                        "rate": 3,
+                        "fee": 2495
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "d7257da",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Listing preview",
+                "_element_id": "home-preview",
+                "css_classes": "fx-section fx-showcase",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "56b8846",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section heading",
+                        "css_classes": "fx-sec-head",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "eb1ece4",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Your listing preview",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "ba648d0",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "See your listing before you commit to anything",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "0f0ee27",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>We prepare a broker-reviewed preview so you can see exactly how your home is positioned — then choose a Fortify plan only if you like what you see.</p>",
+                                "_css_classes": "fx-sec-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "2562f73",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "1.5fr 1fr"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "32",
+                            "column": "48",
+                            "isLinked": false,
+                            "size": 32
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Preview grid",
+                        "css_classes": "fx-showcase-grid",
+                        "grid_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "b094cfd",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Preview card",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "dc40586",
+                                    "elType": "widget",
+                                    "widgetType": "html",
+                                    "isInner": false,
+                                    "settings": {
+                                        "_title": "Sample listing preview (detailed)",
+                                        "html": "<div class=\"fx-pc\">\n\t<div class=\"fx-pc-top\"><span class=\"fx-pc-brand\">Fortify</span><span class=\"fx-pc-tag\">Prepared for your review</span></div>\n\t<div class=\"fx-pc-photos\">\n\t\t<div class=\"ph main\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-front-v1.webp)\"><span class=\"ph-badge\">COMING TO MLS</span><span class=\"ph-count\">5 of 32 photos</span></div>\n\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-detail-v1.webp)\"></div>\n\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-living-v1.webp)\"><span class=\"ph-actions\"><i>↗ Share</i><i>♡ Save</i></span></div>\n\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-kitchen-v1.webp)\"></div>\n\t\t<div class=\"ph\" style=\"background-image:url(/wp-content/themes/fortify-child/assets/img/listing-preview-interior-v1.webp)\"></div>\n\t</div>\n\t<div class=\"fx-pc-body\">\n\t\t<div class=\"fx-pc-price\"><div><span class=\"p fx-num\">$1,100,000</span><div class=\"meta\">3 bd · 2 ba · 1,900 sqft · den · 4,791 sqft lot</div></div><span class=\"fx-pc-live\"><span class=\"fx-dot\"></span> Live within 24 hrs of approval</span></div>\n\t\t<div class=\"fx-pc-addr\">6913 Saona Court, Naples FL 34113</div>\n\t\t<div class=\"fx-pc-by\">Villa · Isles of Collier Preserve · Lake &amp; preserve views · SW exposure</div>\n\t\t<div class=\"fx-pc-stats\">\n\t\t\t<div><small>Year built</small><b>2023 · Fresia</b></div>\n\t\t\t<div><small>Pool</small><b>Saltwater + spa</b></div>\n\t\t\t<div><small>Lanai</small><b>Picture-frame</b></div>\n\t\t\t<div><small>HOA</small><b>$724 / mo</b></div>\n\t\t\t<div><small>Flood zone</small><b>X — no flood insurance required</b></div>\n\t\t\t<div><small>Garage</small><b>2-car attached</b></div>\n\t\t</div>\n\t</div>\n\t<div class=\"fx-pc-about\"><div class=\"lab\">Draft headline &amp; description</div><p><b>Upgraded 2023 Fresia villa with lake &amp; preserve views.</b> The largest villa model at the Isles of Collier Preserve — saltwater pool &amp; spa, open-concept great room, Cambria quartz kitchen, plantation shutters and impact glass throughout, with coveted southwest exposure…</p></div>\n\t<div class=\"fx-pc-plan\"><div><span class=\"lab\">Fortify recommends</span><b>Pro — $2,495 at closing</b><br><small>Best fit for this price point &amp; timeline</small></div><a class=\"fx-btn fx-btn-indigo fx-btn-sm\" href=\"#home-plans\">View plans</a></div>\n\t<div class=\"fx-pc-disc\">Sample preview — an actual Fortify-listed Naples home, shown with the seller’s permission. Your preview is built from your property records, broker-reviewed, and emailed to you to approve. Nothing goes live until you say so.</div>\n</div>",
+                                        "_css_classes": ""
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "c417064",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "16",
+                                    "column": "16",
+                                    "isLinked": true,
+                                    "size": 16
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Callouts",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "a97ca0c",
+                                    "elType": "widget",
+                                    "widgetType": "icon-box",
+                                    "isInner": false,
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-check",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "A licensed broker reviews it",
+                                        "description_text": "Real broker oversight on every preview — pricing, positioning and MLS rules. A broker is the license level above an agent, and one signs off on every Fortify listing. Not a VA, not an algorithm.",
+                                        "position": "left",
+                                        "title_size": "div",
+                                        "_css_classes": "fx-callout is-green"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "788c056",
+                                    "elType": "widget",
+                                    "widgetType": "icon-box",
+                                    "isInner": false,
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "fas fa-align-left",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "Draft headline & description",
+                                        "description_text": "See the exact copy buyers will read, written to position your home — yours to edit before anything goes live.",
+                                        "position": "left",
+                                        "title_size": "div",
+                                        "_css_classes": "fx-callout"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "fd7d418",
+                                    "elType": "widget",
+                                    "widgetType": "icon-box",
+                                    "isInner": false,
+                                    "settings": {
+                                        "selected_icon": {
+                                            "value": "far fa-plus-square",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_text": "A plan recommendation",
+                                        "description_text": "The broker suggests the support level that fits your home and timeline — you decide. No plan is locked until you approve.",
+                                        "position": "left",
+                                        "title_size": "div",
+                                        "_css_classes": "fx-callout"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "284d993",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Start my preview",
+                                        "link": {
+                                            "url": "#start",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "justify",
+                                        "_css_classes": "fx-button fx-button--primary fx-button--lg"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "25e8cd1",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "How it works",
+                "_element_id": "home-how",
+                "css_classes": "fx-section fx-sec-lav",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "81d1cc1",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section heading",
+                        "css_classes": "fx-sec-head",
+                        "flex_direction": "column"
+                    },
+                    "elements": [
+                        {
+                            "id": "0827e02",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "How it works",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "cd0c863",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "From address to active listing in about a day",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "4ed8f45",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "32",
+                            "column": "32",
+                            "isLinked": true,
+                            "size": 32
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Steps",
+                        "css_classes": "fx-steps"
+                    },
+                    "elements": [
+                        {
+                            "id": "edf5e21",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Step 01",
+                                "css_classes": "fx-step",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "5a1a520",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "01",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-step-n"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "4c05d47",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Enter your address",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-step-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "6ecc6b3",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>No signup, no commitment. We start preparing your free preview.</p>",
+                                        "_css_classes": "fx-step-text"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "563e7a1",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Step 02",
+                                "css_classes": "fx-step",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "bf2ef1f",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "02",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-step-n"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "c68d6d2",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Answer a few quick questions",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-step-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "5567da0",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Asking price, timeline, a couple of details about the home.</p>",
+                                        "_css_classes": "fx-step-text"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "19d51b1",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Step 03",
+                                "css_classes": "fx-step",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "6c47a1b",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "03",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-step-n"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "6325b46",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Review your broker-prepared preview",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-step-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "fb3ca30",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>See your listing, headline and pricing. Adjust anything you like.</p>",
+                                        "_css_classes": "fx-step-text"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "6e9ec03",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Step 04",
+                                "css_classes": "fx-step",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e94d3de",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "04",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-step-n"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "14fb58c",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Choose your support level",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-step-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "fa7e193",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Pick the plan that fits — exposure only, or advisor guidance through closing.</p>",
+                                        "_css_classes": "fx-step-text"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "3635bb9",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Step 05",
+                                "css_classes": "fx-step",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "48d2a98",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "05",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-step-n"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "e1a0fd6",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "List everywhere",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-step-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "0189b9c",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>On the MLS — the database every agent and every real estate site pulls from — typically within 24 hours after seller approval, and automatically on Zillow, Realtor.com, Redfin &amp; 100+ sites.</p>",
+                                        "_css_classes": "fx-step-text"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "a15851e",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Step 06",
+                                "css_classes": "fx-step",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "060150d",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "06",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-step-n"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "75d4b5a",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Pay at closing",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-step-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "cd42380",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>One flat fee, due only when your home sells. Nothing before then.</p>",
+                                        "_css_classes": "fx-step-text"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "09d5f9f",
+                    "elType": "widget",
+                    "widgetType": "button",
+                    "isInner": false,
+                    "settings": {
+                        "text": "See how it works in detail →",
+                        "link": {
+                            "url": "/how-it-works/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "align": "center",
+                        "_css_classes": "fx-button fx-button--ghost fx-more"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "9437ded",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Comparison",
+                "_element_id": "home-compare",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "bc5922f",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section heading",
+                        "css_classes": "fx-sec-head is-center",
+                        "flex_direction": "column",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "59d6257",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "A smarter middle path",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "fc42bf5",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Not full commission. Not on your own.",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "2cbce25",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Most sellers think the only choice is an expensive agent or going it alone. Fortify is the support model in between.</p>",
+                                "_css_classes": "fx-sec-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "56b6e4b",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "24",
+                            "column": "24",
+                            "isLinked": true,
+                            "size": 24
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Options",
+                        "css_classes": "fx-three",
+                        "grid_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "496ac9b",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Traditional agent",
+                                "css_classes": "fx-opt",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "270af94",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Traditional agent",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-opt-kicker"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d9108a6",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Full service, full price",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-opt-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "764c7e8",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Hands-on help, but you typically pay a listing-side percentage commission whether or not you need the full package.</p>",
+                                        "_css_classes": "fx-opt-desc"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "abc8eb9",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"big fx-num\">~$13,500</span><small>est. 3% listing side on a $450k sale</small>",
+                                        "_css_classes": "fx-opt-cost"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "ec3c006",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Fortify",
+                                "css_classes": "fx-opt is-fortify",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "8ac2d36",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"fx-dot fx-dot--bright\"></span> Best of both",
+                                        "_css_classes": "fx-opt-pill"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "bdd5be6",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Fortify",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-opt-kicker"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "1af40ba",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Full support, flat fee",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-opt-title",
+                                        "title_color": "#FFFFFF",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=paper"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "1c60c06",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Licensed broker review, full MLS exposure and as much guidance as you want — for one flat fee paid at closing. Every home sale already runs through a licensed broker — with Fortify you work with the brokerage directly, instead of paying an agent’s commission on top.</p>",
+                                        "_css_classes": "fx-opt-desc"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "50ea1aa",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"big fx-num\">$995–$3,995</span><small>flat, at closing, only if you sell</small>",
+                                        "_css_classes": "fx-opt-cost"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "424f734",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Basic flat fee / FSBO",
+                                "css_classes": "fx-opt",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "c03f10d",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Basic flat fee / FSBO",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-opt-kicker"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "242c0f7",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Lower cost, less support",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-opt-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "4287a5c",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Many basic flat-fee services focus mainly on MLS entry, leaving more of the pricing, showing, offer and closing work to the seller.</p>",
+                                        "_css_classes": "fx-opt-desc"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "39eaebc",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"big fx-num\">~$400</span><small>upfront, no broker support after</small>",
+                                        "_css_classes": "fx-opt-cost"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "76447f1",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Plans",
+                "_element_id": "home-plans",
+                "css_classes": "fx-section fx-sec-lav",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "5ab7fbb",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Section heading",
+                        "css_classes": "fx-sec-head is-center",
+                        "flex_direction": "column",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "e887b41",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Plans & pricing",
+                                "header_size": "div",
+                                "_css_classes": "fx-eyebrow"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "4227b8c",
+                            "elType": "widget",
+                            "widgetType": "heading",
+                            "isInner": false,
+                            "settings": {
+                                "title": "Start with the support your sale needs",
+                                "header_size": "h2",
+                                "_css_classes": "fx-h2",
+                                "title_color": "#1E1B4B",
+                                "__globals__": {
+                                    "title_color": "globals/colors?id=secondary"
+                                }
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "cc4afde",
+                            "elType": "widget",
+                            "widgetType": "text-editor",
+                            "isInner": false,
+                            "settings": {
+                                "editor": "<p>Every plan is $0 today, with one flat fee due at closing — only if your home sells.</p>",
+                                "_css_classes": "fx-sec-lead"
+                            },
+                            "elements": []
+                        }
+                    ]
+                },
+                {
+                    "id": "151eeb5",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "fr",
+                            "size": 3
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "24",
+                            "column": "24",
+                            "isLinked": true,
+                            "size": 24
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Plan cards",
+                        "css_classes": "fx-plans",
+                        "grid_align_items": "stretch"
+                    },
+                    "elements": [
+                        {
+                            "id": "8f2dab0",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Essentials plan",
+                                "css_classes": "fx-plan",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "11ead1f",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Essentials",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-plan-name",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "571f7bd",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>For confident sellers who mainly need professional listing exposure.</p>",
+                                        "_css_classes": "fx-plan-bestfor"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "a0543d0",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"today\">$0</span><span class=\"at\">today<br><b class=\"fx-num\">$995</b> at closing</span>",
+                                        "_css_classes": "fx-plan-price"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "3927e86",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "72371ab",
+                                                "text": "Licensed broker listing review",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "03b9d21",
+                                                "text": "What your home is worth — in writing, signed by the broker",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "cc92404",
+                                                "text": "Your home on Zillow, Realtor.com, Redfin + 100 more sites",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "18a3753",
+                                                "text": "On the MLS ~24 hrs after approval, up to 25 photos",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "f8327f4",
+                                                "text": "Email & portal support",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-checklist"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "be32e9b",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Choose Essentials",
+                                        "link": {
+                                            "url": "#start",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "justify",
+                                        "_css_classes": "fx-button fx-button--ghost"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "f916e3c",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Pro plan",
+                                "css_classes": "fx-plan is-pro",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "32411f0",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Most sellers choose Pro",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-plan-flag"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d90d41a",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Pro",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-plan-name",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "57eb9c3",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>For sellers who want a seller-led listing that runs like an agent-led one.</p>",
+                                        "_css_classes": "fx-plan-bestfor"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "dd34a4a",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"today\">$0</span><span class=\"at\">today<br><b class=\"fx-num\">$2,495</b> at closing</span>",
+                                        "_css_classes": "fx-plan-price"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d1dbbeb",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "27cf855",
+                                                "text": "Everything in Essentials",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "34d2bd2",
+                                                "text": "Electronic lockbox + automated showings",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "33c18ed",
+                                                "text": "Unlimited edits, expanded photos",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "22540e4",
+                                                "text": "Error & rule check before you go live",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "f206e2d",
+                                                "text": "Priority support",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-checklist"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "2d745e5",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Choose Pro",
+                                        "link": {
+                                            "url": "#start",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "justify",
+                                        "_css_classes": "fx-button fx-button--indigo"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "492ed98",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Elite plan",
+                                "css_classes": "fx-plan",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "e2944fd",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Elite",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-plan-name",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "839c307",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>For sellers who want expert guidance through offers, contracts and closing.</p>",
+                                        "_css_classes": "fx-plan-bestfor"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "fc9ed33",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<span class=\"today\">$0</span><span class=\"at\">today<br>from <b class=\"fx-num\">$3,995</b> at closing</span>",
+                                        "_css_classes": "fx-plan-price"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "3f1eb8e",
+                                    "elType": "widget",
+                                    "widgetType": "icon-list",
+                                    "isInner": false,
+                                    "settings": {
+                                        "icon_list": [
+                                            {
+                                                "_id": "509d5f4",
+                                                "text": "Everything in Pro",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "7b26e44",
+                                                "text": "Pricing strategy, before and during your listing",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "1bd581f",
+                                                "text": "Professional photography & floor plan",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "67c5b7d",
+                                                "text": "Offer review & negotiation guidance",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            },
+                                            {
+                                                "_id": "c7a5691",
+                                                "text": "Contract guidance & closing guidance",
+                                                "selected_icon": {
+                                                    "value": "fas fa-check",
+                                                    "library": "fa-solid"
+                                                },
+                                                "link": {
+                                                    "url": "",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                }
+                                            }
+                                        ],
+                                        "_css_classes": "fx-checklist"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "3660128",
+                                    "elType": "widget",
+                                    "widgetType": "button",
+                                    "isInner": false,
+                                    "settings": {
+                                        "text": "Choose Elite",
+                                        "link": {
+                                            "url": "#start",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "align": "justify",
+                                        "_css_classes": "fx-button fx-button--ghost"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "083697e",
+                    "elType": "widget",
+                    "widgetType": "html",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "Feature comparison table",
+                        "html": "<div class=\"fx-matrix-toggle\"><button type=\"button\" data-fx-toggle aria-expanded=\"false\" aria-controls=\"fx-matrix\" data-label-closed=\"Compare every feature, side by side\" data-label-open=\"Hide full feature comparison\"><span data-fx-toggle-label>Compare every feature, side by side</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button></div>\n<div class=\"fx-matrix-wrap\" id=\"fx-matrix\">\n\t<table class=\"fx-matrix\">\n\t\t<thead><tr><th>Feature</th><th class=\"col\">Essentials<span class=\"price\">$995 at closing</span></th><th class=\"col pro\">Pro<span class=\"price\">$2,495 at closing</span></th><th class=\"col\">Elite<span class=\"price\">from $3,995 at closing</span></th></tr></thead>\n\t\t<tbody><tr><td class=\"feat\">Licensed broker listing review<small>Every listing reviewed before it goes live</small></td><td class=\"val yes\">✓</td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Error &amp; rule check before you go live<small>We double-check your listing for mistakes and rule violations that could delay or derail your sale.</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">On the MLS + every major site<small>Zillow, Realtor.com, Redfin, Homes.com + 100 sites</small></td><td class=\"val yes\">✓</td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Listing photos</td><td class=\"val\">Up to 25</td><td class=\"val col-pro\">Unlimited</td><td class=\"val\">Unlimited</td></tr><tr><td class=\"feat\">Professional photography &amp; floor plan<small>Professional shoot + floor plan, scheduled at launch</small></td><td class=\"val\">$495 add-on</td><td class=\"val col-pro\">$495 add-on</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Listing edits after going live<small>Price changes always free on every plan</small></td><td class=\"val\">Up to 3</td><td class=\"val col-pro\">Unlimited</td><td class=\"val\">Unlimited</td></tr><tr><td class=\"feat\">Electronic lockbox for agent showings<small>Buyer’s agents can access your home securely, and the lockbox logs every entry. (Supra eKEY-compatible.)</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Showings scheduled for you — no phone tag<small>Showings get requested, confirmed, and tracked automatically. (Powered by ShowingTime.)</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Buyer’s agent fee — optional, and handled for you<small>Paying the buyer’s agent is now optional. You decide if and how much — we handle the paperwork either way.</small></td><td class=\"val yes\">✓</td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">What your home is worth — in writing, signed by the broker<small>A formal Broker Price Opinion with nearby comparable sales — from a licensed broker, not an algorithm.</small></td><td class=\"val yes\">✓</td><td class=\"val col-pro yes\">✓</td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Pricing strategy session before you list<small>Where to price, the lowest offer you’d take, and when you’d adjust — decided with your broker before day one.</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro\"><span class=\"dash\">—</span></td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Ongoing pricing guidance while you’re on the market<small>If showings slow down, we tell you why and what to change — before your listing goes stale.</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro\"><span class=\"dash\">—</span></td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Support channel</td><td class=\"val\">Email &amp; portal</td><td class=\"val col-pro\">Priority email &amp; phone</td><td class=\"val\">Direct broker line</td></tr><tr><td class=\"feat\">Offer review &amp; negotiation guidance<small>Broker reviews terms, flags issues, advises on counter</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro\"><span class=\"dash\">—</span></td><td class=\"val yes\">✓</td></tr><tr><td class=\"feat\">Contract &amp; closing guidance<small>Timeline and deadline tracking, inspection response, closing walk-through</small></td><td class=\"val\"><span class=\"dash\">—</span></td><td class=\"val col-pro\"><span class=\"dash\">—</span></td><td class=\"val yes\">✓</td></tr></tbody>\n\t</table>\n</div>",
+                        "_css_classes": "fx-matrix-block"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "e2227cc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>All plans provide full MLS exposure · $0 today · Cancel before you accept an offer and owe nothing</p>",
+                        "_css_classes": "fx-allmls"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "e863f5b",
+                    "elType": "widget",
+                    "widgetType": "button",
+                    "isInner": false,
+                    "settings": {
+                        "text": "Compare all plans & pricing →",
+                        "link": {
+                            "url": "/plans/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "align": "center",
+                        "_css_classes": "fx-button fx-button--ghost fx-more"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "c348c9d",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Licensing and FAQ",
+                "_element_id": "home-trust",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "e6a5500",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "0.9fr 1.1fr"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "32",
+                            "column": "48",
+                            "isLinked": false,
+                            "size": 32
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Trust grid",
+                        "css_classes": "fx-trust-grid",
+                        "grid_align_items": "start"
+                    },
+                    "elements": [
+                        {
+                            "id": "51f0792",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Licensing block (registry-driven in phase 4)",
+                                "css_classes": "fx-lic",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "fb38dcb",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Licensed & compliant",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "7d666f0",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Reviewed and submitted by a licensed Florida broker.",
+                                        "header_size": "h3",
+                                        "_css_classes": "fx-lic-title",
+                                        "title_color": "#FFFFFF",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=paper"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "d4caed6",
+                                    "elType": "widget",
+                                    "widgetType": "text-editor",
+                                    "isInner": false,
+                                    "settings": {
+                                        "editor": "<p>Every Fortify listing is prepared under active broker supervision and complies with MLS rules and Florida real estate law — not a VA, not an algorithm, not a form.</p>",
+                                        "_css_classes": "fx-lic-text"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "f13d32d",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "container_type": "grid",
+                                        "grid_columns_grid": {
+                                            "unit": "fr",
+                                            "size": 2
+                                        },
+                                        "grid_columns_grid_tablet": {
+                                            "unit": "fr",
+                                            "size": 2
+                                        },
+                                        "grid_rows_grid": {
+                                            "unit": "custom",
+                                            "size": "auto"
+                                        },
+                                        "grid_gaps": {
+                                            "unit": "px",
+                                            "row": "16",
+                                            "column": "16",
+                                            "isLinked": true,
+                                            "size": 16
+                                        },
+                                        "grid_auto_flow": "row",
+                                        "_title": "License facts",
+                                        "css_classes": "fx-lic-grid",
+                                        "grid_columns_grid_mobile": {
+                                            "unit": "fr",
+                                            "size": 1
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "f6074f9",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<small>Brokerage license</small><b>FL #CQ1074119</b><span>Verifiable at <a href=\"https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=2F584AC97289A0AF647A608799927DA4\" target=\"_blank\" rel=\"noopener noreferrer\">MyFloridaLicense.com</a></span>",
+                                                "_css_classes": "fx-lic-item"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "09bf5fc",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<small>Licensed states</small><b>FL · AZ · TN</b><span>Serving Florida MLS markets today</span>",
+                                                "_css_classes": "fx-lic-item"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "94fa0dc",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<small>Every listing</small><b>Broker-reviewed</b><span>Before every submission</span>",
+                                                "_css_classes": "fx-lic-item"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "0e94fd6",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<small>Listing agreement</small><b>Read it first</b><span>Sample available before you commit</span>",
+                                                "_css_classes": "fx-lic-item"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "98d11b0",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "FAQ",
+                                "css_classes": "fx-faq",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "8240ef6",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Questions sellers ask",
+                                        "header_size": "div",
+                                        "_css_classes": "fx-eyebrow"
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "c33320f",
+                                    "elType": "widget",
+                                    "widgetType": "heading",
+                                    "isInner": false,
+                                    "settings": {
+                                        "title": "Before you decide",
+                                        "header_size": "h2",
+                                        "_css_classes": "fx-faq-title",
+                                        "title_color": "#1E1B4B",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary"
+                                        }
+                                    },
+                                    "elements": []
+                                },
+                                {
+                                    "id": "886c0ac",
+                                    "elType": "widget",
+                                    "widgetType": "accordion",
+                                    "isInner": false,
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "_id": "1535ed4",
+                                                "tab_title": "Do I pay anything today?",
+                                                "tab_content": "<p>No. It’s $0 today. You pay one flat fee out of your sale proceeds at closing — and only if your home sells. Cancel before you accept an offer and you owe nothing; if your listing term ends without a sale, you owe nothing either.</p>"
+                                            },
+                                            {
+                                                "_id": "645a6c0",
+                                                "tab_title": "Do I have to commit before seeing my preview?",
+                                                "tab_content": "<p>No. Entering your address just starts a free, broker-reviewed preview. You choose a plan only after you’ve seen how your home is positioned — nothing goes live until you approve.</p>"
+                                            },
+                                            {
+                                                "_id": "f52aecc",
+                                                "tab_title": "Do I still have to pay the buyer’s agent?",
+                                                "tab_content": "<p>No — it’s optional. Since the 2024 industry rule changes, sellers decide whether to offer the buyer’s agent anything, and how much. Many sellers still choose to, to attract more showings, but it’s entirely your call. Whatever you decide, Fortify handles the paperwork correctly.</p>"
+                                            },
+                                            {
+                                                "_id": "6adbfff",
+                                                "tab_title": "Is Fortify a licensed brokerage?",
+                                                "tab_content": "<p>Yes. Fortify Listing Services LLC is a licensed Florida brokerage (FL #CQ1074119), with active licenses in Florida, Arizona and Tennessee. Real broker oversight on every listing — verifiable at <a href=\"https://www.myfloridalicense.com/portalsearches/VerifyLicensee/LicenseDetail?ID=2F584AC97289A0AF647A608799927DA4\" target=\"_blank\" rel=\"noopener noreferrer\">MyFloridaLicense.com</a>.</p>"
+                                            },
+                                            {
+                                                "_id": "db9a976",
+                                                "tab_title": "How is this different from FSBO or basic flat fee?",
+                                                "tab_content": "<p>FSBO and many basic flat-fee MLS services can reduce listing costs, but sellers often handle more of the pricing, presentation, showing, offer and closing work themselves. Fortify combines professional listing exposure with broker review and optional support levels, so sellers can choose how much help they want.</p>"
+                                            },
+                                            {
+                                                "_id": "6c1c783",
+                                                "tab_title": "What happens after I choose a plan?",
+                                                "tab_content": "<p>You approve your listing, sign a simple listing agreement (about 60 seconds — it’s called a “limited-service agreement,” and it’s what lets us charge a flat fee instead of a commission), and your home goes live on the MLS, typically within 24 hours after approval. You can upgrade your support level anytime, free.</p>"
+                                            }
+                                        ],
+                                        "selected_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "selected_active_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "icon_align": "right",
+                                        "title_html_tag": "h3",
+                                        "title_color": "#1E1B4B",
+                                        "tab_active_color": "#1E1B4B",
+                                        "icon_color": "#4F46E5",
+                                        "icon_active_color": "#4F46E5",
+                                        "__globals__": {
+                                            "title_color": "globals/colors?id=secondary",
+                                            "tab_active_color": "globals/colors?id=secondary",
+                                            "icon_color": "globals/colors?id=primary",
+                                            "icon_active_color": "globals/colors?id=primary"
+                                        },
+                                        "_css_classes": "fx-accordion"
+                                    },
+                                    "elements": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "82cd151",
+                    "elType": "widget",
+                    "widgetType": "button",
+                    "isInner": false,
+                    "settings": {
+                        "text": "Read all FAQs →",
+                        "link": {
+                            "url": "/faqs/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "align": "center",
+                        "_css_classes": "fx-button fx-button--ghost fx-more"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "1f63744",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Google review",
+                "_element_id": "home-review",
+                "css_classes": "fx-section fx-sec-lav fx-review",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "flex_align_items": "center",
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "e2ea7b9",
+                    "elType": "widget",
+                    "widgetType": "html",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "Review label and stars",
+                        "html": "<div class=\"fx-gr-eyebrow\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path fill=\"#4285F4\" d=\"M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z\"/><path fill=\"#34A853\" d=\"M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z\"/><path fill=\"#FBBC05\" d=\"M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34A21.99 21.99 0 0 0 2 24c0 3.55.85 6.91 2.34 9.88l7.35-5.7z\"/><path fill=\"#EA4335\" d=\"M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z\"/></svg><span class=\"fx-gr-label\">Verified Google review</span><span class=\"fx-stars\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 7.1-1.01z\"/></svg><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 7.1-1.01z\"/></svg><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 7.1-1.01z\"/></svg><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 7.1-1.01z\"/></svg><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 7.1-1.01z\"/></svg></span></div>",
+                        "_css_classes": ""
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "a207965",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<blockquote>“Fortify was simple and straightforward to work with. We started with one plan and later added more support, which ended up being a good fit for us. We liked the flexibility, the communication in the portal, and being able to save on commission while still having help when we needed it. We’d recommend them.”</blockquote>",
+                        "_css_classes": "fx-gr-quote"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "66736dd",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p><b>Kevin Knox</b> · Bradenton, FL</p>",
+                        "_css_classes": "fx-gr-by"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "9cdf1ee",
+                    "elType": "widget",
+                    "widgetType": "html",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "View on Google link",
+                        "html": "<a class=\"fx-gr-link\" href=\"https://www.google.com/maps/contrib/114975901484233350025/reviews?hl=en\" target=\"_blank\" rel=\"noopener noreferrer\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 12l3 3 5-6\"/></svg> View on Google</a>",
+                        "_css_classes": ""
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "de6feb4",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Final call to action",
+                "_element_id": "home-cta",
+                "css_classes": "fx-section fx-final",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "88",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "flex_align_items": "center",
+                "background_background": "gradient",
+                "background_color": "#272350",
+                "background_color_b": "#15132F",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 160
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=night",
+                    "background_color_b": "globals/colors?id=ink2"
+                }
+            },
+            "elements": [
+                {
+                    "id": "4c3f5c1",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Start with your address.<br>Decide after you see the path.",
+                        "header_size": "h2",
+                        "_css_classes": "fx-final-title",
+                        "title_color": "#FFFFFF",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=paper"
+                        },
+                        "align": "center"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "5e99e04",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Free broker price opinion + broker-reviewed listing preview, delivered in writing, ready in a few hours — prepared by a licensed Florida broker, before you choose your Fortify plan.</p>",
+                        "_css_classes": "fx-final-lead"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "7488cc4",
+                    "elType": "widget",
+                    "widgetType": "fortify-address-field",
+                    "isInner": false,
+                    "settings": {
+                        "_element_id": "final-start",
+                        "placeholder": "Enter your address or ZIP",
+                        "button_text": "Start my listing preview",
+                        "action": "/preview/",
+                        "variant": "dark",
+                        "align": "center"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "fbd83b7",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p class=\"fx-trust\"><span><span class=\"fx-dot fx-dot--bright\"></span> Licensed FL broker</span><span><span class=\"fx-dot fx-dot--bright\"></span> $0 today · $0 if it doesn't sell</span><span><span class=\"fx-dot fx-dot--bright\"></span> $0 if you cancel</span></p>",
+                        "_css_classes": "fx-final-trust"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "0ce3442",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>An opinion of value, not an appraisal · Derived from public-record and MLS data · Not intended to solicit property currently listed with another broker.</p>",
+                        "_css_classes": "fx-final-fine"
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

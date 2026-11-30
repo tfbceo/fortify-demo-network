@@ -1,0 +1,25 @@
+{
+    "show_on_front": "page",
+    "page_on_front": "home",
+    "sitelet_home_page": "office",
+    "media": {
+        "22": {
+            "file": "Fortify-Blue-Icon.jpg",
+            "title": "Fortify Blue Icon",
+            "alt": "",
+            "sitelet_media": "1"
+        },
+        "21": {
+            "file": "Fortify-Listings-Logo-jpg.jpg",
+            "title": "Fortify Listings Logo jpg",
+            "alt": "",
+            "sitelet_media": "1"
+        }
+    },
+    "versions": {
+        "wordpress": "7.1.5",
+        "elementor": "4.4.2",
+        "elementor_pro": "4.4.0",
+        "sitelets": "1.1.11"
+    }
+}

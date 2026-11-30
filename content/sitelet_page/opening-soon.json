@@ -1,0 +1,689 @@
+{
+    "build_key": "office-opening-soon",
+    "post": {
+        "post_type": "sitelet_page",
+        "post_name": "opening-soon",
+        "post_title": "Opening Soon",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.2",
+        "_fortify_build_key": "office-opening-soon",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "e903517",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Opening soon (registry title)",
+                "_element_id": "opening-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "6cad2df",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Opening soon",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow",
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "5d97c13",
+                    "elType": "widget",
+                    "widgetType": "fortify-office-info",
+                    "isInner": false,
+                    "settings": {
+                        "field": "name",
+                        "before": "Fortify Listings is coming to ",
+                        "tag": "h1",
+                        "fallback": "Fortify Listings is coming to your area",
+                        "preview_office": "phoenix",
+                        "_css_classes": "fx-page-title",
+                        "_margin": {
+                            "unit": "px",
+                            "top": "14",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "section_info_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "2daae20",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Flat fee MLS listings with a local broker. Tell us about your home and we will let you know when the office opens.</p>",
+                        "_css_classes": "fx-page-sub",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "5928e79",
+                    "elType": "widget",
+                    "widgetType": "fortify-office-info",
+                    "isInner": false,
+                    "settings": {
+                        "field": "counties",
+                        "before": "Counties this office will serve: ",
+                        "preview_office": "phoenix",
+                        "_css_classes": "fx-office-counties",
+                        "section_info_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "8602172",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p class=\"fo-sample-tag\">Sample page — demo</p>",
+                        "_css_classes": "fx-demo-tag",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "f2d9144",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Interest form",
+                "_element_id": "start",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "39b39bf",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Register your interest",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow",
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "d63cff7",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Be first to know when we open",
+                        "header_size": "h2",
+                        "_css_classes": "fx-h2m",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "20",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "a2cc6a4",
+                    "elType": "widget",
+                    "widgetType": "form",
+                    "isInner": false,
+                    "settings": {
+                        "_title": "Interest form (demo inbox)",
+                        "form_name": "Opening soon interest",
+                        "form_fields": [
+                            {
+                                "_id": "6d67b43",
+                                "custom_id": "name",
+                                "field_type": "text",
+                                "field_label": "Name",
+                                "placeholder": "",
+                                "required": "true",
+                                "width": "50"
+                            },
+                            {
+                                "_id": "0474aa6",
+                                "custom_id": "email",
+                                "field_type": "email",
+                                "field_label": "Email",
+                                "placeholder": "",
+                                "required": "true",
+                                "width": "50"
+                            },
+                            {
+                                "_id": "dd35a5c",
+                                "custom_id": "phone",
+                                "field_type": "tel",
+                                "field_label": "Phone (optional)",
+                                "placeholder": "",
+                                "required": "",
+                                "width": "50"
+                            },
+                            {
+                                "_id": "d618ea9",
+                                "custom_id": "address",
+                                "field_type": "text",
+                                "field_label": "Property address or ZIP",
+                                "placeholder": "",
+                                "required": "true",
+                                "width": "50"
+                            },
+                            {
+                                "_id": "30d2cf0",
+                                "custom_id": "timeframe",
+                                "field_type": "select",
+                                "field_label": "When are you thinking of selling?",
+                                "placeholder": "",
+                                "required": "",
+                                "width": "100",
+                                "field_options": "Within 3 months\n3–6 months\n6+ months\nJust exploring"
+                            },
+                            {
+                                "_id": "d87e7db",
+                                "custom_id": "consent",
+                                "field_type": "acceptance",
+                                "field_label": "",
+                                "placeholder": "",
+                                "required": "true",
+                                "width": "100",
+                                "acceptance_text": "Contact me about the office opening. (Demo form: entries go to a demo inbox, not to Fortify.)"
+                            },
+                            {
+                                "_id": "f7a4f8a",
+                                "custom_id": "office",
+                                "field_type": "hidden",
+                                "field_label": "Office",
+                                "placeholder": "",
+                                "required": "",
+                                "width": "100",
+                                "field_value": "set by the server"
+                            }
+                        ],
+                        "button_text": "Let me know when it opens",
+                        "button_size": "md",
+                        "submit_actions": [
+                            "save-to-database",
+                            "email"
+                        ],
+                        "email_to": "opening-soon-demo-leads@example.com",
+                        "email_subject": "[DEMO] Opening soon interest",
+                        "email_content": "[all-fields]",
+                        "email_from_name": "Fortify demo network",
+                        "email_reply_to": "email",
+                        "custom_messages": "yes",
+                        "success_message": "Thanks. We will let you know when this office opens. (Demo: this entry went to a demo inbox.)",
+                        "_css_classes": "fx-interest-form",
+                        "section_form_fields_multisite_sitelet_permissions": "yes",
+                        "section_buttons_multisite_sitelet_permissions": "yes",
+                        "section_integration_multisite_sitelet_permissions": "yes",
+                        "section_submissions_multisite_sitelet_permissions": "yes",
+                        "section_email_multisite_sitelet_permissions": "yes",
+                        "section_email_2_multisite_sitelet_permissions": "yes",
+                        "section_redirect_multisite_sitelet_permissions": "yes",
+                        "section_webhook_multisite_sitelet_permissions": "yes",
+                        "section_mailchimp_multisite_sitelet_permissions": "yes",
+                        "section_drip_multisite_sitelet_permissions": "yes",
+                        "section_activecampaign_multisite_sitelet_permissions": "yes",
+                        "section_getresponse_multisite_sitelet_permissions": "yes",
+                        "section_convertkit_multisite_sitelet_permissions": "yes",
+                        "section_mailerlite_multisite_sitelet_permissions": "yes",
+                        "section_slack_multisite_sitelet_permissions": "yes",
+                        "section_discord_multisite_sitelet_permissions": "yes",
+                        "section_popup_multisite_sitelet_permissions": "yes",
+                        "section_steps_settings_multisite_sitelet_permissions": "yes",
+                        "section_form_options_multisite_sitelet_permissions": "yes",
+                        "section_form_style_multisite_sitelet_permissions": "yes",
+                        "section_field_style_multisite_sitelet_permissions": "yes",
+                        "section_button_style_multisite_sitelet_permissions": "yes",
+                        "section_messages_style_multisite_sitelet_permissions": "yes",
+                        "section_steps_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "c042e52",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p class=\"fo-sample-tag\">Demo form — entries go to a demo inbox, not to Fortify</p>",
+                        "_css_classes": "fx-demo-tag",
+                        "section_editor_multisite_sitelet_permissions": "yes",
+                        "section_style_multisite_sitelet_permissions": "yes",
+                        "section_drop_cap_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "fd0d054",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Learn more",
+                "_element_id": "opening-more",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "32",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "section_layout_container_multisite_sitelet_permissions": "yes",
+                "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                "section_background_multisite_sitelet_permissions": "yes",
+                "section_background_overlay_multisite_sitelet_permissions": "yes",
+                "section_border_multisite_sitelet_permissions": "yes",
+                "section_shape_divider_multisite_sitelet_permissions": "yes",
+                "section_layout_multisite_sitelet_permissions": "yes",
+                "section_effects_multisite_sitelet_permissions": "yes",
+                "_section_transform_multisite_sitelet_permissions": "yes",
+                "_section_responsive_multisite_sitelet_permissions": "yes",
+                "_section_attributes_multisite_sitelet_permissions": "yes",
+                "section_custom_css_multisite_sitelet_permissions": "yes"
+            },
+            "elements": [
+                {
+                    "id": "faaf2c8",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "While you wait",
+                        "header_size": "h2",
+                        "_css_classes": "fx-h2m",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "24",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "section_title_multisite_sitelet_permissions": "yes",
+                        "section_title_style_multisite_sitelet_permissions": "yes",
+                        "_section_style_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_background_multisite_sitelet_permissions": "yes",
+                        "_section_border_multisite_sitelet_permissions": "yes",
+                        "_section_masking_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "62a937a",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "12",
+                            "column": "12",
+                            "isLinked": true,
+                            "size": 12
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_title": "Links",
+                        "flex_direction": "row",
+                        "flex_wrap": "wrap",
+                        "section_layout_container_multisite_sitelet_permissions": "yes",
+                        "section_layout_additional_options_multisite_sitelet_permissions": "yes",
+                        "section_background_multisite_sitelet_permissions": "yes",
+                        "section_background_overlay_multisite_sitelet_permissions": "yes",
+                        "section_border_multisite_sitelet_permissions": "yes",
+                        "section_shape_divider_multisite_sitelet_permissions": "yes",
+                        "section_layout_multisite_sitelet_permissions": "yes",
+                        "section_effects_multisite_sitelet_permissions": "yes",
+                        "_section_transform_multisite_sitelet_permissions": "yes",
+                        "_section_responsive_multisite_sitelet_permissions": "yes",
+                        "_section_attributes_multisite_sitelet_permissions": "yes",
+                        "section_custom_css_multisite_sitelet_permissions": "yes"
+                    },
+                    "elements": [
+                        {
+                            "id": "8bd0174",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "How it works",
+                                "link": {
+                                    "url": "/how-it-works/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--indigo",
+                                "section_button_multisite_sitelet_permissions": "yes",
+                                "section_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        },
+                        {
+                            "id": "928e6b6",
+                            "elType": "widget",
+                            "widgetType": "button",
+                            "isInner": false,
+                            "settings": {
+                                "text": "See plans",
+                                "link": {
+                                    "url": "/plans/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "align": "left",
+                                "_css_classes": "fx-button fx-button--ghost",
+                                "section_button_multisite_sitelet_permissions": "yes",
+                                "section_style_multisite_sitelet_permissions": "yes",
+                                "_section_style_multisite_sitelet_permissions": "yes",
+                                "section_effects_multisite_sitelet_permissions": "yes",
+                                "_section_transform_multisite_sitelet_permissions": "yes",
+                                "_section_background_multisite_sitelet_permissions": "yes",
+                                "_section_border_multisite_sitelet_permissions": "yes",
+                                "_section_masking_multisite_sitelet_permissions": "yes",
+                                "_section_responsive_multisite_sitelet_permissions": "yes",
+                                "_section_attributes_multisite_sitelet_permissions": "yes",
+                                "section_custom_css_multisite_sitelet_permissions": "yes"
+                            },
+                            "elements": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "65be9f4",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Template notes (Admin only: removed from office sites)",
+                "_element_id": "opening-admin-notes",
+                "css_classes": "fx-admin-note",
+                "flex_direction": "column",
+                "_advanced_sitelet_hide": "admin",
+                "margin": {
+                    "unit": "px",
+                    "top": "24",
+                    "right": "24",
+                    "bottom": "24",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "72aa571",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p><b>Template notes (corporate editors only).</b> Coming-soon offices show this page as their home; live offices redirect /opening-soon/ to their home (fortify-offices Opening_Soon). Flip the office status in the registry to switch.</p><p>From the registry: office name and counties. Everything else is corporate and locked.</p><p>The interest form saves to Submissions on the office site and emails the demo inbox opening-soon-demo-leads@example.com. Its hidden Office field is set on the server.</p>",
+                        "_css_classes": ""
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

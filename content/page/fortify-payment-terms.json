@@ -1,0 +1,180 @@
+{
+    "build_key": "page-fortify-payment-terms",
+    "post": {
+        "post_type": "page",
+        "post_name": "fortify-payment-terms",
+        "post_title": "Statement of Charges & Payment Terms",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-fortify-payment-terms",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "b6b1d35",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "legal-payment-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "3c773d2",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Legal",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "97baed1",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Statement of Charges &amp; Payment Terms",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "14aaad5",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>How Fortify’s service fees, payment timing, and cancellation terms work.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "5120773",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Effective Date: April 1, 2026</p>",
+                        "_css_classes": "fx-page-updated"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "8b4bf0f",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Legal text",
+                "_element_id": "legal-payment-body",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "1c87d7a",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<div class=\"callout\"><p>This document is provided for informational purposes. Actual fees and obligations are governed by the executed listing agreement between the seller and Fortify Listing Services LLC.</p></div><h2>1. Service Fees</h2><p>Fortify Listing Services offers listing services through various service plans. The applicable service plan and pricing will be disclosed prior to entering into a listing agreement. Service fees may include:</p><ul><li>Listing service fees</li><li>Optional service add-ons</li><li>Transaction coordination services</li><li>Buyer representation services</li><li>Administrative or processing fees</li></ul><p>The specific services included depend on the selected plan.</p><h2>2. Payment Timing</h2><p>Unless otherwise stated in the listing agreement, primary service fees are typically payable at closing of the property sale. These fees are normally paid through the settlement agent from the seller’s proceeds at closing.</p><h2>3. Optional Services</h2><p>Optional services selected by the seller may require payment at the time of ordering or at closing, depending on the service. Examples may include:</p><ul><li>Professional photography</li><li>Yard signage</li><li>Marketing upgrades</li><li>Contract negotiation support</li></ul><h2>4. Payment Authorization</h2><p>Users of the Fortify platform may be asked to provide a valid payment method to authorize certain charges permitted under the listing agreement. Providing payment information authorizes Fortify to charge applicable fees consistent with the terms of the listing agreement.</p><h2>5. Cancellation and Early Termination</h2><p>If a listing agreement is cancelled, withdrawn, or terminated prior to expiration, certain fees may apply. These may include:</p><ul><li>Administrative processing fees</li><li>Reimbursement for services already performed</li><li>Agreed cancellation fees as outlined in the listing agreement</li></ul><p>As of the effective date of these terms, all cancellation fees are fixed at <strong>$149.00</strong>. Applicable cancellation terms will be specified in the executed listing agreement.</p><h2>6. Seller Withdrawal or Off-Platform Sale</h2><p>If a seller withdraws the property from the market or sells the property outside of the listing agreement during the listing term, fees may apply as specified in the listing agreement.</p><h2>7. MLS Compliance</h2><p>Listings submitted through Fortify must comply with applicable MLS rules and brokerage policies. Failure to comply may result in listing suspension or additional administrative requirements.</p><h2>8. Changes to Fees</h2><p>Fortify reserves the right to update service pricing and fee structures. Any such changes will apply only to new listing agreements and will not retroactively affect executed agreements.</p><h2>9. Contact</h2><div class=\"callout\"><p><strong>Fortify Listing Services LLC</strong><br>Sarasota, FL<br><a href=\"mailto:support@fortifylistings.com\">support@fortifylistings.com</a></p></div>",
+                        "_css_classes": "fx-legal"
+                    },
+                    "elements": []
+                }
+            ]
+        }
+    ]
+}

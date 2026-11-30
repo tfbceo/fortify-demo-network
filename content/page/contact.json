@@ -1,0 +1,660 @@
+{
+    "build_key": "page-contact",
+    "post": {
+        "post_type": "page",
+        "post_name": "contact",
+        "post_title": "Contact",
+        "post_status": "publish",
+        "post_parent": "",
+        "menu_order": 0
+    },
+    "meta": {
+        "_elementor_edit_mode": "builder",
+        "_elementor_page_settings": {
+            "hide_title": "yes"
+        },
+        "_elementor_pro_version": "4.4.0",
+        "_elementor_template_type": "wp-page",
+        "_elementor_version": "4.4.1",
+        "_fortify_build_key": "page-contact",
+        "_wp_page_template": "elementor_header_footer"
+    },
+    "elementor": [
+        {
+            "id": "b332511",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Page hero",
+                "_element_id": "contact-hero",
+                "css_classes": "fx-section fx-page-hero",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "48",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#F6F4FD",
+                "background_color_b": "#ECEAFB",
+                "background_gradient_angle": {
+                    "unit": "deg",
+                    "size": 180
+                },
+                "__globals__": {
+                    "background_color": "globals/colors?id=lav1",
+                    "background_color_b": "globals/colors?id=lav2"
+                },
+                "padding_mobile_extra": {
+                    "unit": "px",
+                    "top": "48",
+                    "right": "24",
+                    "bottom": "32",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "4c5b135",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "Contact",
+                        "header_size": "div",
+                        "_css_classes": "fx-eyebrow"
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "100f1a3",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "isInner": false,
+                    "settings": {
+                        "title": "We’re here when you need us.",
+                        "header_size": "h1",
+                        "_css_classes": "fx-page-title",
+                        "title_color": "#1E1B4B",
+                        "__globals__": {
+                            "title_color": "globals/colors?id=secondary"
+                        }
+                    },
+                    "elements": []
+                },
+                {
+                    "id": "388fdbc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "isInner": false,
+                    "settings": {
+                        "editor": "<p>Questions about your listing, your preview, or how Fortify works? Reach out through any of the channels below and a licensed broker or support team member will get back to you.</p>",
+                        "_css_classes": "fx-page-sub"
+                    },
+                    "elements": []
+                }
+            ]
+        },
+        {
+            "id": "45b1fec",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+                "content_width": "boxed",
+                "flex_gap": {
+                    "unit": "px",
+                    "row": "0",
+                    "column": "0",
+                    "isLinked": true,
+                    "size": 0
+                },
+                "_title": "Contact channels",
+                "_element_id": "contact-body",
+                "css_classes": "fx-section",
+                "html_tag": "section",
+                "flex_direction": "column",
+                "padding": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "88",
+                    "left": "24",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "24",
+                    "bottom": "64",
+                    "left": "24",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "c6522e0",
+                    "elType": "container",
+                    "isInner": true,
+                    "settings": {
+                        "content_width": "full",
+                        "flex_gap": {
+                            "unit": "px",
+                            "row": "0",
+                            "column": "0",
+                            "isLinked": true,
+                            "size": 0
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "container_type": "grid",
+                        "grid_columns_grid": {
+                            "unit": "custom",
+                            "size": "minmax(0,1.25fr) minmax(0,1fr)"
+                        },
+                        "grid_columns_grid_tablet": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_rows_grid": {
+                            "unit": "custom",
+                            "size": "auto"
+                        },
+                        "grid_gaps": {
+                            "unit": "px",
+                            "row": "40",
+                            "column": "40",
+                            "isLinked": true,
+                            "size": 40
+                        },
+                        "grid_auto_flow": "row",
+                        "_title": "Contact grid",
+                        "css_classes": "",
+                        "grid_columns_grid_mobile_extra": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_columns_grid_mobile": {
+                            "unit": "fr",
+                            "size": 1
+                        },
+                        "grid_align_items": "start",
+                        "grid_gaps_tablet": {
+                            "unit": "px",
+                            "row": "32",
+                            "column": "32",
+                            "isLinked": true,
+                            "size": 32
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "a793584",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "18",
+                                    "column": "18",
+                                    "isLinked": true,
+                                    "size": 18
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Channels",
+                                "css_classes": "",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "4195972",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Channel: Email Support",
+                                        "css_classes": "fx-channel",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "68cf421",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Fastest response",
+                                                "header_size": "div",
+                                                "_css_classes": "fx-channel-badge"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "c8d4dfd",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Email Support",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "96961f1",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>For listing questions, account help, or anything else — email is the best way to reach us. We typically respond within one business day.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "95f1fed",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p><a href=\"mailto:support@fortifylistings.com\">support@fortifylistings.com</a></p>",
+                                                "_css_classes": "fx-channel-link"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "12b337c",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Channel: Call or Text",
+                                        "css_classes": "fx-channel",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "b4b32ad",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Phone",
+                                                "header_size": "div",
+                                                "_css_classes": "fx-channel-badge"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "93f89dc",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Call or Text",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "8bc7764",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Prefer to talk? Call or text our listing support line. Available Monday–Friday, 9am–5pm ET.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "d449195",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p><a href=\"tel:4077774657\">(407) 777-4-MLS</a></p>",
+                                                "_css_classes": "fx-channel-link"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "52465c9",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Mon–Fri · 9am–5pm ET</p>",
+                                                "_css_classes": "fx-hours"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "83298ee",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Channel: Help Center",
+                                        "css_classes": "fx-channel",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "1ffb7f9",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Self-service",
+                                                "header_size": "div",
+                                                "_css_classes": "fx-channel-badge"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "1bd89c4",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Help Center",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "143d213",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Find answers to common questions about the listing process, MLS rules, plans, and more — available any time.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "6d392a2",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p><a href=\"https://help.fortifylistings.com\">Visit help.fortifylistings.com</a></p>",
+                                                "_css_classes": "fx-channel-link"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "id": "c706e68",
+                            "elType": "container",
+                            "isInner": true,
+                            "settings": {
+                                "content_width": "full",
+                                "flex_gap": {
+                                    "unit": "px",
+                                    "row": "0",
+                                    "column": "0",
+                                    "isLinked": true,
+                                    "size": 0
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_title": "Start and brokerage",
+                                "css_classes": "",
+                                "flex_direction": "column"
+                            },
+                            "elements": [
+                                {
+                                    "id": "2b0891f",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Start box",
+                                        "css_classes": "fx-start-box",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "c8cb31d",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Ready to see your free listing preview?",
+                                                "header_size": "h2",
+                                                "_css_classes": "",
+                                                "title_color": "#FFFFFF",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=paper"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "143bf65",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Enter your address and a licensed Florida broker will prepare your personalized MLS listing preview — no signup, no commitment, $0 today.</p>",
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "a286ce2",
+                                            "elType": "widget",
+                                            "widgetType": "button",
+                                            "isInner": false,
+                                            "settings": {
+                                                "text": "See my free listing preview",
+                                                "link": {
+                                                    "url": "/#start",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "align": "left",
+                                                "_css_classes": "fx-button fx-button--indigo"
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "8f3f71f",
+                                            "elType": "widget",
+                                            "widgetType": "text-editor",
+                                            "isInner": false,
+                                            "settings": {
+                                                "editor": "<p>Pay only if you list · One flat fee at closing</p>",
+                                                "_css_classes": "fx-hours"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "99b6399",
+                                    "elType": "container",
+                                    "isInner": true,
+                                    "settings": {
+                                        "content_width": "full",
+                                        "flex_gap": {
+                                            "unit": "px",
+                                            "row": "0",
+                                            "column": "0",
+                                            "isLinked": true,
+                                            "size": 0
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "_title": "Brokerage information",
+                                        "css_classes": "fx-broker-info",
+                                        "flex_direction": "column"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "faefeeb",
+                                            "elType": "widget",
+                                            "widgetType": "heading",
+                                            "isInner": false,
+                                            "settings": {
+                                                "title": "Brokerage Information",
+                                                "header_size": "h3",
+                                                "_css_classes": "",
+                                                "title_color": "#1E1B4B",
+                                                "__globals__": {
+                                                    "title_color": "globals/colors?id=secondary"
+                                                }
+                                            },
+                                            "elements": []
+                                        },
+                                        {
+                                            "id": "e044293",
+                                            "elType": "widget",
+                                            "widgetType": "fortify-license-block",
+                                            "isInner": false,
+                                            "settings": {
+                                                "_css_classes": "fx-lead"
+                                            },
+                                            "elements": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
