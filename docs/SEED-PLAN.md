@@ -29,8 +29,8 @@ golden-master demo network (ENVIRONMENTS.md envs 2 & 3; built on env 1). Apply i
 | 9 | Boca Raton–Delray Beach | boca-raton | FL | Miami MLS (sourced) | Palm Beach (south, by ZIP) | live |
 | 10 | West Palm Beach–Jupiter | west-palm-beach | FL | Miami MLS (sourced) | Palm Beach (north, by ZIP) | live |
 | 11 | Naples | naples | FL | SW Florida MLS / NABOR (⚠ lower confidence) | Collier | live |
-| 12 | Phoenix | phoenix | AZ | ARMLS (⚠ ASSUMED — confirm) | Maricopa | live |
-| 13 | Nashville | nashville | TN | Realtracs (⚠ ASSUMED — confirm) | Davidson, Williamson | live |
+| 12 | Phoenix | phoenix | AZ | ARMLS (⚠ ASSUMED — confirm) | Maricopa | coming soon (decision 2026-11-21) |
+| 13 | Nashville | nashville | TN | Realtracs (⚠ ASSUMED — confirm) | Davidson, Williamson | coming soon (decision 2026-11-21) |
 
 (Site 1 / blog ID 1 = Fortify corporate, not an office.)
 
