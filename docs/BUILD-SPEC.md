@@ -196,7 +196,7 @@ Decisions for Ralph:
 - Confirm the Elementor Pro plan covers a 13-site network, plus an activation for the online demo domain.
 - ~~Confirm EDD download IDs 1056 (free) and 1333 (pro, 25 sites) against the store.~~ Done 2026-11-19: the store's IDs are 1056 (free, 3 sites), 2821 (25), 2824 (99), 2829 (500); `1333` is retired. The local install is activated on 2821.
 - Confirm the license's activation limit covers the install URLs in use. There are three installs (local test, local demo, online demo). Check in the store whether local development URLs count toward the limit; the online demo certainly does.
-- Decide whether sitelet pages should point their canonical tag at corporate.
+- ~~Decide whether sitelet pages should point their canonical tag at corporate.~~ Decided 2026-11-30: each sitelet page's canonical is its own URL; corporate fallback pages keep pointing to the main-site original. In the next Sitelets release (plugin CLAUDE.md §8 #43).
 
 Sitelets plugin issues found in phase 5 (plugin repo CLAUDE.md §8, 2026-11-22):
 
@@ -213,6 +213,7 @@ To verify in the test environment:
 - How header, footer and kit changes reach existing sitelets after creation.
 - ~~Whether `wp site create` triggers the new-site sync.~~ Resolved 2026-11-21: yes.
 - ~~License activation against the store's current domain.~~ Resolved: the local install is activated against store.sitelets.com on product 2821 (valid, 25 sites).
+- **Task (logged 2026-11-30): full rebuild on the current release, before the online demo is set up.** Run the README's "Rebuild from a fresh LocalWP site" end to end on a new LocalWP site with the current Sitelets release and current Elementor / Elementor Pro, through `create-offices.php all` and `build-opening-soon.php`. The steps were last run end to end on Sitelets 1.1.4 (Elementor 4.4.1); the live network has only been upgraded in place since. Use a separate site name so fortify-demo is untouched, and delete it afterwards (it uses license slots). Record the versions in the README's "Current network" line and fix any step that no longer works.
 
 Rules for content:
 
