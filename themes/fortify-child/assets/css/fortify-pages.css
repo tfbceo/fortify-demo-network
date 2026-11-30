@@ -453,3 +453,12 @@
 .fx-nav-links .elementor-icon-list-item a { padding: 0 15px; }
 .fx-nav-links .elementor-icon-list-text { font-weight: 600; font-size: .95rem; color: var(--fx-ink); padding: 0 !important; }
 .fx-nav-links .elementor-icon-list-item a:hover .elementor-icon-list-text { color: var(--fx-indigo); }
+
+/* ---------- Opening Soon interest form ---------- */
+
+/* Space between the consent line and the submit button. */
+.fx-interest-form .elementor-field-type-submit { margin-top: var(--space-16); }
+/* Checkbox aligned with the first line of its text; wrapped lines stay under the text. */
+.fx-interest-form .elementor-field-type-acceptance .elementor-field-option { display: flex; align-items: flex-start; gap: var(--space-8); }
+.fx-interest-form .elementor-field-type-acceptance input[type="checkbox"] { flex: none; width: 16px; height: 16px; margin: .2em 0 0; }
+.fx-interest-form .elementor-field-type-acceptance label { margin: 0; line-height: 1.5; }

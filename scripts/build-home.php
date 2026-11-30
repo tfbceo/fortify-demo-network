@@ -518,7 +518,7 @@ $home = array(
 				'<span class="today">$0</span><span class="at">today<br>from <b class="fx-num">$3,995</b> at closing</span>',
 				array( 'Everything in Pro', 'Pricing strategy, before and during your listing', 'Professional photography & floor plan', 'Offer review & negotiation guidance', 'Contract guidance & closing guidance' ),
 				'Choose Elite', 'ghost' ),
-		), array( '_title' => 'Plan cards', 'css_classes' => 'fx-plans', 'grid_align_items' => 'start' ) ),
+		), array( '_title' => 'Plan cards', 'css_classes' => 'fx-plans', 'grid_align_items' => 'stretch' ) ),
 		fx_html( 'Feature comparison table', $matrix, 'fx-matrix-block' ),
 		fx_text( '<p>All plans provide full MLS exposure · $0 today · Cancel before you accept an offer and owe nothing</p>', 'fx-allmls' ),
 		fx_button( 'Compare all plans & pricing →', '/plans/', 'ghost', '', 'center', array( '_css_classes' => 'fx-button fx-button--ghost fx-more' ) ),

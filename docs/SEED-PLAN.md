@@ -34,9 +34,9 @@ golden-master demo network (ENVIRONMENTS.md envs 2 & 3; built on env 1). Apply i
 
 (Site 1 / blog ID 1 = Fortify corporate, not an office.)
 
-**Sample contact / compliance fields** (placeholders — replace before any public use):
+**Sample contact / compliance fields** (placeholders — replace before any public use; the phone is real):
 
-- **Phone:** `(555) 01X-0000` pattern, unique last digits per office (e.g. Tampa `(555) 012-0000`).
+- **Phone:** Fortify's real number, `(407) 777-4-MLS` (tap-to-call `tel:4077774657`, as in the live fortifylistings.com footer), for every office. Changed 2026-11-30 from `(555) 01X-0000` placeholders.
 - **Address:** `#### Example Ave, {City}, {ST} {zip}` — street name literally "Example", never a real address.
 - **Hours:** `Mon–Fri 9:00–5:00; Sat by appointment` (uniform demo default).
 - **Broker of record:** `Sample Broker (demo)` — do **not** use a real person's name.

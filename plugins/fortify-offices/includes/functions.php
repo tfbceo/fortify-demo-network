@@ -102,3 +102,26 @@ function fortify_offices_brokerage() {
 function fortify_offices_contact_url() {
 	return apply_filters( 'fortify_offices_contact_url', network_home_url( '/contact/' ) );
 }
+
+/**
+ * Dialable digits of a display phone number, vanity letters included, for
+ * tel: links: "(407) 777-4-MLS" gives "4077774657", the same link as the
+ * live fortifylistings.com footer.
+ */
+function fortify_phone_digits( $phone ) {
+	$keypad = array( 'ABC' => '2', 'DEF' => '3', 'GHI' => '4', 'JKL' => '5', 'MNO' => '6', 'PQRS' => '7', 'TUV' => '8', 'WXYZ' => '9' );
+	$out    = '';
+	foreach ( str_split( strtoupper( (string) $phone ) ) as $c ) {
+		if ( ctype_digit( $c ) || '+' === $c ) {
+			$out .= $c;
+			continue;
+		}
+		foreach ( $keypad as $letters => $digit ) {
+			if ( false !== strpos( $letters, $c ) ) {
+				$out .= $digit;
+				break;
+			}
+		}
+	}
+	return $out;
+}

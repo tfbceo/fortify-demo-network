@@ -131,7 +131,7 @@ class Office_Info extends Widget_Base {
 
 		switch ( $s['field'] ) {
 			case 'phone':
-				$value = $office['phone'] ? '<a href="tel:' . esc_attr( preg_replace( '/[^\d+]/', '', $office['phone'] ) ) . '">' . esc_html( $office['phone'] ) . '</a>' : '';
+				$value = $office['phone'] ? '<a href="tel:' . esc_attr( fortify_phone_digits( $office['phone'] ) ) . '">' . esc_html( $office['phone'] ) . '</a>' : '';
 				break;
 			case 'counties':
 				$value = esc_html( implode( ', ', $office['counties'] ) );

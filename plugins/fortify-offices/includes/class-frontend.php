@@ -54,7 +54,8 @@ class Frontend {
 			'@type'     => 'RealEstateAgent',
 			'name'      => trim( ( $b['name'] ? $b['name'] . ' — ' : '' ) . $o['name'] ),
 			'url'       => $o['url'],
-			'telephone' => $o['phone'],
+			// Dialable form with the country code (vanity letters converted): +14077774657.
+			'telephone' => ( 10 === strlen( fortify_phone_digits( $o['phone'] ) ) ? '+1' : '' ) . fortify_phone_digits( $o['phone'] ),
 			'address'   => array( '@type' => 'PostalAddress', 'streetAddress' => $o['address'], 'addressRegion' => $o['state'], 'addressCountry' => 'US' ),
 			'areaServed' => array_map( static function ( $c ) use ( $o ) {
 				return array( '@type' => 'AdministrativeArea', 'name' => $c . ', ' . $o['state_name'] );

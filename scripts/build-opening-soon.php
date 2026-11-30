@@ -141,12 +141,12 @@ $elements = array(
 	), array( 'padding' => fx_pad( 64, 24, 48, 24 ) ) ),
 
 	fx_section( 'opening-more', 'Learn more', '', array(
-		fx_heading( 'While you wait', 'h2', 'fx-h2m' ),
+		fx_heading( 'While you wait', 'h2', 'fx-h2m', array( '_margin' => fx_pad( 0, 0, 24, 0 ) ) ),
 		fx_con( array( '_title' => 'Links', 'flex_direction' => 'row', 'flex_wrap' => 'wrap', 'flex_gap' => fx_gap( 12 ) ), array(
 			fx_button( 'How it works', '/how-it-works/', 'indigo' ),
 			fx_button( 'See plans', '/plans/', 'ghost' ),
 		) ),
-	), array( 'padding' => fx_pad( 0, 24, 88, 24 ) ) ),
+	), array( 'padding' => fx_pad( 32, 24, 88, 24 ) ) ),
 );
 
 $elements = array_map( 'fx_os_lock_all', $elements );

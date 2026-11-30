@@ -23,7 +23,7 @@ class Admin {
 
 	public static function render( \WP_Post $post ) {
 		wp_nonce_field( 'fortify_office_save', 'fortify_office_nonce' );
-		echo '<p>' . esc_html__( 'The slug (below the title, or Quick Edit) is the office site path. Sample data in the demo: phones, addresses, brokers and license numbers are placeholders.', 'fortify-offices' ) . '</p>';
+		echo '<p>' . esc_html__( 'The slug (below the title, or Quick Edit) is the office site path. Sample data in the demo: addresses, brokers and license numbers are placeholders. The phone is Fortify’s real number.', 'fortify-offices' ) . '</p>';
 		echo '<table class="form-table" role="presentation">';
 		foreach ( Registry::FIELDS as $key => $label ) {
 			$value = get_post_meta( $post->ID, '_fo_' . $key, true );
