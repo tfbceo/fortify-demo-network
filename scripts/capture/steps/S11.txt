@@ -5,3 +5,6 @@ type 33602
 key Enter
 waitfor .fo-finder-list > *
 wait 2000
+# Clear the focus ring left on the field and button by the search.
+js (() => { document.activeElement && document.activeElement.blur(); return true; })()
+wait 600

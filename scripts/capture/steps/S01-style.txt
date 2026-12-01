@@ -1,0 +1,10 @@
+# Site 1, Office Home (post 121) in Elementor: select the hero headline (element 81dc436),
+# whose text is unlocked and style locked, with the Style tab open. Nothing is saved.
+waitfor preview|.elementor-element-81dc436
+wait 1500
+# Close the Structure panel if it is open, then select the headline as a click would.
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { $e.run('document/elements/select', { container: elementor.getContainer('81dc436') }); return true; })()
+wait 2500
+click .elementor-panel-navigation-tab[data-tab=style]
+wait 1500

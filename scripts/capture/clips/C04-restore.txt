@@ -1,0 +1,6 @@
+# After C04 (not recorded): Office Home's data has already been put back from the backup taken
+# before the clip; this publishes it to every office again through the same row action.
+user wpdemo
+goto http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page
+move #post-121 .row-title 300
+clicknav #post-121 .row-actions .publish_to_sitelets a

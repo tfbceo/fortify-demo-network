@@ -1,0 +1,56 @@
+# C04 Publish once (docs/SHOT-LIST.md), 30 s or less: change one plan price in the corporate editor,
+# publish the page, Publish to Sitelets from the Sitelet Pages list, then two offices show the new price.
+# CHANGES THE DEMO: Office Home's Essentials price $995 -> $895, published to every office.
+# Before: back up the database and Office Home's data. After: put the data back, run
+# C04-restore.txt (publishes it to the offices again), export (must show 0 changes).
+user wpdemo
+
+# Corporate editor, Office Home (site 1, post 121), scrolled to the plans (not recorded).
+goto http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor
+waitfor preview|.elementor-element-57370b0 b.fx-num
+js (async () => { for (let i = 0; i < 150; i++) { const l = document.getElementById('elementor-loading'); if (!l || l.offsetParent === null || getComputedStyle(l).display === 'none') return true; await new Promise(r => setTimeout(r, 200)); } return true; })()
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { document.getElementById('elementor-preview-iframe').contentDocument.getElementById('office-plans').scrollIntoView({block: 'center'}); return true; })()
+wait 1500
+rec on
+wait 700
+# Select the price with its edit handle (a click on the text would start inline editing).
+move preview|.elementor-element-57370b0 b.fx-num
+wait 300
+click preview|.elementor-element-57370b0 .elementor-editor-element-edit
+wait 700
+# In the panel's text editor, select "995" and type the new price.
+js (() => { const ed = tinymce.activeEditor; const t = ed.getBody().querySelector('b.fx-num').firstChild; const r = ed.getDoc().createRange(); r.setStart(t, 1); r.setEnd(t, 4); ed.focus(); ed.selection.setRng(r); return true; })()
+move tinymce|b.fx-num 600
+type 895
+js (() => { const ed = tinymce.activeEditor; ed.fire('keyup'); ed.fire('change'); ed.fire('input'); return true; })()
+wait 900
+click text=Publish
+# Wait until the save has finished before leaving the editor.
+js (async () => { for (let i = 0; i < 100; i++) { const d = elementor.documents.getCurrent().editor; if (!d.isChanged && !d.isSaving) return true; await new Promise(r => setTimeout(r, 200)); } throw new Error('save did not finish'); })()
+wait 800
+rec off
+
+# Sitelet Pages list: Publish to Sitelets on Office Home.
+goto http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page
+rec on
+wait 700
+move #post-121 .row-title
+wait 600
+clicknav #post-121 .row-actions .publish_to_sitelets a
+wait 1000
+rec off
+
+# Two offices, plans section, after the publish.
+goto http://fortify-demo.local/tampa/
+js (() => { document.getElementById('office-plans').scrollIntoView({block: 'center'}); return true; })()
+wait 600
+rec on
+wait 2500
+rec off
+goto http://fortify-demo.local/miami/
+js (() => { document.getElementById('office-plans').scrollIntoView({block: 'center'}); return true; })()
+wait 600
+rec on
+wait 2500
+rec off

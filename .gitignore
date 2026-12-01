@@ -5,3 +5,6 @@ Thumbs.db
 
 # Per-computer settings for scripts/wp
 local.env
+
+# Screenshots and clips (docs/SHOT-LIST.md); shared outside the repo
+captures/

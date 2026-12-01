@@ -1,9 +1,13 @@
-# Tampa, Local FAQ (post 4) in Elementor as tampa-editor: select the first answer
-# (element eb90215) and put the cursor in its text. Nothing is typed or saved.
-waitfor preview|.elementor-element-eb90215
-wait 3000
+# Tampa, Local FAQ (post 4) in Elementor as tampa-editor: select the first answer (b249234) and
+# add a short sample sentence at the end of it in the panel's text editor. Nothing is saved.
+waitfor preview|.elementor-element-b249234
+wait 2000
 js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
-js (() => { $e.run('document/elements/select', { container: elementor.getContainer('eb90215') }); return true; })()
-wait 3000
-click preview|.elementor-element-eb90215
-wait 3000
+js (() => { $e.run('document/elements/select', { container: elementor.getContainer('b249234') }); return true; })()
+wait 2000
+# Put the cursor at the end of the answer in the panel's visual editor (TinyMCE).
+js (() => { const ed = window.tinymce && tinymce.activeEditor; if (!ed) throw new Error('no text editor in the panel'); ed.focus(); ed.selection.select(ed.getBody(), true); ed.selection.collapse(false); return true; })()
+type " Most Tampa homes go under contract in about a month."
+# Elementor updates the preview on the editor's keyup/change events.
+js (() => { const ed = tinymce.activeEditor; ed.fire('keyup'); ed.fire('change'); ed.fire('input'); return true; })()
+wait 2000

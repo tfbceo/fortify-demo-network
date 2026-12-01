@@ -1,0 +1,5 @@
+# Not recorded: Publish to Sitelets on the Local FAQ Sitelet Page (site 1, post 125).
+user wpdemo
+goto http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page
+move #post-125 .row-title 300
+clicknav #post-125 .row-actions .publish_to_sitelets a

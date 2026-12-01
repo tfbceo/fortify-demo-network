@@ -10,6 +10,7 @@
 #   widths=1440,390  only these of 1440 (desktop), 820 (tablet), 390 (phone); default all three
 #   steps=<file>     run the steps in this file (path relative to the jobs file) after the
 #                    page loads and before the capture, for each width; see README.md
+#   crop=x,y,w,h     with "viewport": capture only this box, in CSS pixels from the top left
 # A selector of "viewport" captures what is on screen (1440 x 900, 820 x 1180 or 390 x 844);
 # otherwise the element's box (plus padding) is cropped from the full page.
 # Files: <name>-1desktop.png, <name>-2tablet.png, <name>-3phone.png.
@@ -119,6 +120,7 @@ try {
 	# Steps file: one per line; blank lines and # comments skipped.
 	#   waitfor <selector>   click <selector>   type <text>   key Enter|Tab|Escape
 	#   wait <ms>            js <expression>    (a promise is awaited)
+	# Put the text of "type" in double quotes to keep leading or trailing spaces.
 	function Invoke-Steps([string]$file) {
 		foreach ($raw in Get-Content $file) {
 			$l = $raw.Trim()
@@ -134,7 +136,10 @@ try {
 						Send-Cdp 'Input.dispatchMouseEvent' @{ type = $t; x = $p.x; y = $p.y; button = 'left'; clickCount = 1 } | Out-Null
 					}
 				}
-				'type' { Send-Cdp 'Input.insertText' @{ text = $rest } | Out-Null }
+				'type' {
+					$text = if ($rest -match '^"(.*)"$') { $Matches[1] } else { $rest }
+					Send-Cdp 'Input.insertText' @{ text = $text } | Out-Null
+				}
 				'key' { Send-Key $rest }
 				'wait' { Start-Sleep -Milliseconds ([int]$rest) }
 				'js' { Invoke-Js $rest | Out-Null }
@@ -190,7 +195,12 @@ try {
 				try { Invoke-Steps $steps } catch { Write-Output "FAILED $name $($v.label): $($_.Exception.Message)"; continue }
 			}
 			Start-Sleep -Milliseconds 800
-			if ($sel -eq 'viewport') {
+			if ($sel -eq 'viewport' -and $opt.crop) {
+				$c = @($opt.crop -split ',' | ForEach-Object { [double]$_ })
+				$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png'; clip = @{ x = $c[0]; y = $c[1]; width = $c[2]; height = $c[3]; scale = 1 } }
+				$rect = @{ w = $c[2]; h = $c[3]; sw = $c[2] }   # a crop is narrower than the page by design
+			}
+			elseif ($sel -eq 'viewport') {
 				$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png' }
 				$rect = @{ w = $v.w; h = $v.h; sw = $v.w }
 			}
