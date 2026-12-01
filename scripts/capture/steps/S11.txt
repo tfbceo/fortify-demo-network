@@ -1,0 +1,7 @@
+# Locations page: search Tampa's ZIP in the finder.
+waitfor .fo-finder input[name=q]
+click .fo-finder input[name=q]
+type 33602
+key Enter
+waitfor .fo-finder-list > *
+wait 2000

@@ -1,0 +1,6 @@
+# docs/SHOT-LIST.md stills, first review batch (S01, S08, S11, S12).
+# <name> <url> <css selector | viewport> [padding px] [option=value ...]; see shoot.ps1.
+S01-corporate-lock-toggles http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor viewport user=wpdemo widths=1440 steps=steps/S01.txt
+S08-office-edits-faq http://fortify-demo.local/tampa/wp-admin/post.php?post=4&action=elementor viewport user=tampa-editor widths=1440 steps=steps/S08.txt
+S11-location-finder http://fortify-demo.local/locations/ .fo-finder 32 widths=1440 steps=steps/S11.txt
+S12-office-home http://fortify-demo.local/tampa/ viewport widths=1440

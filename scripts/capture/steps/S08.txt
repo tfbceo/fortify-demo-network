@@ -1,0 +1,9 @@
+# Tampa, Local FAQ (post 4) in Elementor as tampa-editor: select the first answer
+# (element eb90215) and put the cursor in its text. Nothing is typed or saved.
+waitfor preview|.elementor-element-eb90215
+wait 3000
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { $e.run('document/elements/select', { container: elementor.getContainer('eb90215') }); return true; })()
+wait 3000
+click preview|.elementor-element-eb90215
+wait 3000

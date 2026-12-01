@@ -1,23 +1,47 @@
-# Screenshot page sections at exact viewport widths through Chrome's DevTools protocol.
+# Screenshot pages or page sections at exact viewport widths through Chrome's DevTools protocol.
 #
 #   powershell -File scripts\capture\shoot.ps1 -Jobs scripts\capture\jobs-spacing.txt -OutDir <folder>
 #
-# Jobs file: one section per line, "<name> <url> <css selector> [padding px]".
-# Each section is captured at desktop 1440, tablet 820 and phone 390 (mobile
-# emulation) as <name>-1desktop.png, <name>-2tablet.png and <name>-3phone.png,
-# cropped to the element's box (plus padding). See README.md in this folder for
-# why it works this way.
+# Jobs file: one capture per line,
+#   <name> <url> <css selector | viewport> [padding px] [option=value ...]
+# Options:
+#   user=<login>     sign in as this existing user first (a session made through
+#                    scripts/wp by session.php; no password involved, ended after the run)
+#   widths=1440,390  only these of 1440 (desktop), 820 (tablet), 390 (phone); default all three
+#   steps=<file>     run the steps in this file (path relative to the jobs file) after the
+#                    page loads and before the capture, for each width; see README.md
+# A selector of "viewport" captures what is on screen (1440 x 900, 820 x 1180 or 390 x 844);
+# otherwise the element's box (plus padding) is cropped from the full page.
+# Files: <name>-1desktop.png, <name>-2tablet.png, <name>-3phone.png.
+# -Scale sets the pixel density (default 2, so a 1440 px wide capture is 2880 px).
 param(
 	[Parameter(Mandatory = $true)][string]$Jobs,
 	[Parameter(Mandatory = $true)][string]$OutDir,
 	[int]$Port = 9333,
-	[string]$Chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
+	[ValidateRange(1, 3)][int]$Scale = 2,
+	[string]$Chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe',
+	[string]$Bash = 'C:\Program Files\Git\bin\bash.exe'
 )
 $ErrorActionPreference = 'Stop'
 if (-not (Test-Path $Chrome)) { throw "Chrome not found at $Chrome; pass -Chrome <path to chrome.exe or msedge.exe>." }
+$repo = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
+$jobsDir = Split-Path -Parent (Resolve-Path $Jobs).Path
 $profileDir = Join-Path $env:TEMP 'fortify-capture-profile'
 New-Item -ItemType Directory -Force $OutDir | Out-Null
 
+# scripts/wp is a bash script (Git Bash). Not "bash" from PATH: on Windows that can be WSL's.
+function Invoke-Wp([string[]]$wpArgs) {
+	if (-not (Test-Path $Bash)) { throw "Git Bash not found at $Bash; pass -Bash <path to Git's bash.exe>." }
+	Push-Location $repo
+	try {
+		$out = & $Bash 'scripts/wp' @wpArgs
+		if ($LASTEXITCODE -ne 0) { throw "scripts/wp $($wpArgs -join ' ') failed" }
+		return ($out -join "`n")
+	}
+	finally { Pop-Location }
+}
+
+$sessions = @{}   # login -> token, ended in finally
 $proc = Start-Process -FilePath $Chrome -PassThru -ArgumentList @(
 	'--headless=new', '--disable-gpu', '--hide-scrollbars', "--remote-debugging-port=$Port",
 	"--user-data-dir=$profileDir", '--no-first-run', '--no-default-browser-check', 'about:blank'
@@ -56,38 +80,130 @@ try {
 		}
 	}
 
+	function Invoke-Js([string]$expr) {
+		$r = Send-Cdp 'Runtime.evaluate' @{ expression = $expr; awaitPromise = $true; returnByValue = $true }
+		if ($r.exceptionDetails) { throw "script error: $($r.exceptionDetails.exception.description)" }
+		return $r.result.value
+	}
+
+	# A selector "preview|<css>" looks inside Elementor's editor preview iframe.
+	# Returns JS that finds the element and its centre in top-page coordinates.
+	function Get-FindJs([string]$sel) {
+		$inPreview = $sel.StartsWith('preview|')
+		$css = if ($inPreview) { $sel.Substring(8) } else { $sel }
+		$cssJs = $css | ConvertTo-Json -Compress
+		if ($inPreview) {
+			return "(() => { const f = document.getElementById('elementor-preview-iframe'); if (!f || !f.contentDocument) return null; const e = f.contentDocument.querySelector($cssJs); if (!e) return null; e.scrollIntoView({block: 'center'}); const o = f.getBoundingClientRect(), b = e.getBoundingClientRect(); return { x: o.left + b.left + b.width / 2, y: o.top + b.top + Math.min(b.height / 2, 20) }; })()"
+		}
+		return "(() => { const e = document.querySelector($cssJs); if (!e) return null; e.scrollIntoView({block: 'center'}); const b = e.getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + Math.min(b.height / 2, 20) }; })()"
+	}
+
+	function Wait-For([string]$sel, [int]$seconds = 60) {
+		$js = Get-FindJs $sel
+		for ($i = 0; $i -lt $seconds * 4; $i++) {
+			$pos = Invoke-Js $js
+			if ($pos) { return $pos }
+			Start-Sleep -Milliseconds 250
+		}
+		throw "timed out waiting for $sel"
+	}
+
+	function Send-Key([string]$key) {
+		$codes = @{ Enter = 13; Tab = 9; Escape = 27 }
+		if (-not $codes.ContainsKey($key)) { throw "unknown key $key (Enter, Tab, Escape)" }
+		$text = if ($key -eq 'Enter') { "`r" } else { '' }
+		Send-Cdp 'Input.dispatchKeyEvent' @{ type = 'keyDown'; key = $key; code = $key; windowsVirtualKeyCode = $codes[$key]; text = $text } | Out-Null
+		Send-Cdp 'Input.dispatchKeyEvent' @{ type = 'keyUp'; key = $key; code = $key; windowsVirtualKeyCode = $codes[$key] } | Out-Null
+	}
+
+	# Steps file: one per line; blank lines and # comments skipped.
+	#   waitfor <selector>   click <selector>   type <text>   key Enter|Tab|Escape
+	#   wait <ms>            js <expression>    (a promise is awaited)
+	function Invoke-Steps([string]$file) {
+		foreach ($raw in Get-Content $file) {
+			$l = $raw.Trim()
+			if (-not $l -or $l.StartsWith('#')) { continue }
+			$verb, $rest = $l -split '\s+', 2
+			switch ($verb) {
+				'waitfor' { Wait-For $rest | Out-Null }
+				'click' {
+					$p = Wait-For $rest 30
+					Start-Sleep -Milliseconds 300
+					$p = Invoke-Js (Get-FindJs $rest)   # position after scrolling into view
+					foreach ($t in 'mouseMoved', 'mousePressed', 'mouseReleased') {
+						Send-Cdp 'Input.dispatchMouseEvent' @{ type = $t; x = $p.x; y = $p.y; button = 'left'; clickCount = 1 } | Out-Null
+					}
+				}
+				'type' { Send-Cdp 'Input.insertText' @{ text = $rest } | Out-Null }
+				'key' { Send-Key $rest }
+				'wait' { Start-Sleep -Milliseconds ([int]$rest) }
+				'js' { Invoke-Js $rest | Out-Null }
+				default { throw "unknown step '$verb' in $file" }
+			}
+		}
+	}
+
+	function Start-Session([string]$login, [string]$url) {
+		if ($sessions.ContainsKey($login)) { return }
+		$s = (Invoke-Wp @('eval-file', 'scripts/capture/session.php', 'create', $login, '30')) | ConvertFrom-Json
+		$sessions[$login] = $s.token
+		$origin = ([Uri]$url).GetLeftPart('Authority')
+		foreach ($c in $s.cookies) {
+			Send-Cdp 'Network.setCookie' @{ name = $c.name; value = $c.value; url = $origin; path = $c.path; httpOnly = $true } | Out-Null
+		}
+	}
+
 	Send-Cdp 'Page.enable' | Out-Null
+	Send-Cdp 'Network.enable' | Out-Null
 	# Headless Chrome will not size its window below about 500 px, so widths are emulated instead.
-	$widths = @(@{ w = 1440; h = 900; label = '1desktop'; mobile = $false }, @{ w = 820; h = 1180; label = '2tablet'; mobile = $false }, @{ w = 390; h = 844; label = '3phone'; mobile = $true })
+	$allWidths = @(@{ w = 1440; h = 900; label = '1desktop'; mobile = $false }, @{ w = 820; h = 1180; label = '2tablet'; mobile = $false }, @{ w = 390; h = 844; label = '3phone'; mobile = $true })
 
 	foreach ($line in Get-Content $Jobs) {
 		if (-not $line.Trim() -or $line.Trim().StartsWith('#')) { continue }
-		$parts = $line.Trim() -split '\s+'
+		$parts = @($line.Trim() -split '\s+')
 		$name = $parts[0]; $url = $parts[1]; $sel = $parts[2]
-		$pad = if ($parts.Count -gt 3) { [int]$parts[3] } else { 0 }
+		$pad = 0; $opt = @{}
+		foreach ($p in ($parts | Select-Object -Skip 3)) {
+			if ($p -match '^(\w+)=(.*)$') { $opt[$Matches[1]] = $Matches[2] } else { $pad = [int]$p }
+		}
+		# One user per browser profile at a time: a job without user= is signed out.
+		Send-Cdp 'Network.clearBrowserCookies' | Out-Null
+		if ($opt.user) { Start-Session $opt.user $url }
+		$widths = $allWidths
+		if ($opt.widths) { $want = $opt.widths -split ','; $widths = $allWidths | Where-Object { $want -contains "$($_.w)" } }
+		$steps = if (-not $opt.steps) { $null } elseif ([IO.Path]::IsPathRooted($opt.steps)) { $opt.steps } else { Join-Path $jobsDir $opt.steps }
+
 		foreach ($v in $widths) {
-			Send-Cdp 'Emulation.setDeviceMetricsOverride' @{ width = $v.w; height = $v.h; deviceScaleFactor = 1; mobile = $v.mobile } | Out-Null
+			Send-Cdp 'Emulation.setDeviceMetricsOverride' @{ width = $v.w; height = $v.h; deviceScaleFactor = $Scale; mobile = $v.mobile } | Out-Null
 			Send-Cdp 'Page.navigate' @{ url = $url } | Out-Null
-			for ($i = 0; $i -lt 60; $i++) {
+			for ($i = 0; $i -lt 120; $i++) {
 				Start-Sleep -Milliseconds 250
 				$st = Send-Cdp 'Runtime.evaluate' @{ expression = 'document.readyState'; returnByValue = $true }
 				if ($st.result.value -eq 'complete') { break }
 			}
-			Send-Cdp 'Runtime.evaluate' @{ expression = 'document.fonts.ready.then(() => true)'; awaitPromise = $true; returnByValue = $true } | Out-Null
+			Invoke-Js 'document.fonts.ready.then(() => true)' | Out-Null
 			# Elementor lazy-loads background images: a section shows none until its
 			# IntersectionObserver adds e-lazyloaded on scroll, which never happens in a
 			# capture that does not scroll. Add the class, as a visitor's scroll would.
-			$lazy = "(async () => { document.querySelectorAll('.e-con.e-parent').forEach(s => s.classList.add('e-lazyloaded')); await new Promise(r => setTimeout(r, 500)); return true; })()"
-			Send-Cdp 'Runtime.evaluate' @{ expression = $lazy; awaitPromise = $true; returnByValue = $true } | Out-Null
+			Invoke-Js "(async () => { document.querySelectorAll('.e-con.e-parent').forEach(s => s.classList.add('e-lazyloaded')); await new Promise(r => setTimeout(r, 500)); return true; })()" | Out-Null
+			if ($steps) {
+				try { Invoke-Steps $steps } catch { Write-Output "FAILED $name $($v.label): $($_.Exception.Message)"; continue }
+			}
 			Start-Sleep -Milliseconds 800
-			$expr = "(() => { const e = document.querySelector('$sel'); if (!e) return null; const b = e.getBoundingClientRect(); return { y: Math.max(0, b.top + scrollY - $pad), w: document.documentElement.clientWidth, h: b.height + 2 * $pad, sw: document.documentElement.scrollWidth }; })()"
-			$rect = (Send-Cdp 'Runtime.evaluate' @{ expression = $expr; returnByValue = $true }).result.value
-			if (-not $rect) { Write-Output "MISSING $name $($v.label) ($sel)"; continue }
-			$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png'; captureBeyondViewport = $true; clip = @{ x = 0; y = $rect.y; width = $rect.w; height = $rect.h; scale = 1 } }
+			if ($sel -eq 'viewport') {
+				$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png' }
+				$rect = @{ w = $v.w; h = $v.h; sw = $v.w }
+			}
+			else {
+				$expr = "(() => { const e = document.querySelector('$sel'); if (!e) return null; const b = e.getBoundingClientRect(); return { y: Math.max(0, b.top + scrollY - $pad), w: document.documentElement.clientWidth, h: b.height + 2 * $pad, sw: document.documentElement.scrollWidth }; })()"
+				$rect = (Send-Cdp 'Runtime.evaluate' @{ expression = $expr; returnByValue = $true }).result.value
+				if (-not $rect) { Write-Output "MISSING $name $($v.label) ($sel)"; continue }
+				$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png'; captureBeyondViewport = $true; clip = @{ x = 0; y = $rect.y; width = $rect.w; height = $rect.h; scale = 1 } }
+			}
 			$file = Join-Path $OutDir "$name-$($v.label).png"
 			[IO.File]::WriteAllBytes($file, [Convert]::FromBase64String($shot.data))
 			$overflow = if ($rect.sw -gt $rect.w) { " OVERFLOW scrollWidth=$($rect.sw)" } else { '' }
-			Write-Output ("ok {0}-{1} {2}x{3}{4}" -f $name, $v.label, [int]$rect.w, [int]$rect.h, $overflow)
+			Write-Output ("ok {0}-{1} {2}x{3} at {4}x{5}" -f $name, $v.label, [int]$rect.w, [int]$rect.h, $Scale, $overflow)
 		}
 	}
 	$ws.Dispose()
@@ -95,4 +211,7 @@ try {
 finally {
 	Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue
 	Get-CimInstance Win32_Process -Filter "Name='chrome.exe' OR Name='msedge.exe'" | Where-Object { $_.CommandLine -like "*fortify-capture-profile*" } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+	foreach ($login in $sessions.Keys) {
+		try { Invoke-Wp @('eval-file', 'scripts/capture/session.php', 'destroy', $login, $sessions[$login]) | Out-Null } catch { Write-Output "could not end the session for ${login}: it expires on its own in 30 minutes" }
+	}
 }

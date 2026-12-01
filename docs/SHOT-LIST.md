@@ -27,7 +27,7 @@ Before capturing, the network must be clean:
 
 ## 2. Capture rules
 
-- **Scripted and re-runnable.** Stills reuse the tools already in `scripts/capture/` (`shoot.ps1`, `compose.php`), so every shot can be regenerated after a UI change. Those tools cover stills only: add the clip recording method beside them. Logins come from environment variables, never from the repo.
+- **Scripted and re-runnable.** Stills reuse the tools already in `scripts/capture/` (`shoot.ps1`, `compose.php`), so every shot can be regenerated after a UI change. Those tools cover stills only: add the clip recording method beside them. Signed-in captures use a session created through `scripts/wp` for an existing user (`scripts/capture/session.php`), so no password is stored or used.
 - **Stills:** PNG, page content only, no browser chrome. `shoot.ps1` captures section by section at exact widths (desktop 1440 px, tablet 820 px, phone 390 px), not a fixed-height viewport. The viewport and pixel density for each still will be confirmed when the shots are delivered.
 - **Clips:** 1440 x 900, 30 frames per second, no audio, 15 to 30 seconds each. Visible cursor, unhurried movement, a one-second pause before and after each action. Deliver MP4, plus a web-optimized version for looping on the site.
 - **No baked-in annotations.** Deliver clean frames. Callouts and captions are added on the website so they can change without recapturing.
