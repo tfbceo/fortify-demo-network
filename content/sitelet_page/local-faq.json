@@ -373,7 +373,27 @@
                                                 "_section_responsive_multisite_sitelet_permissions": "yes",
                                                 "_section_attributes_multisite_sitelet_permissions": "yes",
                                                 "section_custom_css_multisite_sitelet_permissions": "yes",
-                                                "drop_cap_multisite_sitelet_permissions": "yes"
+                                                "drop_cap_multisite_sitelet_permissions": "yes",
+                                                "text_columns_multisite_sitelet_permissions": "yes",
+                                                "text_columns_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_multisite_sitelet_permissions": "yes",
+                                                "text_columns_tablet_multisite_sitelet_permissions": "yes",
+                                                "text_columns_tablet_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_tablet_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_mobile_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_extra_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_extra_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_mobile_extra_multisite_sitelet_permissions": "yes"
                                             },
                                             "elements": []
                                         }
@@ -436,7 +456,27 @@
                                                 "_section_responsive_multisite_sitelet_permissions": "yes",
                                                 "_section_attributes_multisite_sitelet_permissions": "yes",
                                                 "section_custom_css_multisite_sitelet_permissions": "yes",
-                                                "drop_cap_multisite_sitelet_permissions": "yes"
+                                                "drop_cap_multisite_sitelet_permissions": "yes",
+                                                "text_columns_multisite_sitelet_permissions": "yes",
+                                                "text_columns_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_multisite_sitelet_permissions": "yes",
+                                                "text_columns_tablet_multisite_sitelet_permissions": "yes",
+                                                "text_columns_tablet_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_tablet_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_mobile_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_extra_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_extra_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_mobile_extra_multisite_sitelet_permissions": "yes"
                                             },
                                             "elements": []
                                         }
@@ -499,7 +539,27 @@
                                                 "_section_responsive_multisite_sitelet_permissions": "yes",
                                                 "_section_attributes_multisite_sitelet_permissions": "yes",
                                                 "section_custom_css_multisite_sitelet_permissions": "yes",
-                                                "drop_cap_multisite_sitelet_permissions": "yes"
+                                                "drop_cap_multisite_sitelet_permissions": "yes",
+                                                "text_columns_multisite_sitelet_permissions": "yes",
+                                                "text_columns_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_multisite_sitelet_permissions": "yes",
+                                                "text_columns_tablet_multisite_sitelet_permissions": "yes",
+                                                "text_columns_tablet_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_tablet_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_mobile_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_extra_multisite_sitelet_permissions": "yes",
+                                                "text_columns_mobile_extra_multisite_sitelet_permissions_select": [
+                                                    ""
+                                                ],
+                                                "column_gap_mobile_extra_multisite_sitelet_permissions": "yes"
                                             },
                                             "elements": []
                                         }
