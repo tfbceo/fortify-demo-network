@@ -123,15 +123,24 @@ C07 must use the Office Profile, not a hand edit in Elementor. A hand edit would
 
 Two to three minutes, assembled from the clips with captions or narration.
 
-1. A visitor finds their location (C05), and sees a branded local page (S12, S13).
+1. Open on branded office pages from an example network (S12, S13), labelled as an example network.
 2. How corporate keeps control: lock a setting (C01).
 3. What the office can and cannot do (C02, C03).
-4. Content the office owns, through the Office Profile (C07). Narration must not credit the plugin with keeping local edits.
-5. One change, everywhere (C04).
-6. Opening a new location (C06).
-7. Close on the registry and license screen (S04, S06).
+4. One change, everywhere (C04).
+5. A new location starts complete (C08, only if it runs cleanly).
+6. Close on the license screen (S06).
 
 Narration script to follow once the first clips are reviewed.
+
+### Example network clips (not in the walkthrough)
+
+C05, C06 and C07 show the Fortify demo add-on, not the Sitelets plugin, so they stay out of the walkthrough. Any use of them is labelled as an example network built on Sitelets.
+
+| ID | Shows |
+|---|---|
+| C05 | Location finder and ZIP routing |
+| C06 | Coming-soon to live status switch |
+| C07 | Office Profile content surviving a publish. Must not imply the plugin keeps local edits |
 
 ## 7. Review order
 
