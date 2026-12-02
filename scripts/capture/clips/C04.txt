@@ -1,5 +1,6 @@
 # C04 Publish once (docs/SHOT-LIST.md), 30 s or less: change one plan price in the corporate editor,
 # publish the page, Publish to Sitelets from the Sitelet Pages list, then two offices show the new price.
+# Each segment is framed as a 2x close-up (720 px wide) so the price and the link read at 700 px.
 # CHANGES THE DEMO: Office Home's Essentials price $995 -> $895, published to every office.
 # Before: back up the database and Office Home's data. After: put the data back, run
 # C04-restore.txt (publishes it to the offices again), export (must show 0 changes).
@@ -12,45 +13,58 @@ js (async () => { for (let i = 0; i < 150; i++) { const l = document.getElementB
 js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
 js (() => { document.getElementById('elementor-preview-iframe').contentDocument.getElementById('office-plans').scrollIntoView({block: 'center'}); return true; })()
 wait 1500
+
+# 1. The panel's text editor and the Essentials card: select the price, type the new one.
+frame 0,180,720
 rec on
-wait 700
+wait 500
 # Select the price with its edit handle (a click on the text would start inline editing).
 move preview|.elementor-element-57370b0 b.fx-num
 wait 300
 click preview|.elementor-element-57370b0 .elementor-editor-element-edit
-wait 700
+wait 500
 # In the panel's text editor, select "995" and type the new price.
 js (() => { const ed = tinymce.activeEditor; const t = ed.getBody().querySelector('b.fx-num').firstChild; const r = ed.getDoc().createRange(); r.setStart(t, 1); r.setEnd(t, 4); ed.focus(); ed.selection.setRng(r); return true; })()
 move tinymce|b.fx-num 600
 type 895
 js (() => { const ed = tinymce.activeEditor; ed.fire('keyup'); ed.fire('change'); ed.fire('input'); return true; })()
-wait 900
-click text=Publish
-# Wait until the save has finished before leaving the editor.
-js (async () => { for (let i = 0; i < 100; i++) { const d = elementor.documents.getCurrent().editor; if (!d.isChanged && !d.isSaving) return true; await new Promise(r => setTimeout(r, 200)); } throw new Error('save did not finish'); })()
-wait 800
-rec off
-
-# Sitelet Pages list: Publish to Sitelets on Office Home.
-goto http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page
-rec on
-wait 700
-move #post-121 .row-title
-wait 600
-clicknav #post-121 .row-actions .publish_to_sitelets a
 wait 1000
 rec off
 
-# Two offices, plans section, after the publish.
-goto http://fortify-demo.local/tampa/
-js (() => { document.getElementById('office-plans').scrollIntoView({block: 'center'}); return true; })()
-wait 600
+# 2. Top right of the editor: Publish. The save takes several seconds: cut after the click.
+frame 720,0,720
 rec on
-wait 2500
+wait 400
+click text=Publish
+wait 900
+rec off
+# Wait until the save has finished before leaving the editor.
+js (async () => { for (let i = 0; i < 150; i++) { const d = elementor.documents.getCurrent().editor; if (!d.isChanged && !d.isSaving) return true; await new Promise(r => setTimeout(r, 200)); } throw new Error('save did not finish'); })()
+
+# 3. Sitelet Pages list, framed on Office Home's row: Publish to Sitelets. Publishing to twelve
+# offices takes several seconds: cut after the click, then wait for it to finish (not recorded).
+goto http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page
+frame #post-121 .row-title 720
+rec on
+wait 700
+move #post-121 .row-title
+wait 800
+click #post-121 .row-actions .publish_to_sitelets a
+wait 1200
+rec off
+waitload
+
+# 4. Two offices: the office name in the admin bar above the Essentials price, after the publish.
+goto http://fortify-demo.local/tampa/
+js (() => { const p = document.querySelector('.elementor-element-57370b0'); window.scrollBy(0, p.getBoundingClientRect().top - 330); return true; })()
+wait 600
+frame 0,0,720
+rec on
+wait 4500
 rec off
 goto http://fortify-demo.local/miami/
-js (() => { document.getElementById('office-plans').scrollIntoView({block: 'center'}); return true; })()
+js (() => { const p = document.querySelector('.elementor-element-57370b0'); window.scrollBy(0, p.getBoundingClientRect().top - 330); return true; })()
 wait 600
 rec on
-wait 2500
+wait 4500
 rec off

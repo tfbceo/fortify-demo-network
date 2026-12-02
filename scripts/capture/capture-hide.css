@@ -1,0 +1,5 @@
+/* Injected into every page shoot.ps1 and record.ps1 load (capture time only, never the site).
+   Keep it to screen clutter that is not part of the shot. */
+
+/* Elementor editor top bar: the unread count on "What's New". */
+[aria-label="What's New"] .MuiBadge-badge { display: none !important; }

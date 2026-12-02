@@ -1,0 +1,12 @@
+# Tampa, Office Home (post 8) in Elementor as tampa-editor: select a corporate section (How it works,
+# b837f6f) and open its right-click menu. Nothing is saved.
+waitfor preview|.elementor-element-b837f6f
+wait 2000
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { document.getElementById('elementor-preview-iframe').contentDocument.querySelector('.elementor-element-b837f6f').scrollIntoView({ block: 'center' }); return true; })()
+wait 800
+js (() => { $e.run('document/elements/select', { container: elementor.getContainer('b837f6f') }); return true; })()
+wait 1200
+# A right-click on the section's background, near its top left.
+js (() => { const f = document.getElementById('elementor-preview-iframe'); const d = f.contentDocument; const r = d.querySelector('.elementor-element-b837f6f').getBoundingClientRect(); const x = r.left + 60, y = r.top + 40; const t = d.elementFromPoint(x, y); t.dispatchEvent(new f.contentWindow.MouseEvent('contextmenu', { bubbles: true, cancelable: true, clientX: x, clientY: y, button: 2, view: f.contentWindow })); return true; })()
+wait 1200

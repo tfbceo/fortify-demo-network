@@ -33,6 +33,8 @@ Options at the end of a job line, as `option=value`:
 - **`steps=<file>`** runs steps after the page loads and before each capture: `waitfor <selector>`, `click <selector>`, `type <text>` (in double quotes to keep a leading or trailing space), `key Enter|Tab|Escape`, `wait <ms>`, `js <expression>`. A selector starting `preview|` looks inside Elementor's editor preview.
 - **`crop=x,y,w,h`** with `viewport`: capture only that box, in CSS pixels from the top left (S01c).
 
+Both scripts inject `capture-hide.css` into every page (capture only, never the site): it hides screen clutter such as the unread count on Elementor's "What's New". A page dialog (Elementor's "leave page?") is accepted. Several jobs for one user share one session. S06 masks the whole license key in the capture (the page itself shows the last four characters).
+
 A selector of `viewport` captures the screen instead of one element. `-Scale` sets pixel density: 2 by default, so a 1440 px capture is 2880 px wide (`-Scale 1` for the spacing sheets).
 
 In the Elementor editor, select an element with `js $e.run('document/elements/select', { container: elementor.getContainer('<element id>') })`: a synthetic click on the preview only hovers it. Elementor 4's optimized markup has no `.elementor-widget-container`, so click the element itself. To type into a Text Editor widget, put the cursor in the panel's TinyMCE (`tinymce.activeEditor`) and fire its `keyup`/`change` afterwards so the preview updates (S08); text typed into the preview's inline editor does not register. A Publish to Sitelets gives every office copy the master's element ids, so steps that name an office element id need updating after one.
@@ -43,7 +45,10 @@ In the Elementor editor, select an element with `js $e.run('document/elements/se
 powershell -ExecutionPolicy Bypass -File scripts\capture\record.ps1 -Script scripts\capture\clips\C04.txt -Out <somewhere>\C04-publish-everywhere.mp4
 ```
 
-A clip script is a list of steps (see the top of `record.ps1`): `user`, `goto`, `rec on` / `rec off`, `move`, `click`, `clicknav`, `dblclick`, `select`, `type`, `key`, `scrollto`, `waitfor`, `wait`, `js`. Only the time between `rec on` and `rec off` is kept, so page loads are cut. Selectors also take `tinymce|<css>` (inside the panel's text editor) and `text=<label>`. It writes a 1440 x 900, 30 fps MP4 with no audio, cut at the recorded length, plus `-web.mp4` (smaller, fast start). Needs ffmpeg (`winget install Gyan.FFmpeg`, or `-Ffmpeg <path>`).
+A clip script is a list of steps (see the top of `record.ps1`): `user`, `goto`, `rec on` / `rec off`, `frame`, `move`, `click`, `clicknav`, `waitload`, `dblclick`, `select`, `type`, `key`, `scrollto`, `waitfor`, `wait`, `js`. Only the time between `rec on` and `rec off` is kept, so page loads are cut. Selectors also take `tinymce|<css>` (inside the panel's text editor) and `text=<label>`. It writes a 1440 x 900, 30 fps MP4 with no audio, cut at the recorded length, plus `-web.mp4` (smaller, fast start). Needs ffmpeg (`winget install Gyan.FFmpeg`, or `-Ffmpeg <path>`). `-KeepFrames` keeps the frames and per-segment files for debugging.
+
+- **Close-ups (`frame`).** Chrome renders at 2x, so `frame x,y,720` (or `frame <selector> 720`, centred on it) before `rec on` makes that segment a sharp 2x close-up of a 720 x 450 box, readable when the clip plays 700 px wide. `frame off` goes back to the full screen. C04 frames every segment.
+- **Slow server steps.** `click`, then `rec off`, then `waitload` shows the click and cuts the wait for the next page (C04's save and Publish to Sitelets).
 
 - **Cursor.** Headless Chrome draws none, so the page gets one that glides to each target (animated by the page, so it stays smooth while frames are saved) and pulses on a click; one real mouse move at the end of each glide gives hover effects.
 - **Dialogs.** A page dialog (Elementor's "leave page?") is accepted and reported, so a run cannot hang on one.

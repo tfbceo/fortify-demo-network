@@ -1,0 +1,14 @@
+# Site 1, Office Home (post 121) in Elementor: select the intro container (7734fd9) and open its
+# Advanced tab's Sitelet Controls section, showing "Available on". Nothing is saved.
+waitfor preview|.elementor-element-7734fd9
+wait 1500
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { document.getElementById('elementor-preview-iframe').contentDocument.querySelector('.elementor-element-7734fd9').scrollIntoView({ block: 'center' }); return true; })()
+js (() => { $e.run('document/elements/select', { container: elementor.getContainer('7734fd9') }); return true; })()
+wait 1500
+click .elementor-panel-navigation-tab[data-tab=advanced]
+wait 800
+click .elementor-control-sitelet_section_advanced
+wait 1000
+js (() => { document.querySelector('.elementor-control-sitelet_section_advanced').scrollIntoView({ block: 'start' }); return true; })()
+wait 800

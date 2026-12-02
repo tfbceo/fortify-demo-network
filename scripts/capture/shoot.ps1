@@ -43,6 +43,7 @@ function Invoke-Wp([string[]]$wpArgs) {
 }
 
 $sessions = @{}   # login -> token, ended in finally
+$script:sessionCookies = @{}   # login -> cookies for that session
 $proc = Start-Process -FilePath $Chrome -PassThru -ArgumentList @(
 	'--headless=new', '--disable-gpu', '--hide-scrollbars', "--remote-debugging-port=$Port",
 	"--user-data-dir=$profileDir", '--no-first-run', '--no-default-browser-check', 'about:blank'
@@ -74,6 +75,16 @@ try {
 				$ms.Write($buf, 0, $r.Count)
 			} while (-not $r.EndOfMessage)
 			$msg = [Text.Encoding]::UTF8.GetString($ms.ToArray()) | ConvertFrom-Json
+			# A page dialog (Elementor's "leave page?" on the next navigation) would block the page:
+			# accept it and say so. Sent without waiting; its reply is skipped like any other message.
+			if ($msg.method -eq 'Page.javascriptDialogOpening') {
+				Write-Host "  dialog accepted: $($msg.params.type) '$($msg.params.message)'"
+				$script:id++
+				$dj = @{ id = $script:id; method = 'Page.handleJavaScriptDialog'; params = @{ accept = $true } } | ConvertTo-Json -Compress
+				$db = [Text.Encoding]::UTF8.GetBytes($dj)
+				$ws.SendAsync([ArraySegment[byte]]$db, 'Text', $true, [Threading.CancellationToken]::None).Wait()
+				continue
+			}
 			if ($msg.id -eq $myId) {
 				if ($msg.error) { throw "$method failed: $($msg.error.message)" }
 				return $msg.result
@@ -149,17 +160,24 @@ try {
 	}
 
 	function Start-Session([string]$login, [string]$url) {
-		if ($sessions.ContainsKey($login)) { return }
-		$s = (Invoke-Wp @('eval-file', 'scripts/capture/session.php', 'create', $login, '30')) | ConvertFrom-Json
-		$sessions[$login] = $s.token
+		# One session per user per run; its cookies are set again for each job (each job clears them).
+		if (-not $sessions.ContainsKey($login)) {
+			$s = (Invoke-Wp @('eval-file', 'scripts/capture/session.php', 'create', $login, '30')) | ConvertFrom-Json
+			$sessions[$login] = $s.token
+			$script:sessionCookies[$login] = $s.cookies
+		}
 		$origin = ([Uri]$url).GetLeftPart('Authority')
-		foreach ($c in $s.cookies) {
+		foreach ($c in $script:sessionCookies[$login]) {
 			Send-Cdp 'Network.setCookie' @{ name = $c.name; value = $c.value; url = $origin; path = $c.path; httpOnly = $true } | Out-Null
 		}
 	}
 
 	Send-Cdp 'Page.enable' | Out-Null
 	Send-Cdp 'Network.enable' | Out-Null
+	# capture-hide.css (screen clutter such as Elementor's "What's New" count) on every page.
+	$hideCss = ConvertTo-Json -InputObject ([string](Get-Content -Raw (Join-Path $PSScriptRoot 'capture-hide.css')))
+	$hideJs = "(() => { const add = () => { if (document.getElementById('fx-capture-hide')) return; const s = document.createElement('style'); s.id = 'fx-capture-hide'; s.textContent = $hideCss; (document.head || document.documentElement).appendChild(s); }; if (document.documentElement) add(); document.addEventListener('DOMContentLoaded', add); })();"
+	Send-Cdp 'Page.addScriptToEvaluateOnNewDocument' @{ source = $hideJs } | Out-Null
 	# Headless Chrome will not size its window below about 500 px, so widths are emulated instead.
 	$allWidths = @(@{ w = 1440; h = 900; label = '1desktop'; mobile = $false }, @{ w = 820; h = 1180; label = '2tablet'; mobile = $false }, @{ w = 390; h = 844; label = '3phone'; mobile = $true })
 

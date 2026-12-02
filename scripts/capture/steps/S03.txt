@@ -1,0 +1,4 @@
+# Sitelet Pages list on site 1: show Office Home's row actions, as on hover.
+waitfor #post-121 .row-title
+js (() => { document.querySelector('#post-121 .row-actions').classList.add('visible'); return true; })()
+wait 300

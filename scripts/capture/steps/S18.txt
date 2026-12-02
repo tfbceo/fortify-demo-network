@@ -1,0 +1,10 @@
+# Tampa, Office Home in Elementor as tampa-editor: the media picker (the frame Elementor's image
+# controls open) on its Sitelet Media tab, which lists site 1's images. Nothing is inserted or saved.
+waitfor preview|.elementor-element-927c4f5
+wait 2000
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { window.__fxFrame = wp.media({ frame: 'post', state: 'sitelet-media', multiple: false }); window.__fxFrame.open(); return true; })()
+# Show the image grid (the frame opens on Upload files when it starts empty).
+js (() => { window.__fxFrame.content.mode("browse"); return true; })()
+waitfor .media-modal .attachments .attachment
+wait 3000

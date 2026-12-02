@@ -12,8 +12,12 @@
 #   user <login>            sign in as an existing user (session.php; ended after the run)
 #   goto <url>              navigate and wait for the page to load
 #   rec on | rec off        start or pause recording
+#   frame x,y,width | frame <selector> width | frame off
+#                           crop the next segment to a 16:10 box (CSS px; the selector centres it),
+#                           shown full size: width 720 is a sharp 2x close-up (pages render at 2x)
 #   move <selector> [ms]    move the cursor to the element (default 700 ms)
 #   click <selector>        move there and click        clicknav <selector>  same, then wait for the new page
+#   waitload                wait for the page a "click" opened (e.g. after "rec off", to cut a slow load)
 #   dblclick <selector>     move there and double-click
 #   select <selector>       select the element's text (no cursor movement)
 #   type <text>             type character by character
@@ -32,7 +36,8 @@ param(
 	[int]$Port = 9334,
 	[string]$Chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe',
 	[string]$Bash = 'C:\Program Files\Git\bin\bash.exe',
-	[string]$Ffmpeg = ''
+	[string]$Ffmpeg = '',
+	[switch]$KeepFrames   # keep the frames and segment files (prints where)
 )
 $ErrorActionPreference = 'Stop'
 if (-not (Test-Path $Chrome)) { throw "Chrome not found at $Chrome; pass -Chrome." }
@@ -64,7 +69,7 @@ function Invoke-Wp([string[]]$wpArgs) {
 
 $sessions = @{}
 $proc = Start-Process -FilePath $Chrome -PassThru -ArgumentList @(
-	'--headless=new', '--disable-gpu', '--hide-scrollbars', "--remote-debugging-port=$Port",
+	'--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=2', "--remote-debugging-port=$Port",
 	"--user-data-dir=$profileDir", '--no-first-run', '--no-default-browser-check', "--window-size=$W,$H", 'about:blank'
 )
 try {
@@ -83,7 +88,10 @@ try {
 	$script:rbuf = New-Object byte[] 1048576
 	$script:rms = New-Object IO.MemoryStream
 	$script:recording = $false
-	$script:frames = New-Object System.Collections.ArrayList   # @{ file; t } (t = virtual seconds)
+	$script:frames = New-Object System.Collections.ArrayList   # @{ file; t; seg } (t = virtual seconds)
+	$script:seg = 0             # recorded segment (one per "rec on")
+	$script:crop = $null        # set by "frame": @(x, y, w, h) in CSS px, for the next segment
+	$script:segCrop = @{}       # segment -> crop
 	$script:virt = 0.0          # recorded seconds before the current "rec on"
 	$script:recStart = 0.0      # wall-clock seconds at the current "rec on"
 	$script:loaded = $false
@@ -120,7 +128,7 @@ try {
 		$script:n++
 		$file = Join-Path $frameDir ('f{0:D6}.jpg' -f $script:n)
 		[IO.File]::WriteAllBytes($file, [Convert]::FromBase64String($b64))
-		[void]$script:frames.Add(@{ file = $file; t = $script:virt + [Math]::Max(0, $wall - $script:recStart) })
+		[void]$script:frames.Add(@{ file = $file; t = $script:virt + [Math]::Max(0, $wall - $script:recStart); seg = $script:seg })
 	}
 
 	function Use-Event($m) {
@@ -272,6 +280,8 @@ try {
 	function Set-Recording([bool]$on) {
 		$now = Get-Now
 		if ($on -and -not $script:recording) {
+			$script:seg++
+			$script:segCrop[$script:seg] = $script:crop
 			$script:recStart = $now
 			$script:recording = $true
 			# The screencast only sends a frame when something changes: start from the current screen.
@@ -281,14 +291,19 @@ try {
 		elseif (-not $on -and $script:recording) {
 			$script:recording = $false
 			$script:virt += $now - $script:recStart
-			[void]$script:frames.Add(@{ file = $null; t = $script:virt })   # end of a segment
+			[void]$script:frames.Add(@{ file = $null; t = $script:virt; seg = $script:seg })   # end of a segment
 		}
 	}
 
 	Send-Cdp 'Page.enable' | Out-Null
-	Send-Cdp 'Emulation.setDeviceMetricsOverride' @{ width = $W; height = $H; deviceScaleFactor = 1; mobile = $false } | Out-Null
+	# 2x pixel density, so a "frame" close-up (half the width, shown at full size) stays sharp.
+	Send-Cdp 'Emulation.setDeviceMetricsOverride' @{ width = $W; height = $H; deviceScaleFactor = 2; mobile = $false } | Out-Null
 	Send-Cdp 'Page.addScriptToEvaluateOnNewDocument' @{ source = $cursorJs } | Out-Null
-	Send-Cdp 'Page.startScreencast' @{ format = 'jpeg'; quality = 92; maxWidth = $W; maxHeight = $H; everyNthFrame = 1 } | Out-Null
+	# capture-hide.css (screen clutter such as Elementor's "What's New" count) on every page.
+	$hideCss = ConvertTo-Json -InputObject ([string](Get-Content -Raw (Join-Path $PSScriptRoot 'capture-hide.css')))
+	$hideJs = "(() => { const add = () => { if (document.getElementById('fx-capture-hide')) return; const s = document.createElement('style'); s.id = 'fx-capture-hide'; s.textContent = $hideCss; (document.head || document.documentElement).appendChild(s); }; if (document.documentElement) add(); document.addEventListener('DOMContentLoaded', add); })();"
+	Send-Cdp 'Page.addScriptToEvaluateOnNewDocument' @{ source = $hideJs } | Out-Null
+	Send-Cdp 'Page.startScreencast' @{ format = 'jpeg'; quality = 92; maxWidth = 2 * $W; maxHeight = 2 * $H; everyNthFrame = 1 } | Out-Null
 
 	foreach ($raw in Get-Content $Script) {
 		$l = $raw.Trim()
@@ -303,12 +318,29 @@ try {
 			}
 			'goto' { $script:loaded = $false; Send-Cdp 'Page.navigate' @{ url = $rest } | Out-Null; Wait-Load }
 			'rec' { Set-Recording ($rest -eq 'on') }
+			'frame' {
+				if ($script:recording) { throw 'frame changes the crop between segments: use it before "rec on"' }
+				if ($rest -eq 'off') { $script:crop = $null }
+				else {
+					if ($rest -match '^(\d+),(\d+),(\d+)$') { $x = [double]$Matches[1]; $y = [double]$Matches[2]; $cw = [double]$Matches[3] }
+					elseif ($rest -match '^(.+?)\s+(\d+)$') {
+						$cw = [double]$Matches[2]; $p = Wait-For $Matches[1] 30
+						$x = $p.x - $cw / 2; $y = $p.y - $cw * $H / $W / 2
+					}
+					else { throw "frame: expected x,y,width or <selector> <width>, got '$rest'" }
+					$ch = $cw * $H / $W
+					$x = [Math]::Max(0, [Math]::Min($x, $W - $cw)); $y = [Math]::Max(0, [Math]::Min($y, $H - $ch))
+					$script:crop = @($x, $y, $cw, $ch)
+					Write-Output ('    crop {0},{1} {2}x{3}' -f [int]$x, [int]$y, [int]$cw, [int]$ch)
+				}
+			}
 			'move' {
 				$a = $rest -split '\s+(?=\d+$)'
 				$p = Wait-For $a[0] 30
 				Move-Cursor $p.x $p.y $(if ($a.Count -gt 1) { [int]$a[1] } else { 700 })
 			}
-			'click' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; Send-Click 1 }
+			'click' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; $script:loaded = $false; Send-Click 1 }
+			'waitload' { Wait-Load }
 			'dblclick' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; Send-Click 2 }
 			'clicknav' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; $script:loaded = $false; Send-Click 1; Wait-Load }
 			'select' { Wait-For $rest 30 | Out-Null; Invoke-Js (Get-PosJs $rest 'select') | Out-Null }
@@ -329,26 +361,48 @@ try {
 	if (-not $shots.Count) { Write-Output 'no recording (no "rec on" step)'; return }
 	if (-not $Out) { throw 'pass -Out <file.mp4> for a script that records' }
 
-	# Concat list: each frame lasts until the next frame or the end of its segment.
-	$list = New-Object System.Text.StringBuilder
-	for ($i = 0; $i -lt $script:frames.Count; $i++) {
-		$f = $script:frames[$i]
-		if (-not $f.file) { continue }
-		$next = $script:frames[$i + 1]
-		$d = [Math]::Max(0.001, $next.t - $f.t)
-		[void]$list.AppendLine("file '$($f.file -replace '\\', '/')'")
-		[void]$list.AppendLine(('duration {0:0.000}' -f $d).Replace(',', '.'))
-	}
-	[void]$list.AppendLine("file '$($shots[-1].file -replace '\\', '/')'")
-	$listFile = Join-Path $frameDir 'frames.txt'
-	[IO.File]::WriteAllText($listFile, $list.ToString())
-
 	$ff = Find-Ffmpeg
+	$inv = [Globalization.CultureInfo]::InvariantCulture
 	New-Item -ItemType Directory -Force (Split-Path -Parent ([IO.Path]::GetFullPath($Out))) | Out-Null
 	$web = [IO.Path]::ChangeExtension($Out, $null).TrimEnd('.') + '-web.mp4'
-	# -t: the concat demuxer holds the last frame on past the end; cut at the recorded length.
-	$len = $script:virt.ToString('0.000', [Globalization.CultureInfo]::InvariantCulture)
-	& $ff -hide_banner -loglevel error -y -f concat -safe 0 -i $listFile -vf "fps=30,scale=${W}:${H},format=yuv420p" -t $len -c:v libx264 -preset slow -crf 16 -an -movflags +faststart $Out
+
+	# One part per segment, with that segment's crop ("frame"); then the parts are joined.
+	$parts = New-Object System.Text.StringBuilder
+	for ($s = 1; $s -le $script:seg; $s++) {
+		$segFrames = @($script:frames | Where-Object { $_.seg -eq $s })
+		$segShots = @($segFrames | Where-Object { $_.file })
+		if (-not $segShots.Count) { continue }
+		# Concat list: each frame lasts until the next frame or the end of its segment.
+		$list = New-Object System.Text.StringBuilder
+		for ($i = 0; $i -lt $segFrames.Count; $i++) {
+			$f = $segFrames[$i]
+			if (-not $f.file) { continue }
+			$d = [Math]::Max(0.001, $segFrames[$i + 1].t - $f.t)
+			[void]$list.AppendLine("file '$($f.file -replace '\\', '/')'")
+			[void]$list.AppendLine('duration ' + $d.ToString('0.000', $inv))
+		}
+		[void]$list.AppendLine("file '$($segShots[-1].file -replace '\\', '/')'")
+		$listFile = Join-Path $frameDir ('seg{0:D2}.txt' -f $s)
+		[IO.File]::WriteAllText($listFile, $list.ToString())
+		# Crop as fractions of the frame, so it holds whatever size the screencast sent.
+		# Any frame of another size is scaled to 2x first: a size change mid-stream would rebuild the filters and lose time.
+		$vf = "scale=$(2 * $W):$(2 * $H):flags=lanczos,fps=30,"
+		$c = $script:segCrop[$s]
+		if ($c) {
+			$fr = @(($c[2] / $W), ($c[3] / $H), ($c[0] / $W), ($c[1] / $H)) | ForEach-Object { $_.ToString('0.######', $inv) }
+			$vf += "crop=w=iw*$($fr[0]):h=ih*$($fr[1]):x=iw*$($fr[2]):y=ih*$($fr[3]),"
+		}
+		$vf += "scale=${W}:${H}:flags=lanczos,format=yuv420p"
+		# -t: the concat demuxer holds the last frame on past the end; cut at the segment's length.
+		$len = ($segFrames[-1].t - $segShots[0].t).ToString('0.000', $inv)
+		$part = Join-Path $frameDir ('seg{0:D2}.mp4' -f $s)
+		& $ff -hide_banner -loglevel error -y -reinit_filter 0 -f concat -safe 0 -i $listFile -vf $vf -t $len -c:v libx264 -preset slow -crf 12 -an $part
+		if ($LASTEXITCODE -ne 0) { throw "ffmpeg failed (segment $s)" }
+		[void]$parts.AppendLine("file '$($part -replace '\\', '/')'")
+	}
+	$partsFile = Join-Path $frameDir 'parts.txt'
+	[IO.File]::WriteAllText($partsFile, $parts.ToString())
+	& $ff -hide_banner -loglevel error -y -f concat -safe 0 -i $partsFile -vf 'fps=30,format=yuv420p' -c:v libx264 -preset slow -crf 16 -an -movflags +faststart $Out
 	if ($LASTEXITCODE -ne 0) { throw 'ffmpeg failed (high quality)' }
 	& $ff -hide_banner -loglevel error -y -i $Out -c:v libx264 -preset slow -crf 27 -an -movflags +faststart $web
 	if ($LASTEXITCODE -ne 0) { throw 'ffmpeg failed (web)' }
@@ -360,5 +414,5 @@ finally {
 	foreach ($login in $sessions.Keys) {
 		try { Invoke-Wp @('eval-file', 'scripts/capture/session.php', 'destroy', $login, $sessions[$login]) | Out-Null } catch { Write-Output "could not end the session for ${login}: it expires on its own in 30 minutes" }
 	}
-	Remove-Item -Recurse -Force $frameDir -ErrorAction SilentlyContinue
+	if ($KeepFrames) { Write-Output "frames kept in $frameDir" } else { Remove-Item -Recurse -Force $frameDir -ErrorAction SilentlyContinue }
 }

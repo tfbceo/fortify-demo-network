@@ -1,8 +1,23 @@
-# docs/SHOT-LIST.md stills, first review batch (S01, S08, S11, S12).
+# docs/SHOT-LIST.md stills (S01b dropped 2026-12-01).
 # <name> <url> <css selector | viewport> [padding px] [option=value ...]; see shoot.ps1.
 S01-corporate-lock-toggles http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor viewport user=wpdemo widths=1440 steps=steps/S01.txt
-S01b-corporate-lock-toggles-style http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor viewport user=wpdemo widths=1440 steps=steps/S01-style.txt
 S01c-corporate-lock-toggles-crop http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor viewport user=wpdemo widths=1440 steps=steps/S01.txt crop=0,48,860,620
+S02-container-availability http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor viewport user=wpdemo widths=1440 steps=steps/S02.txt
+S03-publish-to-sitelets http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page viewport user=wpdemo widths=1440 steps=steps/S03.txt
+S04-offices-registry http://fortify-demo.local/wp-admin/edit.php?post_type=office viewport user=wpdemo widths=1440
+S05-office-record http://fortify-demo.local/wp-admin/post.php?post=102&action=edit viewport user=wpdemo widths=1440
+S06-license-capacity http://fortify-demo.local/wp-admin/network/admin.php?page=multisite-sitelets-license viewport user=wpdemo widths=1440 steps=steps/S06.txt
+S07-office-admin http://fortify-demo.local/tampa/wp-admin/ viewport user=tampa-editor widths=1440
 S08-office-edits-faq http://fortify-demo.local/tampa/wp-admin/post.php?post=4&action=elementor viewport user=tampa-editor widths=1440 steps=steps/S08.txt
+S09-corporate-protected http://fortify-demo.local/tampa/wp-admin/post.php?post=8&action=elementor viewport user=tampa-editor widths=1440 steps=steps/S09.txt
+S10-office-profile http://fortify-demo.local/tampa/wp-admin/admin.php?page=fortify-office-profile viewport user=tampa-editor widths=1440
+S10b-office-profile-full http://fortify-demo.local/tampa/wp-admin/admin.php?page=fortify-office-profile #wpwrap user=tampa-editor widths=1440
 S11-location-finder http://fortify-demo.local/locations/ .fo-finder 32 widths=1440 steps=steps/S11.txt
 S12-office-home http://fortify-demo.local/tampa/ viewport widths=1440
+S13-tampa-local-detail http://fortify-demo.local/tampa/ viewport widths=1440 steps=steps/S13.txt
+S13-miami-local-detail http://fortify-demo.local/miami/ viewport widths=1440 steps=steps/S13.txt
+S14-corporate-page-in-office http://fortify-demo.local/miami/plans/ viewport widths=1440
+S15-opening-soon http://fortify-demo.local/phoenix/ viewport widths=1440
+S16-office-home-phone http://fortify-demo.local/tampa/ viewport widths=390
+S17-finder-phone http://fortify-demo.local/locations/ .fo-finder 16 widths=390 steps=steps/S11.txt
+S18-sitelet-media http://fortify-demo.local/tampa/wp-admin/post.php?post=8&action=elementor viewport user=tampa-editor widths=1440 steps=steps/S18.txt
