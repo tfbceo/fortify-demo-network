@@ -6,12 +6,12 @@
 
 /* ---------- Shared pieces ---------- */
 
-.fx-button--equity .elementor-button { background: var(--fx-emerald-bright); color: var(--fx-ink); }
-.fx-button--equity .elementor-button:hover { background: var(--fx-emerald-bright); color: var(--fx-ink); transform: translateY(-1px); box-shadow: 0 10px 28px rgba(52,211,153,.35); }
-.fx-button--ghost-dark .elementor-button { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.3); }
-.fx-button--ghost-dark .elementor-button:hover { background: rgba(255,255,255,.06); border-color: #fff; color: #fff; }
-.fx-button--green .elementor-button { background: var(--fx-emerald); color: #fff; }
-.fx-button--green .elementor-button:hover { background: var(--fx-emerald-dark); color: #fff; transform: translateY(-1px); }
+.elementor .elementor-widget-button.fx-button.fx-button--equity .elementor-button { background: var(--fx-emerald-bright); color: var(--fx-ink); }
+.elementor .elementor-widget-button.fx-button.fx-button--equity .elementor-button:hover { background: var(--fx-emerald-bright); color: var(--fx-ink); transform: translateY(-1px); box-shadow: 0 10px 28px rgba(52,211,153,.35); }
+.elementor .elementor-widget-button.fx-button.fx-button--ghost-dark .elementor-button { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.3); }
+.elementor .elementor-widget-button.fx-button.fx-button--ghost-dark .elementor-button:hover { background: rgba(255,255,255,.06); border-color: #fff; color: #fff; }
+.elementor .elementor-widget-button.fx-button.fx-button--green .elementor-button { background: var(--fx-emerald); color: #fff; }
+.elementor .elementor-widget-button.fx-button.fx-button--green .elementor-button:hover { background: var(--fx-emerald-dark); color: #fff; transform: translateY(-1px); }
 
 .fx-h2s .elementor-heading-title { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
 .fx-h2m .elementor-heading-title { font-size: clamp(1.6rem, 3vw, 2.2rem); }

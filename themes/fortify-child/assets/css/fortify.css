@@ -59,9 +59,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 .fx-sec-lead { margin-top: 14px; font-size: 1.1rem; }
 .fx-sec-head.is-center { margin: 0 auto; text-align: center; }
 
-/* ---------- Buttons ---------- */
+/* ---------- Buttons ----------
+ * Five classes on the variant rules: the Elementor editor prints the Button widget's default
+ * (accent green) per element, as ".elementor-121 .elementor-element.elementor-element-<id>
+ * .elementor-button", after this file. Anything weaker shows green in the editor while the
+ * live page shows the variant. fortify-pages.css follows the same pattern.
+ */
 
-.fx-button .elementor-button,
+.elementor .elementor-widget-button.fx-button .elementor-button,
 .fx-btn {
 	display: inline-flex;
 	align-items: center;
@@ -79,14 +84,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 	white-space: nowrap;
 	text-decoration: none;
 }
-.fx-button--primary .elementor-button { background: var(--fx-ink); color: #fff; box-shadow: 0 8px 22px -8px rgba(30,27,75,.6); }
-.fx-button--primary .elementor-button:hover { background: var(--fx-indigo-deep); color: #fff; transform: translateY(-1px); }
-.fx-button--indigo .elementor-button, .fx-btn-indigo { background: var(--fx-indigo); color: #fff; }
-.fx-button--indigo .elementor-button:hover, .fx-btn-indigo:hover { background: var(--fx-indigo-700); color: #fff; transform: translateY(-1px); }
-.fx-button--ghost .elementor-button { background: #fff; color: var(--fx-ink); border: 1.5px solid var(--fx-line); }
-.fx-button--ghost .elementor-button:hover { border-color: var(--fx-indigo-line); background: var(--fx-indigo-tint); color: var(--fx-ink); }
-.fx-button--sm .elementor-button, .fx-btn-sm { padding: 11px 18px; font-size: .92rem; }
-.fx-button--lg .elementor-button { padding: 18px 32px; font-size: 1.06rem; }
+.elementor .elementor-widget-button.fx-button.fx-button--primary .elementor-button { background: var(--fx-ink); color: #fff; box-shadow: 0 8px 22px -8px rgba(30,27,75,.6); }
+.elementor .elementor-widget-button.fx-button.fx-button--primary .elementor-button:hover { background: var(--fx-indigo-deep); color: #fff; transform: translateY(-1px); }
+.elementor .elementor-widget-button.fx-button.fx-button--indigo .elementor-button, .fx-btn-indigo { background: var(--fx-indigo); color: #fff; }
+.elementor .elementor-widget-button.fx-button.fx-button--indigo .elementor-button:hover, .fx-btn-indigo:hover { background: var(--fx-indigo-700); color: #fff; transform: translateY(-1px); }
+.elementor .elementor-widget-button.fx-button.fx-button--ghost .elementor-button { background: #fff; color: var(--fx-ink); border: 1.5px solid var(--fx-line); }
+.elementor .elementor-widget-button.fx-button.fx-button--ghost .elementor-button:hover { border-color: var(--fx-indigo-line); background: var(--fx-indigo-tint); color: var(--fx-ink); }
+.elementor .elementor-widget-button.fx-button.fx-button--sm .elementor-button, .fx-btn-sm { padding: 11px 18px; font-size: .92rem; }
+.elementor .elementor-widget-button.fx-button.fx-button--lg .elementor-button { padding: 18px 32px; font-size: 1.06rem; }
 .fx-more { margin-top: var(--space-32); }
 
 /* ---------- Header ---------- */

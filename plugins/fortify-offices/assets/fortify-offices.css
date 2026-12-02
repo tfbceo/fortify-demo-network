@@ -37,12 +37,15 @@
 
 /* Finder */
 .fo-finder-form { display: flex; flex-wrap: wrap; gap: 10px; background: #fff; border: 1px solid var(--fx-line, #E9E7F4); border-radius: var(--radius, 16px); padding: 10px; box-shadow: var(--shadow-sm, 0 4px 16px rgba(30,27,75,.05)); }
-.fo-finder-form input, .fo-finder-form select { font: inherit; font-size: 1rem; color: var(--fx-ink, #1E1B4B); border: 1px solid var(--fx-line, #E9E7F4); border-radius: 10px; padding: 12px 14px; background: #fff; min-width: 0; }
+/* "form.fo-finder-form" and ".fo-finder-form .fo-finder-button" outrank Hello Elementor's reset
+   (input[type=search], [type=submit] and its :hover/:focus), which loads after this file. */
+form.fo-finder-form input, form.fo-finder-form select { font: inherit; font-size: 1rem; color: var(--fx-ink, #1E1B4B); border: 1px solid var(--fx-line, #E9E7F4); border-radius: 10px; padding: 12px 14px; background: #fff; min-width: 0; }
 .fo-finder-form input { flex: 1 1 260px; }
 .fo-finder-form select { flex: 0 1 180px; }
-.fo-finder-form input:focus, .fo-finder-form select:focus { outline: 2px solid var(--fx-indigo, #4F46E5); outline-offset: 1px; }
-.fo-finder-button { font: inherit; font-weight: 700; font-size: 1rem; border: 0; border-radius: 999px; padding: 12px 24px; background: var(--fx-indigo, #4F46E5); color: #fff; cursor: pointer; }
-.fo-finder-button:hover { background: var(--fx-indigo-700, #4338CA); }
+form.fo-finder-form input:focus, form.fo-finder-form select:focus { outline: 2px solid var(--fx-indigo, #4F46E5); outline-offset: 1px; }
+.fo-finder-form .fo-finder-button { font: inherit; font-weight: 700; font-size: 1rem; border: 0; border-radius: 999px; padding: 12px 24px; background: var(--fx-indigo, #4F46E5); color: #fff; cursor: pointer; }
+.fo-finder-form .fo-finder-button:hover, .fo-finder-form .fo-finder-button:focus { background: var(--fx-indigo-700, #4338CA); color: #fff; }
+.fo-finder-form .fo-finder-button:focus-visible { outline: 2px solid var(--fx-indigo, #4F46E5); outline-offset: 2px; }
 .fo-finder-body { margin-top: 24px; display: grid; gap: 24px; }
 .fo-finder-body.has-map { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; }
 .fo-finder-map { border-radius: var(--radius, 16px); overflow: hidden; border: 1px solid var(--fx-line, #E9E7F4); z-index: 0; }
