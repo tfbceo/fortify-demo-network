@@ -1,0 +1,55 @@
+# C08 Add a location. Network Admin: add a new site (Fortify Jacksonville). Open it: its pages, header,
+# footer and styling are already in place (Sitelets' new-site sync).
+#
+# Changes the demo: back up the database before, import it after, and check the export shows no
+# changes. The site's upload folder (wp-content/uploads/sites/<id>) stays behind after the import.
+# Admin Email is the network admin's own address, filled in between segments so it is never on screen
+# (an existing user: no account is created). Mail goes to Local's Mailpit.
+
+user wpdemo
+goto http://fortify-demo.local/wp-admin/network/site-new.php
+waitfor #site-address
+
+# 1. Site address and title.
+frame 160,40,720
+rec on
+wait 600
+click #site-address
+type jacksonville
+wait 300
+click #site-title
+type "Fortify Jacksonville"
+wait 800
+rec off
+# The signed-in network admin's own address, read from their profile (not written here).
+js (async () => { const t = await (await fetch('/wp-admin/profile.php', { credentials: 'same-origin' })).text(); const e = new DOMParser().parseFromString(t, 'text/html').querySelector('#email'); if (!e || !e.value) throw new Error('no profile email'); document.querySelector('#admin-email').value = e.value; return true; })()
+
+# 2. Add Site (the new-site sync takes a while: cut).
+frame 160,420,720
+rec on
+wait 400
+click #add-site
+rec off
+waitload
+
+# 3. The confirmation.
+frame 160,40,720
+rec on
+wait 2200
+rec off
+
+# 4. The new site's home: header, office page and styling from site 1.
+goto http://fortify-demo.local/jacksonville/
+frame off
+rec on
+wait 2500
+js (() => { window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' }); return true; })()
+wait 3000
+rec off
+
+# 5. Its Sitelet Pages, copied from site 1.
+goto http://fortify-demo.local/jacksonville/wp-admin/edit.php?post_type=sitelet_page
+frame 160,40,720
+rec on
+wait 2800
+rec off

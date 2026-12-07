@@ -1,0 +1,85 @@
+# C07 Local content that lasts (demo add-on, not a plugin feature). As Tampa's editor: Office Profile,
+# add a team member, save; Tampa's Team page lists them. Corporate publishes the Team page from site 1;
+# Tampa's Team page still lists them.
+# What lasts is content stored in the add-on's Office Profile (a site option the Team List widget
+# reads), not a hand edit: the plugin still overwrites hand edits on the page when corporate publishes.
+# Captions must not say or imply that the plugin keeps local edits.
+#
+# Changes the demo: back up the database before, import it after, and check the export shows no
+# changes. The publish goes to every office (Publish to Sitelets); the import undoes it. After the import,
+# run css-check.php fix: the publish rebuilt the offices' CSS files, and the import doesn't put them back.
+# The new member is marked Sample, like the demo's other team members.
+
+user tampa-editor
+goto http://fortify-demo.local/tampa/wp-admin/admin.php?page=fortify-office-profile
+waitfor [data-fo-add="team"]
+js (() => { window.scrollTo(0, 1240); return true; })()
+wait 400
+
+# 1. Office Profile, Team: add a member.
+frame 170,32,960
+rec on
+wait 900
+click [data-fo-add="team"]
+wait 500
+click [data-fo-rows="team"] .fo-row:last-child input[name$="[name]"]
+type "Sample Agent C"
+click [data-fo-rows="team"] .fo-row:last-child input[name$="[title]"]
+type "Closing coordinator"
+click [data-fo-rows="team"] .fo-row:last-child textarea
+type "Sample bio. Keeps each closing on schedule."
+click [data-fo-rows="team"] .fo-row:last-child input[type=checkbox]
+wait 900
+rec off
+
+# 2. Save profile.
+scrollto .fo-profile form [type=submit]
+wait 600
+frame .fo-profile form [type=submit] 720
+rec on
+wait 500
+click .fo-profile form [type=submit]
+wait 300
+rec off
+waitload
+waitfor .notice-success
+
+# 3. Tampa's Team page ("Meet your local team", top of the page) lists the new member.
+goto http://fortify-demo.local/tampa/team/
+waitfor .fo-team
+js (() => { window.scrollTo(0, 40); return true; })()
+move body @1380,880 10
+wait 500
+frame off
+rec on
+wait 3200
+rec off
+
+# 4. Site 1, Sitelet Pages: corporate publishes the Team page to the offices. Cut after the click.
+user wpdemo
+goto http://fortify-demo.local/wp-admin/edit.php?post_type=sitelet_page
+frame #post-123 .row-title 720
+rec on
+wait 700
+move #post-123 .row-title
+wait 800
+click #post-123 .row-actions .publish_to_sitelets a
+wait 1200
+rec off
+waitload
+
+# 5. Tampa's Team page after the publish: the member is still listed.
+user tampa-editor
+# The first view after a publish rebuilds the page CSS (unstyled for a moment): load it once, unrecorded.
+goto http://fortify-demo.local/tampa/team/
+waitfor .fo-team
+wait 1500
+goto http://fortify-demo.local/tampa/team/
+waitfor .fo-team
+js (() => { window.scrollTo(0, 40); return true; })()
+move body @1380,880 10
+wait 500
+frame off
+rec on
+wait 3500
+rec off

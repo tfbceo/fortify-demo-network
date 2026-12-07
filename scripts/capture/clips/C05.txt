@@ -1,0 +1,41 @@
+# C05 Find your market (demo add-on, not a plugin feature). Corporate home: type a ZIP in the hero form,
+# submit; the preview page names the office for that ZIP; continue to the Tampa office's home.
+# Front end only, signed out: changes nothing. Backed up and checked like the other clips anyway.
+# Page loads are cut (click, rec off, waitload).
+
+goto http://fortify-demo.local/
+waitfor .fx-addr--light input[name=address]
+wait 800
+
+# 1. The hero form (eyebrow to form; the window is 1440 x 900): type a Tampa ZIP and submit.
+frame 0,106,780
+rec on
+wait 900
+click .fx-addr--light input[name=address]
+type 33602
+wait 500
+move .fx-addr--light button[type=submit]
+wait 300
+click .fx-addr--light button[type=submit]
+wait 300
+rec off
+waitload
+
+# 2. The match: "33602 is served by our Tampa office".
+frame .fo-match 720
+rec on
+wait 2000
+move .fo-match a
+wait 500
+click .fo-match a
+wait 300
+rec off
+waitload
+waitfor h1
+
+# 3. Tampa's home: "Fortify Tampa office".
+move body @1300,860 10
+frame 0,120,760
+rec on
+wait 3000
+rec off

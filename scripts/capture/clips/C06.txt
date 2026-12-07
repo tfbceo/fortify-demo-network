@@ -1,0 +1,63 @@
+# C06 Open a location (demo add-on, not a plugin feature). Phoenix's home is the opening-soon page;
+# in the Offices registry on site 1, switch Phoenix from Coming soon to Live and update; Phoenix's home
+# is now the full office.
+#
+# Changes the demo: back up the database before, import it after (Phoenix is coming soon again), and
+# check the export shows no changes. No script sets an office's status: the clip changes it on the
+# edit screen, and the import puts it back.
+# The status is a native select, whose drop-down the screencast can't show: the cursor goes to it and
+# the value is set in the page, as a keyboard choice would.
+
+# 1. Phoenix today: opening soon.
+goto http://fortify-demo.local/phoenix/
+waitfor h1
+frame off
+rec on
+wait 2800
+rec off
+
+# 2. Site 1, Offices: Phoenix's record.
+user wpdemo
+goto http://fortify-demo.local/wp-admin/post.php?post=112&action=edit
+waitfor #fo_status
+frame off
+rec on
+wait 1800
+rec off
+
+# 3. Status: Coming soon -> Live.
+js (() => { document.querySelector('#fo_status').scrollIntoView({ block: 'center' }); return true; })()
+wait 300
+frame #fo_status 720
+rec on
+wait 900
+move #fo_status
+wait 400
+js (() => { const s = document.querySelector('#fo_status'); s.focus(); s.value = 'live'; s.dispatchEvent(new Event('change', { bubbles: true })); return s.value; })()
+wait 1400
+rec off
+
+# 4. Update.
+js (() => { window.scrollTo(0, 0); return true; })()
+wait 300
+frame #publish 720
+rec on
+wait 600
+click #publish
+wait 300
+rec off
+waitload
+waitfor #message
+
+# 5. Phoenix now: the full office.
+goto http://fortify-demo.local/phoenix/
+waitfor h1
+# Signed in since step 2: the admin bar is hidden so this matches step 1 (signed out).
+js (() => { const b = document.getElementById('wpadminbar'); if (b) b.remove(); document.documentElement.style.setProperty('margin-top', '0', 'important'); document.body.classList.remove('admin-bar'); return true; })()
+move body @1300,860 10
+frame off
+rec on
+wait 2500
+js (() => { window.scrollTo({ top: 900, behavior: 'smooth' }); return true; })()
+wait 2500
+rec off
