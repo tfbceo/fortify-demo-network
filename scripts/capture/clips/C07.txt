@@ -7,7 +7,8 @@
 #
 # Changes the demo: back up the database before, import it after, and check the export shows no
 # changes. The publish goes to every office (Publish to Sitelets); the import undoes it. After the import,
-# run css-check.php fix: the publish rebuilt the offices' CSS files, and the import doesn't put them back.
+# run css-check.php on every site and rebuild what it lists (see that file): the publish rebuilt the
+# offices' CSS files, and the import doesn't put them back.
 # The new member is marked Sample, like the demo's other team members.
 
 user tampa-editor
@@ -27,9 +28,9 @@ type "Sample Agent C"
 click [data-fo-rows="team"] .fo-row:last-child input[name$="[title]"]
 type "Closing coordinator"
 click [data-fo-rows="team"] .fo-row:last-child textarea
-type "Sample bio. Keeps each closing on schedule."
+type "Sample bio."
 click [data-fo-rows="team"] .fo-row:last-child input[type=checkbox]
-wait 900
+wait 600
 rec off
 
 # 2. Save profile.
@@ -44,15 +45,15 @@ rec off
 waitload
 waitfor .notice-success
 
-# 3. Tampa's Team page ("Meet your local team", top of the page) lists the new member.
+# 3. Tampa's Team page: a close-up of the team grid, which lists the new member.
 goto http://fortify-demo.local/tampa/team/
 waitfor .fo-team
-js (() => { window.scrollTo(0, 40); return true; })()
+js (() => { window.scrollBy(0, document.querySelector('.fo-team').getBoundingClientRect().top - 230); return true; })()
 move body @1380,880 10
 wait 500
-frame off
+frame .fo-team 1180
 rec on
-wait 3200
+wait 2800
 rec off
 
 # 4. Site 1, Sitelet Pages: corporate publishes the Team page to the offices. Cut after the click.
@@ -68,7 +69,7 @@ wait 1200
 rec off
 waitload
 
-# 5. Tampa's Team page after the publish: the member is still listed.
+# 5. Tampa's Team page after the publish, same close-up: the member is still listed.
 user tampa-editor
 # The first view after a publish rebuilds the page CSS (unstyled for a moment): load it once, unrecorded.
 goto http://fortify-demo.local/tampa/team/
@@ -76,10 +77,10 @@ waitfor .fo-team
 wait 1500
 goto http://fortify-demo.local/tampa/team/
 waitfor .fo-team
-js (() => { window.scrollTo(0, 40); return true; })()
+js (() => { window.scrollBy(0, document.querySelector('.fo-team').getBoundingClientRect().top - 230); return true; })()
 move body @1380,880 10
 wait 500
-frame off
+frame .fo-team 1180
 rec on
-wait 3500
+wait 3000
 rec off

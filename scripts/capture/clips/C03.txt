@@ -1,9 +1,10 @@
 # C03 Structure stays put. Tampa's editor, Office Home (post 8): right-click a corporate section (How it
-# works, b837f6f): Duplicate, Copy and Delete are unavailable. Nothing is saved.
+# works, b837f6f): Duplicate, Copy and Delete are unavailable. Then drag it by its handle into the
+# section above: it doesn't move. Nothing is saved.
 #
-# The drag half of the shot list's C03 is held back: the Sitelets structure lock refuses the move
-# (document unchanged, notice shown) but leaves the section moved in the preview until a reload, so a
-# clip would show it moving (2026-12-07).
+# The drag half needs Sitelets 1.1.12 or later: before it, the lock refused the move but the preview
+# kept the section in its new place until a reload. With 1.1.12 the drag doesn't start, so there is
+# no notice: the section just stays put. The last step checks that (and fails the run if it moved).
 
 user tampa-editor
 goto http://fortify-demo.local/tampa/wp-admin/post.php?post=8&action=elementor
@@ -28,3 +29,18 @@ wait 2400
 key Escape
 wait 600
 rec off
+
+# 2. Drag it by its handle into the upper half of the section above (its top 600 px down the preview,
+# so it shows below the section above): it doesn't move. Full screen, so the whole pull shows.
+js (() => { const w = document.getElementById('elementor-preview-iframe').contentWindow; const s = w.document.querySelector('.elementor-element-b837f6f'); w.scrollTo(0, s.getBoundingClientRect().top + w.scrollY - 600); return true; })()
+wait 800
+frame off
+rec on
+wait 500
+move preview|.elementor-element-b837f6f @570,60 700
+wait 700
+drag preview|.elementor-element-b837f6f > .elementor-element-overlay .elementor-editor-element-edit -> +0,-460 1600
+wait 2500
+rec off
+# Check: same order in the document and the preview, and nothing to save.
+js (() => { const ids = elementor.getPreviewContainer().children.map(c => c.id).join(','); const s = document.getElementById('elementor-preview-iframe').contentDocument.querySelector('.elementor-element-b837f6f'); const dom = [...s.parentElement.children].filter(e => e.dataset.id).map(e => e.dataset.id).join(','); if (ids !== dom || elementor.saver.isEditorChanged()) throw new Error('C03: the section moved or the page changed'); return true; })()

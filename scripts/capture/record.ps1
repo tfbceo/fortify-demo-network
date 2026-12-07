@@ -21,7 +21,8 @@
 #   dblclick <selector>     move there and double-click
 #   rightclick <selector> [@dx,dy]  move there (or that far from its top left) and right-click
 #   drag <from> -> <to> [ms]  press on <from>, move with the button held to <to> (a selector, or
-#                           +dx,-dy from <from>) over ms (default 1200), release
+#                           +dx,-dy from <from>) over ms (default 1200), release; either selector
+#                           takes @dx,dy (that far from its top left)
 #   select <selector>       select the element's text (no cursor movement)
 #   type <text>             type character by character
 #                           (in double quotes to keep leading or trailing spaces)
@@ -379,14 +380,22 @@ try {
 				Move-Cursor $x $y; Wait-Ms 150; Send-Click 1 'right'
 			}
 			'drag' {
-				# drag <from selector> -> <to selector | +dx,+dy> [ms]: press on the first, release on the
-				# second (or that far from the first), with the button held in between.
+				# drag <from> -> <to | +dx,+dy> [ms]: press on the first, release on the second (or that far
+				# from the first), with the button held in between. Either selector takes @dx,dy: a point
+				# that far from its top left instead of its centre (e.g. the upper quarter of a row).
 				if ($rest -notmatch '^(.+?)\s+->\s+(.+?)(?:\s+(\d+))?$') { throw "drag: expected '<from> -> <to> [ms]', got '$rest'" }
-				$toSpec = $Matches[2]; $dms = if ($Matches[3]) { [int]$Matches[3] } else { 1200 }
-				$from = Wait-For $Matches[1] 30
-				if ($toSpec -match '^([+-]\d+),([+-]\d+)$') { $tx = $from.x + [double]$Matches[1]; $ty = $from.y + [double]$Matches[2] }
-				else { $to = Wait-For $toSpec 30; $tx = $to.x; $ty = $to.y }
-				Move-Cursor $from.x $from.y; Wait-Ms 250
+				$fromSpec = $Matches[1]; $toSpec = $Matches[2]; $dms = if ($Matches[3]) { [int]$Matches[3] } else { 1200 }
+				$point = {
+					param($spec)
+					$off = $null
+					if ($spec -match '^(.+?)\s+@(-?\d+),(-?\d+)$') { $spec = $Matches[1]; $off = @([double]$Matches[2], [double]$Matches[3]) }
+					$p = Wait-For $spec 30
+					if ($off) { @(($p.x - $p.w / 2 + $off[0]), ($p.y - $p.h / 2 + $off[1])) } else { @($p.x, $p.y) }
+				}
+				$from = & $point $fromSpec
+				if ($toSpec -match '^([+-]\d+),([+-]\d+)$') { $tx = $from[0] + [double]$Matches[1]; $ty = $from[1] + [double]$Matches[2] }
+				else { $to = & $point $toSpec; $tx = $to[0]; $ty = $to[1] }
+				Move-Cursor $from[0] $from[1]; Wait-Ms 250
 				Send-Drag $tx $ty $dms
 			}
 			'clicknav' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; $script:loaded = $false; Send-Click 1; Wait-Load }
