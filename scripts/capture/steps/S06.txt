@@ -1,6 +1,6 @@
 # Network Admin license screen. The page already masks the key except its last four characters;
 # mask those too, in the capture only (CLAUDE.md: mask the license key in anything captured).
 js (() => { const k = document.getElementById('MULTISITE_SITELETS_license_key'); if (!k) throw new Error('license key field not found'); k.value = String.fromCharCode(8226).repeat(k.value.length); return true; })()
-# The key and "Currently using: 12 of 25" are at the bottom of the page.
-js (() => { window.scrollTo(0, document.documentElement.scrollHeight); return true; })()
-wait 500
+# The capture is the license block only: the key and "Currently using: 12 of 25".
+js (() => { const b = document.querySelector('#license-sl-tab .__container_tab'); if (!b) throw new Error('license block not found'); if (!/Currently using/i.test(b.textContent)) throw new Error('PROBE ' + JSON.stringify(b.textContent.replace(/\s+/g, ' ').slice(0, 300))); b.id = 'fx-license-block'; return true; })()
+wait 300

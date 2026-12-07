@@ -1,0 +1,11 @@
+# Finder at phone width after a ZIP search (S11's steps), with the sticky header kept at the top of
+# the page: the finder is taller than the screen, so a sticky header would sit over the map.
+js (() => { const h = document.querySelector('.elementor-location-header'); if (h) h.style.position = 'static'; return true; })()
+waitfor .fo-finder input[name=q]
+click .fo-finder input[name=q]
+type 33602
+key Enter
+waitfor .fo-finder-list > *
+wait 2000
+js (() => { document.activeElement && document.activeElement.blur(); return true; })()
+wait 600

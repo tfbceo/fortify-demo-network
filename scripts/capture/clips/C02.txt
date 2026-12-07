@@ -1,0 +1,45 @@
+# C02 Text, not design. Tampa's editor, Local FAQ (post 4): click the first answer (b249234), type a
+# sentence in the panel's text editor, then open the Style tab: nothing to change. Nothing is saved.
+
+user tampa-editor
+goto http://fortify-demo.local/tampa/wp-admin/post.php?post=4&action=elementor
+waitfor preview|.elementor-element-b249234
+js (async () => { for (let i = 0; i < 120; i++) { const l = document.getElementById('elementor-preview-loading'); if (!l || getComputedStyle(l).display === 'none') break; await new Promise(r => setTimeout(r, 250)); } await new Promise(r => setTimeout(r, 1500)); return true; })()
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+js (() => { document.getElementById('elementor-preview-iframe').contentDocument.querySelector('.elementor-element-b249234').scrollIntoView({ block: 'center' }); return true; })()
+wait 800
+
+# 1. Click the answer in the page (framed from its left edge, where the new sentence will show).
+frame 327,289,720
+rec on
+wait 600
+click preview|.elementor-element-b249234
+wait 1500
+rec off
+
+# 2. Type at the end of the answer in the panel's text editor. Elementor updates the page on the
+# editor's keyup/change, which typed input does not fire: pass each keystroke on.
+js (() => { const ed = tinymce.activeEditor; if (!ed) throw new Error('no text editor in the panel'); ed.on('input', () => { ed.fire('keyup'); ed.fire('change'); }); return true; })()
+frame 0,90,720
+rec on
+wait 400
+click tinymce|body > :last-child
+js (() => { const ed = tinymce.activeEditor; ed.focus(); ed.selection.select(ed.getBody(), true); ed.selection.collapse(false); return true; })()
+wait 300
+type " Most Tampa homes go under contract in about a month."
+wait 1000
+rec off
+
+# 3. The answer in the page, with the new sentence.
+frame 327,289,720
+rec on
+wait 2200
+rec off
+
+# 4. The Style tab: no controls for the office.
+frame 0,40,720
+rec on
+wait 400
+click .elementor-tab-control-style
+wait 2600
+rec off

@@ -15,10 +15,13 @@
 #   frame x,y,width | frame <selector> width | frame off
 #                           crop the next segment to a 16:10 box (CSS px; the selector centres it),
 #                           shown full size: width 720 is a sharp 2x close-up (pages render at 2x)
-#   move <selector> [ms]    move the cursor to the element (default 700 ms)
+#   move <selector> [@dx,dy] [ms]  move the cursor to the element (or that far from its top left; 700 ms)
 #   click <selector>        move there and click        clicknav <selector>  same, then wait for the new page
 #   waitload                wait for the page a "click" opened (e.g. after "rec off", to cut a slow load)
 #   dblclick <selector>     move there and double-click
+#   rightclick <selector> [@dx,dy]  move there (or that far from its top left) and right-click
+#   drag <from> -> <to> [ms]  press on <from>, move with the button held to <to> (a selector, or
+#                           +dx,-dy from <from>) over ms (default 1200), release
 #   select <selector>       select the element's text (no cursor movement)
 #   type <text>             type character by character
 #                           (in double quotes to keep leading or trailing spaces)
@@ -189,7 +192,7 @@ try {
 		$act = switch ($what) {
 			'scroll' { "e.scrollIntoView({block: 'center', behavior: 'smooth'}); return true;" }
 			'select' { "const w = e.ownerDocument.defaultView, r = e.ownerDocument.createRange(); r.selectNodeContents(e); const s = w.getSelection(); s.removeAllRanges(); s.addRange(r); return true;" }
-			default { "const o = $off, b = e.getBoundingClientRect(); return { x: o.left + b.left + b.width / 2, y: o.top + b.top + b.height / 2 };" }
+			default { "const o = $off, b = e.getBoundingClientRect(); return { x: o.left + b.left + b.width / 2, y: o.top + b.top + b.height / 2, w: b.width, h: b.height };" }
 		}
 		return "(() => { const d = $doc; if (!d) return null; const q = $q; const e = $find; if (!e) return null; $act })()"
 	}
@@ -251,14 +254,33 @@ try {
 		Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mouseMoved'; x = $x; y = $y } | Out-Null
 	}
 
-	function Send-Click([int]$count = 1) {
+	function Send-Click([int]$count = 1, [string]$button = 'left') {
 		Invoke-Js 'window.__fxCursor && window.__fxCursor.pulse()' | Out-Null
 		for ($c = 1; $c -le $count; $c++) {
-			Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mousePressed'; x = $script:cx; y = $script:cy; button = 'left'; clickCount = $c } | Out-Null
+			Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mousePressed'; x = $script:cx; y = $script:cy; button = $button; clickCount = $c } | Out-Null
 			Wait-Ms 60
-			Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mouseReleased'; x = $script:cx; y = $script:cy; button = 'left'; clickCount = $c } | Out-Null
+			Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mouseReleased'; x = $script:cx; y = $script:cy; button = $button; clickCount = $c } | Out-Null
 			if ($c -lt $count) { Wait-Ms 80 }
 		}
+	}
+
+	# Press at the cursor, move to (x, y) in small steps with the button held (so drag handlers such
+	# as jQuery UI sortable follow), hold briefly, release.
+	function Send-Drag([double]$x, [double]$y, [int]$ms = 1200) {
+		$inv = [Globalization.CultureInfo]::InvariantCulture
+		$x0 = $script:cx; $y0 = $script:cy
+		Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mousePressed'; x = $x0; y = $y0; button = 'left'; buttons = 1; clickCount = 1 } | Out-Null
+		$n = [Math]::Max(8, [int]($ms / 40))
+		for ($i = 1; $i -le $n; $i++) {
+			$t = $i / $n; $e = if ($t -lt 0.5) { 2 * $t * $t } else { 1 - [Math]::Pow(-2 * $t + 2, 2) / 2 }
+			$px = $x0 + ($x - $x0) * $e; $py = $y0 + ($y - $y0) * $e
+			Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mouseMoved'; x = $px; y = $py; button = 'left'; buttons = 1 } | Out-Null
+			Invoke-Js "window.__fxCursor && window.__fxCursor.to($($px.ToString('0.##', $inv)), $($py.ToString('0.##', $inv)))" | Out-Null
+			Wait-Ms ([int]($ms / $n))
+		}
+		$script:cx = $x; $script:cy = $y
+		Wait-Ms 400
+		Send-Cdp 'Input.dispatchMouseEvent' @{ type = 'mouseReleased'; x = $x; y = $y; button = 'left'; buttons = 0; clickCount = 1 } | Out-Null
 	}
 
 	function Wait-Load([int]$seconds = 90) {
@@ -335,13 +357,38 @@ try {
 				}
 			}
 			'move' {
-				$a = $rest -split '\s+(?=\d+$)'
-				$p = Wait-For $a[0] 30
-				Move-Cursor $p.x $p.y $(if ($a.Count -gt 1) { [int]$a[1] } else { 700 })
+				# move <selector> [@dx,dy] [ms]: the element's centre, or a point that far from its top left.
+				$ms = 700; $sel = $rest; $off = $null
+				if ($sel -match '^(.+?)\s+(\d+)$') { $sel = $Matches[1]; $ms = [int]$Matches[2] }
+				if ($sel -match '^(.+?)\s+@(-?\d+),(-?\d+)$') { $sel = $Matches[1]; $off = @([double]$Matches[2], [double]$Matches[3]) }
+				$p = Wait-For $sel 30
+				$x = $p.x; $y = $p.y
+				if ($off) { $x = $p.x - $p.w / 2 + $off[0]; $y = $p.y - $p.h / 2 + $off[1] }
+				Move-Cursor $x $y $ms
 			}
 			'click' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; $script:loaded = $false; Send-Click 1 }
 			'waitload' { Wait-Load }
 			'dblclick' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; Send-Click 2 }
+			'rightclick' {
+				# rightclick <selector> [@dx,dy]: the element's centre, or a point that far from its top left.
+				$sel = $rest; $off = $null
+				if ($rest -match '^(.+?)\s+@(-?\d+),(-?\d+)$') { $sel = $Matches[1]; $off = @([double]$Matches[2], [double]$Matches[3]) }
+				$p = Wait-For $sel 30
+				$x = $p.x; $y = $p.y
+				if ($off) { $x = $p.x - $p.w / 2 + $off[0]; $y = $p.y - $p.h / 2 + $off[1] }
+				Move-Cursor $x $y; Wait-Ms 150; Send-Click 1 'right'
+			}
+			'drag' {
+				# drag <from selector> -> <to selector | +dx,+dy> [ms]: press on the first, release on the
+				# second (or that far from the first), with the button held in between.
+				if ($rest -notmatch '^(.+?)\s+->\s+(.+?)(?:\s+(\d+))?$') { throw "drag: expected '<from> -> <to> [ms]', got '$rest'" }
+				$toSpec = $Matches[2]; $dms = if ($Matches[3]) { [int]$Matches[3] } else { 1200 }
+				$from = Wait-For $Matches[1] 30
+				if ($toSpec -match '^([+-]\d+),([+-]\d+)$') { $tx = $from.x + [double]$Matches[1]; $ty = $from.y + [double]$Matches[2] }
+				else { $to = Wait-For $toSpec 30; $tx = $to.x; $ty = $to.y }
+				Move-Cursor $from.x $from.y; Wait-Ms 250
+				Send-Drag $tx $ty $dms
+			}
 			'clicknav' { $p = Wait-For $rest 30; Move-Cursor $p.x $p.y; Wait-Ms 150; $script:loaded = $false; Send-Click 1; Wait-Load }
 			'select' { Wait-For $rest 30 | Out-Null; Invoke-Js (Get-PosJs $rest 'select') | Out-Null }
 			'type' { $text = if ($rest -match '^"(.*)"$') { $Matches[1] } else { $rest }; foreach ($ch in $text.ToCharArray()) { Send-Cdp 'Input.insertText' @{ text = [string]$ch } | Out-Null; Wait-Ms 140 } }

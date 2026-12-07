@@ -1,0 +1,30 @@
+# C03 Structure stays put. Tampa's editor, Office Home (post 8): right-click a corporate section (How it
+# works, b837f6f): Duplicate, Copy and Delete are unavailable. Nothing is saved.
+#
+# The drag half of the shot list's C03 is held back: the Sitelets structure lock refuses the move
+# (document unchanged, notice shown) but leaves the section moved in the preview until a reload, so a
+# clip would show it moving (2026-12-07).
+
+user tampa-editor
+goto http://fortify-demo.local/tampa/wp-admin/post.php?post=8&action=elementor
+waitfor preview|.elementor-element-b837f6f
+js (async () => { for (let i = 0; i < 120; i++) { const l = document.getElementById('elementor-preview-loading'); if (!l || getComputedStyle(l).display === 'none') break; await new Promise(r => setTimeout(r, 250)); } await new Promise(r => setTimeout(r, 1500)); return true; })()
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+# The section's top 150 px down the preview, so its whole context menu fits below the click.
+js (() => { const w = document.getElementById('elementor-preview-iframe').contentWindow; const s = w.document.querySelector('.elementor-element-b837f6f'); w.scrollTo(0, s.getBoundingClientRect().top + w.scrollY - 150); return true; })()
+wait 800
+
+# Right-click the section's background (not a widget in it). The menu is about 500 px tall, so the
+# close-up is 840 px wide (840 x 525) to hold it down to Delete.
+frame 300,232,840
+rec on
+wait 700
+move preview|.elementor-element-b837f6f @70,50 800
+wait 400
+rightclick preview|.elementor-element-b837f6f @70,50
+wait 1200
+move text=Delete 900
+wait 2400
+key Escape
+wait 600
+rec off

@@ -11,6 +11,7 @@
 #   steps=<file>     run the steps in this file (path relative to the jobs file) after the
 #                    page loads and before the capture, for each width; see README.md
 #   crop=x,y,w,h     with "viewport": capture only this box, in CSS pixels from the top left
+#   fit=1            with a selector: crop to the element's width too, not the page's
 # A selector of "viewport" captures what is on screen (1440 x 900, 820 x 1180 or 390 x 844);
 # otherwise the element's box (plus padding) is cropped from the full page.
 # Files: <name>-1desktop.png, <name>-2tablet.png, <name>-3phone.png.
@@ -223,10 +224,12 @@ try {
 				$rect = @{ w = $v.w; h = $v.h; sw = $v.w }
 			}
 			else {
-				$expr = "(() => { const e = document.querySelector('$sel'); if (!e) return null; const b = e.getBoundingClientRect(); return { y: Math.max(0, b.top + scrollY - $pad), w: document.documentElement.clientWidth, h: b.height + 2 * $pad, sw: document.documentElement.scrollWidth }; })()"
+				# fit=1 crops to the element's width as well (S06); otherwise the capture is the page's full width.
+				$fit = if ($opt.fit) { 'true' } else { 'false' }
+				$expr = "(() => { const e = document.querySelector('$sel'); if (!e) return null; const b = e.getBoundingClientRect(); const cw = document.documentElement.clientWidth; const x = $fit ? Math.max(0, b.left + scrollX - $pad) : 0; return { x, y: Math.max(0, b.top + scrollY - $pad), w: $fit ? Math.min(cw - x, b.width + 2 * $pad) : cw, h: b.height + 2 * $pad, sw: $fit ? 0 : document.documentElement.scrollWidth }; })()"
 				$rect = (Send-Cdp 'Runtime.evaluate' @{ expression = $expr; returnByValue = $true }).result.value
 				if (-not $rect) { Write-Output "MISSING $name $($v.label) ($sel)"; continue }
-				$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png'; captureBeyondViewport = $true; clip = @{ x = 0; y = $rect.y; width = $rect.w; height = $rect.h; scale = 1 } }
+				$shot = Send-Cdp 'Page.captureScreenshot' @{ format = 'png'; captureBeyondViewport = $true; clip = @{ x = $rect.x; y = $rect.y; width = $rect.w; height = $rect.h; scale = 1 } }
 			}
 			$file = Join-Path $OutDir "$name-$($v.label).png"
 			[IO.File]::WriteAllBytes($file, [Convert]::FromBase64String($shot.data))

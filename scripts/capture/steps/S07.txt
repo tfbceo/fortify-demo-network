@@ -1,0 +1,4 @@
+# Tampa dashboard as tampa-editor: hide the news widgets (Elementor's News & Updates feed and
+# footer links, WordPress Events and News), in the capture only.
+js (() => { document.querySelectorAll('#dashboard_primary, .e-overview__feed, .e-overview__footer').forEach(e => e.style.display = 'none'); return true; })()
+wait 300

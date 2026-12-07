@@ -1,0 +1,60 @@
+# C01 Lock a setting. Corporate editor: select the hero headline, switch on the lock for its text color.
+# Cut to Tampa's editor: the same headline's Style tab has no Text Color.
+#
+# Changes the demo. Before: back up the database, then run
+#   scripts/wp eval-file scripts/capture/clips/C01-stage.php --user=wpdemo
+# (Office Home's headline gets a Text Color lock in place of its Style section lock, published to
+# Tampa only). After: import the backup and check the export shows no changes. See README.md.
+
+user wpdemo
+goto http://fortify-demo.local/wp-admin/post.php?post=121&action=elementor
+waitfor preview|.elementor-element-81dc436
+wait 2000
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+# The staged master already has the lock: switch it off (unsaved), so the clip can switch it on.
+js (() => { $e.run('document/elements/settings', { container: elementor.getContainer('81dc436'), settings: { title_color_multisite_sitelet_permissions: '' } }); $e.run('document/elements/deselect-all'); return true; })()
+wait 1000
+
+# 1. Select the headline, open its Style tab.
+frame 0,40,720
+rec on
+wait 600
+click preview|.elementor-element-81dc436
+wait 1400
+click .elementor-tab-control-style
+wait 1600
+rec off
+
+# 2. Text Color's lock (the panel scrolled to it between segments), switched on.
+js (() => { const e = document.querySelector('.elementor-control-title_color_multisite_sitelet_permissions'); const w = document.getElementById('elementor-panel-content-wrapper'); w.scrollTop += e.getBoundingClientRect().top - 420; return true; })()
+wait 600
+frame .elementor-control-title_color_multisite_sitelet_permissions .elementor-switch 720
+rec on
+wait 500
+move .elementor-control-title_color_multisite_sitelet_permissions .elementor-switch
+wait 300
+click .elementor-control-title_color_multisite_sitelet_permissions .elementor-switch
+wait 2200
+rec off
+
+# 3. Tampa's editor: the same headline, Style tab: Normal has no Text Color.
+user tampa-editor
+goto http://fortify-demo.local/tampa/wp-admin/post.php?post=8&action=elementor
+waitfor preview|.elementor-element-81dc436
+# The editor's loading screen can outlast the preview's first render.
+js (async () => { for (let i = 0; i < 120; i++) { const l = document.getElementById('elementor-preview-loading'); if (!l || getComputedStyle(l).display === 'none') break; await new Promise(r => setTimeout(r, 250)); } await new Promise(r => setTimeout(r, 1500)); return true; })()
+js (() => { try { $e.run('navigator/close'); } catch (e) {} return true; })()
+frame 0,40,720
+rec on
+wait 600
+click preview|.elementor-element-81dc436
+wait 1400
+click .elementor-tab-control-style
+wait 1400
+rec off
+frame 0,180,720
+rec on
+wait 400
+move .elementor-control-title_colors_normal 900
+wait 3200
+rec off

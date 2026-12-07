@@ -198,7 +198,19 @@ if ( ! $publisher ) {
 	WP_CLI::error( 'Sitelets publisher not found.' );
 }
 update_post_meta( $id, '_' . MULTISITE_SITELETS_PERMISSIONS_SLUG . '_published_date', current_time( 'mysql' ) );
-update_post_meta( $id, '_' . MULTISITE_SITELETS_PERMISSIONS_SLUG . '_published_by', get_current_user_id() );
+// WP-CLI runs as no user unless given --user, and Sitelets shows publisher 0 as "Unknown" in the
+// Published to Sitelets column. Without --user, credit the network's first super admin.
+$publisher_id = get_current_user_id();
+if ( ! $publisher_id ) {
+	$super_admins = get_super_admins();
+	$admin_user   = $super_admins ? get_user_by( 'login', $super_admins[0] ) : false;
+	$publisher_id = $admin_user ? (int) $admin_user->ID : 0;
+}
+if ( ! $publisher_id ) {
+	WP_CLI::error( 'No publisher: run with --user=<network admin login>.' );
+}
+WP_CLI::line( 'Published to Sitelets by user ' . $publisher_id . ' (' . get_userdata( $publisher_id )->display_name . ').' );
+update_post_meta( $id, '_' . MULTISITE_SITELETS_PERMISSIONS_SLUG . '_published_by', $publisher_id );
 $post = get_post( $id );
 foreach ( get_sites( array( 'fields' => 'ids' ) ) as $blog_id ) {
 	if ( get_main_site_id() === (int) $blog_id ) {
