@@ -14,7 +14,7 @@
  * Office Home as the front page), links the registry record to the new site,
  * seeds the Office Profile with sample content, compiles Elementor's
  * custom-breakpoint CSS on the site, and adds one local editor
- * ({slug}-editor, role editor on that site only). The editor gets a random
+ * ({slug}-editor, shown as "{City} Editor", role editor on that site only). The editor gets a random
  * password that is not shown: set it in Network Admin → Users.
  * Offices that already have a site are skipped.
  */
@@ -79,7 +79,8 @@ foreach ( $slugs as $slug ) {
 			'user_login'   => $login,
 			'user_pass'    => wp_generate_password( 32, true, true ),
 			'user_email'   => $login . '@example.invalid',
-			'display_name' => $office['name'] . ' editor (demo)',
+			// The city, not the market name: "Sarasota Editor", not "Sarasota–Bradenton Editor".
+			'display_name' => ( '' !== $office['city'] ? $office['city'] : $office['name'] ) . ' Editor',
 			'role'         => '',
 		) );
 		if ( is_wp_error( $uid ) ) {
